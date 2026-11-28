@@ -7,7 +7,7 @@ import {
   updateSpaceRow,
   updateSpaceIfCurrent,
 } from "@/db/spaces";
-import { addPeriod, type Period } from "@/lib/expiry";
+import { addPeriod, parsePeriod, type Period } from "@/lib/expiry";
 import { freezeUsdSnapshot } from "@/lib/usd-snapshot";
 import type { SpaceFormInput } from "@/lib/validation/space";
 
@@ -79,17 +79,8 @@ function toSpaceValues(
 function spacePeriod(existing: NonNullable<ReturnType<typeof getSpaceDetail>>):
   | Period
   | Extract<SpaceMutationResult, { ok: false }> {
-  const unit = existing.space.periodUnit ?? "month";
-  const count = existing.space.periodCount ?? 1;
-  if (
-    (unit !== "month" && unit !== "quarter" && unit !== "year") ||
-    !Number.isInteger(count) ||
-    count <= 0
-  ) {
-    return failure({ code: "invalid-period" });
-  }
-
-  return { unit, count };
+  return parsePeriod(existing.space.periodUnit ?? "month", existing.space.periodCount ?? 1)
+    ?? failure({ code: "invalid-period" });
 }
 
 export async function createSpace(

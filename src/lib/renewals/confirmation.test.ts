@@ -149,6 +149,19 @@ it("does not let an already-open admin form renew the period handled by email", 
   expect(getSpaceDetail(ctx.db, spaceId)?.space.expiryDate).toBe("2026-08-14T10:00:00");
 });
 
+it("does not let a concurrent admin renewal overwrite the committed email period after FX preparation", async () => {
+  const token = await spaceMail();
+  const preview = previewRenewal(ctx.db, token, now);
+  if (preview.status !== "ready") throw new Error("expected preview");
+  const [email, admin] = await Promise.all([
+    confirmRenewal(ctx.db, { token, proof: preview.proof }, now),
+    renewSpace({ db: ctx.db, revalidate: vi.fn() }, spaceId, preview.target.revision),
+  ]);
+  expect(email.status).toBe("completed");
+  expect(admin).toEqual({ ok: false, error: { code: "conflict" } });
+  expect(getSpaceDetail(ctx.db, spaceId)?.space.expiryDate).toBe("2026-08-14T10:00:00");
+});
+
 function makeChild(values: Partial<Parameters<typeof insertChildAccount>[1]> = {}) {
   return insertChildAccount(ctx.db, {
     spaceId, email: "member@example.com", contact: "wx-member", label: "Rented seat", joinedDate: "2026-01-13",
@@ -190,7 +203,8 @@ it.each(["self-use", "delete", "changed-back"])("invalidates a child's credentia
     updateChildAccount(ctx.db, child.id, { monthlyPaymentDay: 14 });
     updateChildAccount(ctx.db, child.id, { monthlyPaymentDay: 13 });
   }
-  expect(await confirmRenewal(ctx.db, { token, proof: preview.proof, receivedAmount: "12.00" }, now)).toEqual({ status: "changed" });
+  expect(await confirmRenewal(ctx.db, { token, proof: preview.proof, receivedAmount: "12.00" }, now))
+    .toEqual({ status: change === "changed-back" ? "changed" : "unavailable" });
   expect(listRenewalConfirmations(ctx.db)).toHaveLength(0);
 });
 

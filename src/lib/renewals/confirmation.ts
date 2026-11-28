@@ -65,10 +65,10 @@ export function previewRenewal(db: RenewalDb, token: string, now = new Date()): 
     return audit ? { status: "completed", name: audit.targetName, oldDate: audit.oldDate,
       newDate: audit.newDate, spaceId: audit.spaceId } : { status: "error" };
   }
-  if (row.state === "invalidated") return { status: "changed" };
-  if (row.expiresAt <= now.getTime()) return { status: "expired" };
   const target = getRenewalTarget(db, row.kind, row.targetId);
   if (!target) return { status: "unavailable" };
+  if (row.state === "invalidated") return { status: "changed" };
+  if (row.expiresAt <= now.getTime()) return { status: "expired" };
   if (target.revision !== row.billingRevision || target.date !== row.oldDate || billingSnapshot(target) !== row.billingSnapshot) return { status: "changed" };
   const newDate = renewalNewDate(target, now);
   return { status: "ready", target, newDate, proof: previewProof(row.tokenHash, target, newDate) };

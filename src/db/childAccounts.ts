@@ -76,6 +76,11 @@ export function updateChildAccount(
   id: number,
   values: ChildAccountUpdate,
 ): ChildAccountRow {
+  return db.update(childAccount).set(normalizeChildUpdate(db, id, values))
+    .where(eq(childAccount.id, id)).returning().get();
+}
+
+function normalizeChildUpdate(db: Db, id: number, values: ChildAccountUpdate): ChildAccountUpdate {
   const spaceId =
     typeof values.spaceId === "number"
       ? values.spaceId
@@ -84,19 +89,13 @@ export function updateChildAccount(
           .from(childAccount)
           .where(eq(childAccount.id, id))
           .get()?.spaceId;
-  const nextValues =
+  return (
     values.seatType !== undefined &&
     spaceId !== undefined &&
     isSeatTypeLocked(db, spaceId)
       ? { ...values, seatType: "chatgpt" }
-      : values;
-
-  return db
-    .update(childAccount)
-    .set(nextValues)
-    .where(eq(childAccount.id, id))
-    .returning()
-    .get();
+      : values
+  );
 }
 
 export function deleteChildAccount(db: Db, id: number): void {
@@ -104,7 +103,7 @@ export function deleteChildAccount(db: Db, id: number): void {
 }
 
 export function updateChildIfCurrent(db: Db, id: number, revision: number, values: ChildAccountUpdate): boolean {
-  return db.update(childAccount).set(values)
+  return db.update(childAccount).set(normalizeChildUpdate(db, id, values))
     .where(and(eq(childAccount.id, id), eq(childAccount.billingRevision, revision))).run().changes === 1;
 }
 

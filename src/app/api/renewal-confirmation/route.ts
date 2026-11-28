@@ -1,6 +1,8 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { db } from "@/db";
+import { getRenewalBaseUrl } from "@/db/settings";
+import { normalizeRenewalBaseUrl } from "@/lib/renewal-links";
 import { isAdminSession } from "@/lib/admin-session";
 import { confirmRenewal, previewRenewal } from "@/lib/renewals/confirmation";
 
@@ -19,7 +21,9 @@ export async function GET(request: Request) {
 
 export async function POST(request: Request) {
   if (!(await isAdminSession())) return respond({ status: "unauthorized" }, 401);
-  if (request.headers.get("origin") !== new URL(request.url).origin || request.headers.get("sec-fetch-site") === "cross-site") {
+  // request.url may carry the container origin behind a TLS reverse proxy.
+  const trustedOrigin = normalizeRenewalBaseUrl(getRenewalBaseUrl(db));
+  if (!trustedOrigin || request.headers.get("origin") !== trustedOrigin || request.headers.get("sec-fetch-site") === "cross-site") {
     return respond({ status: "forbidden" }, 403);
   }
   if (Number(request.headers.get("content-length")) > 4096) return respond({ status: "invalid" }, 413);

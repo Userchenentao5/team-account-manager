@@ -72,7 +72,7 @@ describe("child account reminder email", () => {
 
   it("uses exactly the same renderer as the client-side preview", () => {
     const template = { subject: "{spaceName}", body: "<ul><li>{childAccountEmail}</li><li>{amountUsd}</li></ul>" };
-    expect(composeChildAccountReminderEmail(row, template)).toEqual(
+    expect(composeChildAccountReminderEmail(row, template, "preview")).toEqual(
       renderChildAccountReminderContent(template, {
         amount: "12.99",
         amountUsd: "12.99",

@@ -9,6 +9,7 @@ import { getSpaceDetail } from "@/db/spaces";
 import {
   nextPaymentDueDate,
   renewPaymentDueDate,
+  parsePeriod,
   type Period,
 } from "@/lib/expiry";
 import { freezeUsdSnapshot } from "@/lib/usd-snapshot";
@@ -128,20 +129,7 @@ function existingBillingPeriod(
   billingPeriodUnit: string,
   billingPeriodCount: number,
 ): Period | ChildAccountMutationResult {
-  if (
-    (billingPeriodUnit !== "month" &&
-      billingPeriodUnit !== "quarter" &&
-      billingPeriodUnit !== "year") ||
-    !Number.isInteger(billingPeriodCount) ||
-    billingPeriodCount <= 0
-  ) {
-    return failure({ code: "invalid-period" });
-  }
-
-  return {
-    unit: billingPeriodUnit,
-    count: billingPeriodCount,
-  };
+  return parsePeriod(billingPeriodUnit, billingPeriodCount) ?? failure({ code: "invalid-period" });
 }
 
 export async function createChildAccount(

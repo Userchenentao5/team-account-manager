@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
   // Framework dev access logs otherwise include the credential and login return URL.
-  logging: { incomingRequests: { ignore: [/\/renewal-confirmation(?:[/?]|$)/, /\/login(?:[/?]|$)/] } },
+  logging: { serverFunctions: false, incomingRequests: { ignore: [/\/renewal-confirmation(?:[/?]|$)/, /\/login(?:[/?]|$)/] } },
   async headers() {
     return ["/renewal-confirmation", "/api/renewal-confirmation", "/login"].map(source => ({ source, headers: [
       { key: "Cache-Control", value: "private, no-store" },

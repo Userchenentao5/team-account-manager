@@ -100,8 +100,8 @@
     "semantic_hash": "6c4307ffa009658f5c97f5629094c0c2"
   },
   "next.config.ts": {
-    "mtime": 1795834013.588901,
-    "ast_hash": "9223900e73d9b8273689e2625699c3a1",
+    "mtime": 1795834876.3773816,
+    "ast_hash": "5d42643f38f6bcec725afa69957de6b0",
     "semantic_hash": ""
   },
   "package.json": {
@@ -370,8 +370,8 @@
     "semantic_hash": ""
   },
   "src/db/childAccounts.ts": {
-    "mtime": 1795834121.4831285,
-    "ast_hash": "a6ba465d6b9f2c11e6f18a2eddfb3bcd",
+    "mtime": 1795834776.0767095,
+    "ast_hash": "8b2413c53ead1ce245899effb5bfa435",
     "semantic_hash": ""
   },
   "src/db/currencies.ts": {
@@ -460,8 +460,8 @@
     "semantic_hash": ""
   },
   "src/lib/expiry.ts": {
-    "mtime": 1792255196.8850908,
-    "ast_hash": "237f93a85f0c70b9fa67ad2f43d6c5fc",
+    "mtime": 1795834876.3737633,
+    "ast_hash": "e3fbd5f17e3db0118383789a2dd785aa",
     "semantic_hash": ""
   },
   "src/lib/fx/base.ts": {
@@ -1100,8 +1100,8 @@
     "semantic_hash": "ad08f0ca0bd495cec4550c3a7273a55a"
   },
   "src/lib/email/space-expiry-reminder.test.ts": {
-    "mtime": 1793631274.3601265,
-    "ast_hash": "290f55051e18bdedf82d984d9283874a",
+    "mtime": 1795834776.0767095,
+    "ast_hash": "d8ba56dfadce16700330844db6e5d301",
     "semantic_hash": ""
   },
   "src/lib/email/space-expiry-reminder.ts": {
@@ -1630,8 +1630,8 @@
     "semantic_hash": ""
   },
   "src/lib/mutations/child-accounts.ts": {
-    "mtime": 1795834185.2258942,
-    "ast_hash": "9f5e41318432c79ca306b3fd988e15da",
+    "mtime": 1795834876.3773816,
+    "ast_hash": "78c18f18530449b48fdf51655e15a6e6",
     "semantic_hash": ""
   },
   "src/lib/mutations/spaces.test.ts": {
@@ -1640,8 +1640,8 @@
     "semantic_hash": ""
   },
   "src/lib/mutations/spaces.ts": {
-    "mtime": 1795834185.2200239,
-    "ast_hash": "beb61765c863dafd836ada30f05327ba",
+    "mtime": 1795834876.3755631,
+    "ast_hash": "90bfad6024b19b89274ad062c48872c8",
     "semantic_hash": ""
   },
   "drizzle/0017_precise_space_datetimes.sql": {
@@ -1680,8 +1680,8 @@
     "semantic_hash": ""
   },
   "src/lib/email/child-account-reminder.test.ts": {
-    "mtime": 1793631274.3553822,
-    "ast_hash": "7133a448716cf0294e5a2da7057a1f86",
+    "mtime": 1795834776.0782096,
+    "ast_hash": "3e87f77a852111ce6077bc1024243c7d",
     "semantic_hash": ""
   },
   "src/components/settings/status-threshold-form.test.tsx": {
@@ -1740,13 +1740,13 @@
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.test.ts": {
-    "mtime": 1795833927.6273372,
-    "ast_hash": "b0058f2cc5dfc66ad344b905089ce4fc",
+    "mtime": 1795834932.9540093,
+    "ast_hash": "ef4de849194a21aa64f25b8d539ce629",
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.ts": {
-    "mtime": 1795834312.30538,
-    "ast_hash": "dd67b93af5fb4e58f4a60f5aac1e29de",
+    "mtime": 1795834841.5729268,
+    "ast_hash": "13b9516d88b8d151a2522ab57dd4164a",
     "semantic_hash": ""
   },
   "src/app/renewal-confirmation/page.tsx": {
@@ -1775,23 +1775,23 @@
     "semantic_hash": ""
   },
   "src/lib/renewals/confirmation.test.ts": {
-    "mtime": 1795834561.8786156,
-    "ast_hash": "2a290627e0b19f44eec26268198d38fe",
+    "mtime": 1795834932.9551811,
+    "ast_hash": "d9cab1a3ee9526fe11257e73690c7d37",
     "semantic_hash": ""
   },
   "src/lib/renewals/confirmation.ts": {
-    "mtime": 1795834511.0354784,
-    "ast_hash": "f0ce8960b15c0536dd3f761f095f059d",
+    "mtime": 1795834841.5739274,
+    "ast_hash": "718fcbd75ec4709fa222c38505543a15",
     "semantic_hash": ""
   },
   "src/lib/renewals/target.ts": {
-    "mtime": 1795834121.4813676,
-    "ast_hash": "ad4beb67d5ed8db3cf483af7b73cd26f",
+    "mtime": 1795834876.3742692,
+    "ast_hash": "82ffbe8706a20bc58858499c20280673",
     "semantic_hash": ""
   },
   "docs/operations/email-renewal-confirmation.md": {
-    "mtime": 1795834561.8816843,
-    "ast_hash": "68f68c36c575006f940c6c473633d7ec",
+    "mtime": 1795834684.334773,
+    "ast_hash": "09c226ffce136a9b6c093506416044f9",
     "semantic_hash": ""
   },
   "docs/specs/email-renewal-confirmation.md": {

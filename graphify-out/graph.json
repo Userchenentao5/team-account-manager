@@ -630,7 +630,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "package_dependencies_sonner",
-      "community": 30,
+      "community": 9,
       "norm_label": "sonner"
     },
     {
@@ -1150,7 +1150,7 @@
       "source_location": "L94",
       "_origin": "ast",
       "id": "src_actions_childaccounts_test_seedusdrate",
-      "community": 1057,
+      "community": 27,
       "norm_label": "seedusdrate()"
     },
     {
@@ -1280,7 +1280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_actions_currencies_test",
-      "community": 27,
+      "community": 15,
       "norm_label": "currencies.test.ts"
     },
     {
@@ -1290,7 +1290,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_actions_currencies_test_dbholder",
-      "community": 27,
+      "community": 15,
       "norm_label": "dbholder"
     },
     {
@@ -1300,7 +1300,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_actions_currencies_test_db",
-      "community": 27,
+      "community": 15,
       "norm_label": "db()"
     },
     {
@@ -1660,7 +1660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_actions_settings_test",
-      "community": 1040,
+      "community": 25,
       "norm_label": "settings.test.ts"
     },
     {
@@ -1670,7 +1670,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_actions_settings_test_mailer",
-      "community": 1040,
+      "community": 25,
       "norm_label": "mailer"
     },
     {
@@ -1680,7 +1680,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_actions_settings_test_dbholder",
-      "community": 1040,
+      "community": 25,
       "norm_label": "dbholder"
     },
     {
@@ -1690,7 +1690,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_actions_settings_test_db",
-      "community": 1040,
+      "community": 25,
       "norm_label": "db()"
     },
     {
@@ -1730,7 +1730,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "src_actions_settings_updatespaceemailremindersettings",
-      "community": 1040,
+      "community": 25,
       "norm_label": "updatespaceemailremindersettings()"
     },
     {
@@ -1750,7 +1750,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "src_actions_settings_sendspaceemailremindertest",
-      "community": 14,
+      "community": 25,
       "norm_label": "sendspaceemailremindertest()"
     },
     {
@@ -1760,7 +1760,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "src_actions_settings_sendchildaccountemailremindertest",
-      "community": 1041,
+      "community": 14,
       "norm_label": "sendchildaccountemailremindertest()"
     },
     {
@@ -1770,7 +1770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_actions_spaces_test",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "spaces.test.ts"
     },
     {
@@ -1780,7 +1780,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_actions_spaces_test_dbholder",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "dbholder"
     },
     {
@@ -1790,7 +1790,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_actions_spaces_test_fxmock",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "fxmock"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_actions_spaces_test_db",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "db()"
     },
     {
@@ -1810,7 +1810,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "src_actions_spaces_test_validinput",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "validinput()"
     },
     {
@@ -2020,7 +2020,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app_protected_reference_data_currencies_page",
-      "community": 72,
+      "community": 1051,
       "norm_label": "page.tsx"
     },
     {
@@ -2030,7 +2030,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "src_app_protected_reference_data_currencies_page_currenciespage",
-      "community": 72,
+      "community": 1051,
       "norm_label": "currenciespage()"
     },
     {
@@ -2080,7 +2080,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app_protected_settings_page",
-      "community": 25,
+      "community": 22,
       "norm_label": "page.tsx"
     },
     {
@@ -2100,7 +2100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app_protected_spaces_id_page",
-      "community": 1061,
+      "community": 13,
       "norm_label": "page.tsx"
     },
     {
@@ -2110,7 +2110,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "src_app_protected_spaces_id_page_formatasof",
-      "community": 1051,
+      "community": 13,
       "norm_label": "formatasof()"
     },
     {
@@ -2120,7 +2120,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "src_app_protected_spaces_id_page_detailitem",
-      "community": 1061,
+      "community": 13,
       "norm_label": "detailitem()"
     },
     {
@@ -2130,7 +2130,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "src_app_protected_spaces_id_page_formatperiodlabel",
-      "community": 1051,
+      "community": 13,
       "norm_label": "formatperiodlabel()"
     },
     {
@@ -2140,7 +2140,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "src_app_protected_spaces_id_page_spacedetailpage",
-      "community": 1051,
+      "community": 13,
       "norm_label": "spacedetailpage()"
     },
     {
@@ -2190,27 +2190,27 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_test",
-      "community": 27,
+      "community": 1031,
       "norm_label": "route.test.ts"
     },
     {
       "label": "state",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L4",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_test_state",
-      "community": 27,
+      "community": 1031,
       "norm_label": "state"
     },
     {
       "label": "db()",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L5",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_test_db",
-      "community": 27,
+      "community": 1031,
       "norm_label": "db()"
     },
     {
@@ -2227,7 +2227,7 @@
       "label": "privateHeaders",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L9",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_privateheaders",
       "community": 72,
@@ -2237,7 +2237,7 @@
       "label": "respond()",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_respond",
       "community": 72,
@@ -2247,7 +2247,7 @@
       "label": "inputSchema",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L11",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_inputschema",
       "community": 72,
@@ -2257,7 +2257,7 @@
       "label": "GET()",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L14",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_get",
       "community": 72,
@@ -2267,7 +2267,7 @@
       "label": "POST()",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L20",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_post",
       "community": 72,
@@ -2350,7 +2350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_app_not_found",
-      "community": 5,
+      "community": 10,
       "norm_label": "not-found.tsx"
     },
     {
@@ -2360,7 +2360,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_app_not_found_notfound",
-      "community": 5,
+      "community": 10,
       "norm_label": "notfound()"
     },
     {
@@ -2400,7 +2400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_auth_login_form",
-      "community": 22,
+      "community": 5,
       "norm_label": "login-form.tsx"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_components_auth_login_form_errortext",
-      "community": 22,
+      "community": 5,
       "norm_label": "errortext"
     },
     {
@@ -2430,7 +2430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_auth_mfa_code_input",
-      "community": 22,
+      "community": 5,
       "norm_label": "mfa-code-input.tsx"
     },
     {
@@ -2440,7 +2440,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_components_auth_mfa_code_input_mfacodeinput",
-      "community": 22,
+      "community": 5,
       "norm_label": "mfacodeinput()"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_components_channels_archive_dialog_archivedialog",
-      "community": 10,
+      "community": 4,
       "norm_label": "archivedialog()"
     },
     {
@@ -2550,7 +2550,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "src_components_channels_channel_table_channeltable",
-      "community": 4,
+      "community": 1029,
       "norm_label": "channeltable()"
     },
     {
@@ -2580,7 +2580,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "src_components_currencies_currency_delete_dialog_currencydeletedialog",
-      "community": 10,
+      "community": 4,
       "norm_label": "currencydeletedialog()"
     },
     {
@@ -2650,7 +2650,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_components_currencies_currency_table_currencytable",
-      "community": 72,
+      "community": 1051,
       "norm_label": "currencytable()"
     },
     {
@@ -2780,7 +2780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_dashboard_metric_card",
-      "community": 1065,
+      "community": 459,
       "norm_label": "metric-card.tsx"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_components_dashboard_metric_card_metriccardprops",
-      "community": 1065,
+      "community": 459,
       "norm_label": "metriccardprops"
     },
     {
@@ -2800,7 +2800,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "src_components_dashboard_metric_card_toneclassnames",
-      "community": 1065,
+      "community": 459,
       "norm_label": "toneclassnames"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_components_dashboard_metric_card_valueclassnames",
-      "community": 1065,
+      "community": 459,
       "norm_label": "valueclassnames"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_components_dashboard_metric_card_metriccard",
-      "community": 1065,
+      "community": 459,
       "norm_label": "metriccard()"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_fx_rate_table",
-      "community": 16,
+      "community": 3,
       "norm_label": "rate-table.tsx"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_ratetableprops",
-      "community": 16,
+      "community": 3,
       "norm_label": "ratetableprops"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_formatasof",
-      "community": 16,
+      "community": 3,
       "norm_label": "formatasof()"
     },
     {
@@ -3000,7 +3000,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_topositivenumber",
-      "community": 16,
+      "community": 3,
       "norm_label": "topositivenumber()"
     },
     {
@@ -3010,7 +3010,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_formatrate",
-      "community": 16,
+      "community": 3,
       "norm_label": "formatrate()"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_buildhref",
-      "community": 16,
+      "community": 3,
       "norm_label": "buildhref()"
     },
     {
@@ -3030,7 +3030,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_components_fx_rate_table_ratetable",
-      "community": 16,
+      "community": 3,
       "norm_label": "ratetable()"
     },
     {
@@ -3130,7 +3130,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "src_components_renewals_confirmation_form_renewalconfirmationform",
-      "community": 72,
+      "community": 459,
       "norm_label": "renewalconfirmationform()"
     },
     {
@@ -3140,7 +3140,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_settings_child_account_reminder_form_test",
-      "community": 25,
+      "community": 22,
       "norm_label": "child-account-reminder-form.test.tsx"
     },
     {
@@ -3150,7 +3150,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_components_settings_child_account_reminder_form_test_actions",
-      "community": 25,
+      "community": 22,
       "norm_label": "actions"
     },
     {
@@ -3180,7 +3180,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_components_settings_child_account_reminder_form_childaccountreminderform",
-      "community": 25,
+      "community": 22,
       "norm_label": "childaccountreminderform()"
     },
     {
@@ -3200,7 +3200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_settings_mfa_settings",
-      "community": 22,
+      "community": 5,
       "norm_label": "mfa-settings.tsx"
     },
     {
@@ -3210,7 +3210,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_components_settings_mfa_settings_enrollment",
-      "community": 22,
+      "community": 5,
       "norm_label": "enrollment"
     },
     {
@@ -3220,7 +3220,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "src_components_settings_mfa_settings_mfasettings",
-      "community": 25,
+      "community": 22,
       "norm_label": "mfasettings()"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_components_settings_renewal_settings_form_renewalsettingsform",
-      "community": 25,
+      "community": 22,
       "norm_label": "renewalsettingsform()"
     },
     {
@@ -3320,7 +3320,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "src_components_settings_status_threshold_form_statusthresholdform",
-      "community": 1060,
+      "community": 22,
       "norm_label": "statusthresholdform()"
     },
     {
@@ -3480,7 +3480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table",
-      "community": 4,
+      "community": 10,
       "norm_label": "child-account-table.tsx"
     },
     {
@@ -3490,7 +3490,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccounttableprops",
-      "community": 4,
+      "community": 10,
       "norm_label": "childaccounttableprops"
     },
     {
@@ -3500,7 +3500,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billing_period_options",
-      "community": 4,
+      "community": 10,
       "norm_label": "billing_period_options"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccountformvalue",
-      "community": 4,
+      "community": 10,
       "norm_label": "childaccountformvalue"
     },
     {
@@ -3520,7 +3520,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billingperiodvalue",
-      "community": 4,
+      "community": 10,
       "norm_label": "billingperiodvalue"
     },
     {
@@ -3530,7 +3530,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_inlinechildaccountrowprops",
-      "community": 4,
+      "community": 10,
       "norm_label": "inlinechildaccountrowprops"
     },
     {
@@ -3540,7 +3540,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_defaultformvalue",
-      "community": 4,
+      "community": 10,
       "norm_label": "defaultformvalue()"
     },
     {
@@ -3550,7 +3550,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_localisodate",
-      "community": 4,
+      "community": 10,
       "norm_label": "localisodate()"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_toformvalue",
-      "community": 4,
+      "community": 10,
       "norm_label": "toformvalue()"
     },
     {
@@ -3570,7 +3570,7 @@
       "source_location": "L139",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childexpirydate",
-      "community": 4,
+      "community": 10,
       "norm_label": "childexpirydate()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childdisplaystatus",
-      "community": 4,
+      "community": 10,
       "norm_label": "childdisplaystatus()"
     },
     {
@@ -3590,7 +3590,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_draftexpirydate",
-      "community": 4,
+      "community": 10,
       "norm_label": "draftexpirydate()"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_location": "L164",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childbillingperiod",
-      "community": 4,
+      "community": 10,
       "norm_label": "childbillingperiod()"
     },
     {
@@ -3610,7 +3610,7 @@
       "source_location": "L175",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billingperiodlabel",
-      "community": 4,
+      "community": 10,
       "norm_label": "billingperiodlabel()"
     },
     {
@@ -3620,7 +3620,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_parsebillingperiod",
-      "community": 4,
+      "community": 462,
       "norm_label": "parsebillingperiod()"
     },
     {
@@ -3630,7 +3630,7 @@
       "source_location": "L192",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_inlinechildaccountrow",
-      "community": 4,
+      "community": 462,
       "norm_label": "inlinechildaccountrow()"
     },
     {
@@ -3640,7 +3640,7 @@
       "source_location": "L531",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccounttable",
-      "community": 4,
+      "community": 10,
       "norm_label": "childaccounttable()"
     },
     {
@@ -3690,7 +3690,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_frozen_amount_help",
-      "community": 5,
+      "community": 4,
       "norm_label": "frozen-amount-help.tsx"
     },
     {
@@ -3700,7 +3700,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_components_spaces_frozen_amount_help_frozenamounthelpprops",
-      "community": 5,
+      "community": 4,
       "norm_label": "frozenamounthelpprops"
     },
     {
@@ -3710,7 +3710,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "src_components_spaces_frozen_amount_help_frozenamounthelp",
-      "community": 1061,
+      "community": 13,
       "norm_label": "frozenamounthelp()"
     },
     {
@@ -3740,7 +3740,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "src_components_spaces_mother_seat_card_motherseatcard",
-      "community": 1061,
+      "community": 13,
       "norm_label": "motherseatcard()"
     },
     {
@@ -3750,7 +3750,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_risk_record_arrival",
-      "community": 1061,
+      "community": 13,
       "norm_label": "risk-record-arrival.tsx"
     },
     {
@@ -3760,7 +3760,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_components_spaces_risk_record_arrival_riskrecordarrival",
-      "community": 1061,
+      "community": 13,
       "norm_label": "riskrecordarrival()"
     },
     {
@@ -3770,7 +3770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage",
-      "community": 1061,
+      "community": 4,
       "norm_label": "seat-usage.tsx"
     },
     {
@@ -3780,7 +3780,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage_seatusagestatus",
-      "community": 1061,
+      "community": 4,
       "norm_label": "seatusagestatus()"
     },
     {
@@ -3790,7 +3790,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage_seatusage",
-      "community": 1061,
+      "community": 4,
       "norm_label": "seatusage()"
     },
     {
@@ -3850,7 +3850,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_components_spaces_space_detail_actions_spacedetailactions",
-      "community": 1061,
+      "community": 13,
       "norm_label": "spacedetailactions()"
     },
     {
@@ -3980,7 +3980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_space_table_test",
-      "community": 1061,
+      "community": 4,
       "norm_label": "space-table.test.ts"
     },
     {
@@ -4250,7 +4250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_alert",
-      "community": 16,
+      "community": 3,
       "norm_label": "alert.tsx"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_components_ui_alert_alertvariants",
-      "community": 16,
+      "community": 3,
       "norm_label": "alertvariants"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "src_components_ui_alert_alert",
-      "community": 16,
+      "community": 3,
       "norm_label": "alert()"
     },
     {
@@ -4280,7 +4280,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_components_ui_alert_alerttitle",
-      "community": 16,
+      "community": 3,
       "norm_label": "alerttitle()"
     },
     {
@@ -4290,7 +4290,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "src_components_ui_alert_alertdescription",
-      "community": 16,
+      "community": 3,
       "norm_label": "alertdescription()"
     },
     {
@@ -4300,7 +4300,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "src_components_ui_alert_alertaction",
-      "community": 16,
+      "community": 3,
       "norm_label": "alertaction()"
     },
     {
@@ -4340,7 +4340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_button",
-      "community": 5,
+      "community": 10,
       "norm_label": "button.tsx"
     },
     {
@@ -4350,7 +4350,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_components_ui_button_buttonvariants",
-      "community": 5,
+      "community": 10,
       "norm_label": "buttonvariants"
     },
     {
@@ -4360,7 +4360,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "src_components_ui_button_button",
-      "community": 5,
+      "community": 10,
       "norm_label": "button()"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "src_components_ui_card_cardaction",
-      "community": 1061,
+      "community": 13,
       "norm_label": "cardaction()"
     },
     {
@@ -4470,7 +4470,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_components_ui_dialog_dialogtrigger",
-      "community": 5,
+      "community": 4,
       "norm_label": "dialogtrigger()"
     },
     {
@@ -4600,7 +4600,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "src_components_ui_form_useformfield",
-      "community": 5,
+      "community": 0,
       "norm_label": "useformfield()"
     },
     {
@@ -4680,7 +4680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_input",
-      "community": 22,
+      "community": 5,
       "norm_label": "input.tsx"
     },
     {
@@ -4690,7 +4690,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_components_ui_input_input",
-      "community": 22,
+      "community": 5,
       "norm_label": "input()"
     },
     {
@@ -4700,7 +4700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_label",
-      "community": 22,
+      "community": 5,
       "norm_label": "label.tsx"
     },
     {
@@ -4710,7 +4710,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_components_ui_label_label",
-      "community": 22,
+      "community": 5,
       "norm_label": "label()"
     },
     {
@@ -4740,7 +4740,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_components_ui_select_selectgroup",
-      "community": 5,
+      "community": 0,
       "norm_label": "selectgroup()"
     },
     {
@@ -4780,7 +4780,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "src_components_ui_select_selectlabel",
-      "community": 5,
+      "community": 0,
       "norm_label": "selectlabel()"
     },
     {
@@ -4800,7 +4800,7 @@
       "source_location": "L132",
       "_origin": "ast",
       "id": "src_components_ui_select_selectseparator",
-      "community": 5,
+      "community": 0,
       "norm_label": "selectseparator()"
     },
     {
@@ -4810,7 +4810,7 @@
       "source_location": "L145",
       "_origin": "ast",
       "id": "src_components_ui_select_selectscrollupbutton",
-      "community": 5,
+      "community": 0,
       "norm_label": "selectscrollupbutton()"
     },
     {
@@ -4820,7 +4820,7 @@
       "source_location": "L164",
       "_origin": "ast",
       "id": "src_components_ui_select_selectscrolldownbutton",
-      "community": 5,
+      "community": 0,
       "norm_label": "selectscrolldownbutton()"
     },
     {
@@ -5280,7 +5280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_switch",
-      "community": 22,
+      "community": 5,
       "norm_label": "switch.tsx"
     },
     {
@@ -5290,7 +5290,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_components_ui_switch_switch",
-      "community": 22,
+      "community": 5,
       "norm_label": "switch()"
     },
     {
@@ -5340,7 +5340,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "src_components_ui_table_tablefooter",
-      "community": 0,
+      "community": 4,
       "norm_label": "tablefooter()"
     },
     {
@@ -5380,7 +5380,7 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "src_components_ui_table_tablecaption",
-      "community": 0,
+      "community": 4,
       "norm_label": "tablecaption()"
     },
     {
@@ -5390,7 +5390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_time_picker",
-      "community": 22,
+      "community": 1061,
       "norm_label": "time-picker.tsx"
     },
     {
@@ -5400,7 +5400,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_components_ui_time_picker_hours",
-      "community": 22,
+      "community": 1061,
       "norm_label": "hours"
     },
     {
@@ -5410,7 +5410,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_components_ui_time_picker_minutes",
-      "community": 22,
+      "community": 1061,
       "norm_label": "minutes"
     },
     {
@@ -5420,7 +5420,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_components_ui_time_picker_timepickerprops",
-      "community": 22,
+      "community": 1061,
       "norm_label": "timepickerprops"
     },
     {
@@ -5430,7 +5430,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_components_ui_time_picker_timepicker",
-      "community": 22,
+      "community": 1061,
       "norm_label": "timepicker()"
     },
     {
@@ -5850,7 +5850,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_db_childaccounts_listchildaccounts",
-      "community": 1055,
+      "community": 1057,
       "norm_label": "listchildaccounts()"
     },
     {
@@ -5884,10 +5884,20 @@
       "norm_label": "updatechildaccount()"
     },
     {
+      "label": "normalizeChildUpdate()",
+      "file_type": "code",
+      "source_file": "src/db/childAccounts.ts",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "src_db_childaccounts_normalizechildupdate",
+      "community": 1057,
+      "norm_label": "normalizechildupdate()"
+    },
+    {
       "label": "deleteChildAccount()",
       "file_type": "code",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L102",
+      "source_location": "L101",
       "_origin": "ast",
       "id": "src_db_childaccounts_deletechildaccount",
       "community": 1057,
@@ -5897,7 +5907,7 @@
       "label": "updateChildIfCurrent()",
       "file_type": "code",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L106",
+      "source_location": "L105",
       "_origin": "ast",
       "id": "src_db_childaccounts_updatechildifcurrent",
       "community": 72,
@@ -5907,10 +5917,10 @@
       "label": "updateMotherSeat()",
       "file_type": "code",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L111",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "src_db_childaccounts_updatemotherseat",
-      "community": 1031,
+      "community": 1057,
       "norm_label": "updatemotherseat()"
     },
     {
@@ -6030,7 +6040,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "src_db_currencies_getcurrencyminorunit",
-      "community": 459,
+      "community": 72,
       "norm_label": "getcurrencyminorunit()"
     },
     {
@@ -6050,7 +6060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_dashboard_query_test",
-      "community": 1031,
+      "community": 1057,
       "norm_label": "dashboard.query.test.ts"
     },
     {
@@ -6070,7 +6080,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_db_dashboard_query_test_makechild",
-      "community": 1031,
+      "community": 1057,
       "norm_label": "makechild()"
     },
     {
@@ -6080,7 +6090,7 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "src_db_dashboard_query_test_buckettotal",
-      "community": 1031,
+      "community": 1057,
       "norm_label": "buckettotal()"
     },
     {
@@ -6280,7 +6290,7 @@
       "source_location": "L253",
       "_origin": "ast",
       "id": "src_db_dashboard_daysuntilexpiry",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "daysuntilexpiry()"
     },
     {
@@ -6440,7 +6450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_index",
-      "community": 72,
+      "community": 1051,
       "norm_label": "index.ts"
     },
     {
@@ -6450,7 +6460,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_db_index_globalfordb",
-      "community": 72,
+      "community": 1051,
       "norm_label": "globalfordb"
     },
     {
@@ -6460,7 +6470,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "src_db_index_db",
-      "community": 72,
+      "community": 1051,
       "norm_label": "db"
     },
     {
@@ -6650,7 +6660,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_db_schema_currency",
-      "community": 27,
+      "community": 15,
       "norm_label": "currency"
     },
     {
@@ -6690,7 +6700,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_db_schema_appsetting",
-      "community": 15,
+      "community": 25,
       "norm_label": "appsetting"
     },
     {
@@ -6710,7 +6720,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "src_db_schema_space",
-      "community": 1029,
+      "community": 15,
       "norm_label": "space"
     },
     {
@@ -6720,7 +6730,7 @@
       "source_location": "L99",
       "_origin": "ast",
       "id": "src_db_schema_motheraccount",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "motheraccount"
     },
     {
@@ -6740,7 +6750,7 @@
       "source_location": "L113",
       "_origin": "ast",
       "id": "src_db_schema_childaccount",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "childaccount"
     },
     {
@@ -6800,7 +6810,7 @@
       "source_location": "L191",
       "_origin": "ast",
       "id": "src_db_schema_spaceexpiryreminderlog",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "spaceexpiryreminderlog"
     },
     {
@@ -6840,7 +6850,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_seed_test",
-      "community": 27,
+      "community": 15,
       "norm_label": "seed.test.ts"
     },
     {
@@ -6850,7 +6860,7 @@
       "source_location": "L153",
       "_origin": "ast",
       "id": "src_db_seed_test_rowsbycode",
-      "community": 27,
+      "community": 15,
       "norm_label": "rowsbycode()"
     },
     {
@@ -6860,7 +6870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_seed",
-      "community": 27,
+      "community": 15,
       "norm_label": "seed.ts"
     },
     {
@@ -6870,7 +6880,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_db_seed_seedcurrencies",
-      "community": 27,
+      "community": 1031,
       "norm_label": "seedcurrencies()"
     },
     {
@@ -6880,7 +6890,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "src_db_seed_main",
-      "community": 27,
+      "community": 15,
       "norm_label": "main()"
     },
     {
@@ -6890,7 +6900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_settings_test",
-      "community": 15,
+      "community": 25,
       "norm_label": "settings.test.ts"
     },
     {
@@ -6920,7 +6930,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_db_settings_getrenewalbaseurl",
-      "community": 25,
+      "community": 72,
       "norm_label": "getrenewalbaseurl()"
     },
     {
@@ -6930,7 +6940,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "src_db_settings_setrenewalbaseurl",
-      "community": 72,
+      "community": 1031,
       "norm_label": "setrenewalbaseurl()"
     },
     {
@@ -6970,7 +6980,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "src_db_settings_statusthresholds",
-      "community": 25,
+      "community": 22,
       "norm_label": "statusthresholds"
     },
     {
@@ -6980,7 +6990,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "src_db_settings_spaceemailremindersettings",
-      "community": 25,
+      "community": 22,
       "norm_label": "spaceemailremindersettings"
     },
     {
@@ -6990,7 +7000,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "src_db_settings_childaccountemailremindersettings",
-      "community": 25,
+      "community": 22,
       "norm_label": "childaccountemailremindersettings"
     },
     {
@@ -7030,7 +7040,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "src_db_settings_setstatusthresholds",
-      "community": 15,
+      "community": 25,
       "norm_label": "setstatusthresholds()"
     },
     {
@@ -7050,7 +7060,7 @@
       "source_location": "L166",
       "_origin": "ast",
       "id": "src_db_settings_setchildaccountemailremindersettings",
-      "community": 19,
+      "community": 1055,
       "norm_label": "setchildaccountemailremindersettings()"
     },
     {
@@ -7070,7 +7080,7 @@
       "source_location": "L227",
       "_origin": "ast",
       "id": "src_db_settings_setspaceemailremindersettings",
-      "community": 1040,
+      "community": 25,
       "norm_label": "setspaceemailremindersettings()"
     },
     {
@@ -7080,7 +7090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_space_overview_test",
-      "community": 27,
+      "community": 1031,
       "norm_label": "space-overview.test.ts"
     },
     {
@@ -7150,7 +7160,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "src_db_space_overview_formatcnyreference",
-      "community": 459,
+      "community": 1051,
       "norm_label": "formatcnyreference()"
     },
     {
@@ -7170,7 +7180,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "src_db_space_overview_getspaceoverview",
-      "community": 1055,
+      "community": 1051,
       "norm_label": "getspaceoverview()"
     },
     {
@@ -7200,7 +7210,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_spacereminders",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "spacereminders.ts"
     },
     {
@@ -7210,7 +7220,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_db_spacereminders_db",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "db"
     },
     {
@@ -7220,7 +7230,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_db_spacereminders_spaceexpiryreminderrow",
-      "community": 21,
+      "community": 1040,
       "norm_label": "spaceexpiryreminderrow"
     },
     {
@@ -7230,7 +7240,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_db_spacereminders_listspaceexpiryremindercandidates",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "listspaceexpiryremindercandidates()"
     },
     {
@@ -7240,7 +7250,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "src_db_spacereminders_listduespaceexpiryreminders",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "listduespaceexpiryreminders()"
     },
     {
@@ -7250,7 +7260,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "src_db_spacereminders_getrandomspaceexpiryreminderrow",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "getrandomspaceexpiryreminderrow()"
     },
     {
@@ -7260,7 +7270,7 @@
       "source_location": "L132",
       "_origin": "ast",
       "id": "src_db_spacereminders_wasspaceexpiryremindersent",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "wasspaceexpiryremindersent()"
     },
     {
@@ -7280,7 +7290,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_db_spaces_query_test",
-      "community": 27,
+      "community": 1055,
       "norm_label": "spaces.query.test.ts"
     },
     {
@@ -7380,7 +7390,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "src_db_spaces_calculateseatavailability",
-      "community": 1055,
+      "community": 1051,
       "norm_label": "calculateseatavailability()"
     },
     {
@@ -7420,7 +7430,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "src_db_spaces_getspacedetail",
-      "community": 3,
+      "community": 72,
       "norm_label": "getspacedetail()"
     },
     {
@@ -7430,7 +7440,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "src_db_spaces_updatespacerow",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "updatespacerow()"
     },
     {
@@ -7440,7 +7450,7 @@
       "source_location": "L180",
       "_origin": "ast",
       "id": "src_db_spaces_updatespaceifcurrent",
-      "community": 3,
+      "community": 72,
       "norm_label": "updatespaceifcurrent()"
     },
     {
@@ -7450,7 +7460,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "src_db_spaces_updatemotheraccountemail",
-      "community": 3,
+      "community": 72,
       "norm_label": "updatemotheraccountemail()"
     },
     {
@@ -7460,7 +7470,7 @@
       "source_location": "L196",
       "_origin": "ast",
       "id": "src_db_spaces_deletespacecascade",
-      "community": 3,
+      "community": 1055,
       "norm_label": "deletespacecascade()"
     },
     {
@@ -7740,7 +7750,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "src_lib_currencies_currencymeta",
-      "community": 459,
+      "community": 4,
       "norm_label": "currencymeta"
     },
     {
@@ -7780,7 +7790,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "src_lib_currencies_formatcurrencyminor",
-      "community": 459,
+      "community": 1051,
       "norm_label": "formatcurrencyminor()"
     },
     {
@@ -8040,7 +8050,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "src_lib_email_rich_text_sanitizerichtexthtml",
-      "community": 21,
+      "community": 22,
       "norm_label": "sanitizerichtexthtml()"
     },
     {
@@ -8140,7 +8150,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_content_spaceexpiryremindervalues",
-      "community": 21,
+      "community": 1040,
       "norm_label": "spaceexpiryremindervalues"
     },
     {
@@ -8160,7 +8170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_test",
-      "community": 21,
+      "community": 1040,
       "norm_label": "space-expiry-reminder.test.ts"
     },
     {
@@ -8170,7 +8180,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_test_row",
-      "community": 21,
+      "community": 1040,
       "norm_label": "row"
     },
     {
@@ -8180,7 +8190,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder",
-      "community": 21,
+      "community": 1040,
       "norm_label": "space-expiry-reminder.ts"
     },
     {
@@ -8190,7 +8200,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_spaceexpiryreminderemail",
-      "community": 21,
+      "community": 1040,
       "norm_label": "spaceexpiryreminderemail"
     },
     {
@@ -8200,7 +8210,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_spaceexpiryremindertemplate",
-      "community": 21,
+      "community": 1040,
       "norm_label": "spaceexpiryremindertemplate"
     },
     {
@@ -8210,7 +8220,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_templatevalues",
-      "community": 21,
+      "community": 1040,
       "norm_label": "templatevalues()"
     },
     {
@@ -8220,7 +8230,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_renderspaceexpiryremindertemplate",
-      "community": 21,
+      "community": 1040,
       "norm_label": "renderspaceexpiryremindertemplate()"
     },
     {
@@ -8230,7 +8240,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "src_lib_email_space_expiry_reminder_composespaceexpiryreminderemail",
-      "community": 14,
+      "community": 1040,
       "norm_label": "composespaceexpiryreminderemail()"
     },
     {
@@ -8274,20 +8284,30 @@
       "norm_label": "period"
     },
     {
+      "label": "parsePeriod()",
+      "file_type": "code",
+      "source_file": "src/lib/expiry.ts",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "src_lib_expiry_parseperiod",
+      "community": 72,
+      "norm_label": "parseperiod()"
+    },
+    {
       "label": "expiryStatus",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L61",
+      "source_location": "L67",
       "_origin": "ast",
       "id": "src_lib_expiry_expirystatus",
-      "community": 72,
+      "community": 8,
       "norm_label": "expirystatus"
     },
     {
       "label": "ExpiryStatusWithDue",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L29",
+      "source_location": "L35",
       "_origin": "ast",
       "id": "src_lib_expiry_expirystatuswithdue",
       "community": 72,
@@ -8297,17 +8317,17 @@
       "label": "addPeriod()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L31",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "src_lib_expiry_addperiod",
-      "community": 3,
+      "community": 72,
       "norm_label": "addperiod()"
     },
     {
       "label": "monthlyPaymentDueDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L82",
+      "source_location": "L88",
       "_origin": "ast",
       "id": "src_lib_expiry_monthlypaymentduedate",
       "community": 72,
@@ -8317,7 +8337,7 @@
       "label": "nextMonthlyPaymentDueDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L89",
+      "source_location": "L95",
       "_origin": "ast",
       "id": "src_lib_expiry_nextmonthlypaymentduedate",
       "community": 72,
@@ -8327,7 +8347,7 @@
       "label": "addPeriodToDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L96",
+      "source_location": "L102",
       "_origin": "ast",
       "id": "src_lib_expiry_addperiodtodate",
       "community": 72,
@@ -8337,7 +8357,7 @@
       "label": "paymentDateInMonth()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L104",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "src_lib_expiry_paymentdateinmonth",
       "community": 72,
@@ -8347,7 +8367,7 @@
       "label": "nextPaymentDueDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L110",
+      "source_location": "L116",
       "_origin": "ast",
       "id": "src_lib_expiry_nextpaymentduedate",
       "community": 72,
@@ -8357,7 +8377,7 @@
       "label": "renewMonthlyPaymentDueDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L125",
+      "source_location": "L131",
       "_origin": "ast",
       "id": "src_lib_expiry_renewmonthlypaymentduedate",
       "community": 72,
@@ -8367,7 +8387,7 @@
       "label": "renewPaymentDueDate()",
       "file_type": "code",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L138",
+      "source_location": "L144",
       "_origin": "ast",
       "id": "src_lib_expiry_renewpaymentduedate",
       "community": 72,
@@ -8430,7 +8450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test",
-      "community": 16,
+      "community": 27,
       "norm_label": "frankfurter.test.ts"
     },
     {
@@ -8440,7 +8460,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_dbholder",
-      "community": 16,
+      "community": 27,
       "norm_label": "dbholder"
     },
     {
@@ -8450,7 +8470,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_db",
-      "community": 16,
+      "community": 27,
       "norm_label": "db()"
     },
     {
@@ -8460,7 +8480,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_fixed_usd_rates",
-      "community": 16,
+      "community": 27,
       "norm_label": "fixed_usd_rates"
     },
     {
@@ -8470,7 +8490,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_usd_rates",
-      "community": 16,
+      "community": 27,
       "norm_label": "usd_rates"
     },
     {
@@ -8480,7 +8500,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_valid_response",
-      "community": 16,
+      "community": 27,
       "norm_label": "valid_response"
     },
     {
@@ -8490,7 +8510,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_valid_cny_response",
-      "community": 16,
+      "community": 27,
       "norm_label": "valid_cny_response"
     },
     {
@@ -8500,7 +8520,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_okfetch",
-      "community": 16,
+      "community": 27,
       "norm_label": "okfetch()"
     },
     {
@@ -8510,7 +8530,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_lib_fx_frankfurter_test_seedcache",
-      "community": 16,
+      "community": 27,
       "norm_label": "seedcache()"
     },
     {
@@ -8927,7 +8947,7 @@
       "label": "Db",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L18",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_db",
       "community": 72,
@@ -8937,7 +8957,7 @@
       "label": "ChildAccountMutationContext",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L22",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_childaccountmutationcontext",
       "community": 72,
@@ -8947,7 +8967,7 @@
       "label": "ChildAccountMutationError",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_childaccountmutationerror",
       "community": 72,
@@ -8957,7 +8977,7 @@
       "label": "ChildAccountMutationResult",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_childaccountmutationresult",
       "community": 72,
@@ -8967,7 +8987,7 @@
       "label": "ChildAccountMutationFailure",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L39",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_childaccountmutationfailure",
       "community": 72,
@@ -8977,7 +8997,7 @@
       "label": "MonthlySnapshot",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L44",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_monthlysnapshot",
       "community": 72,
@@ -8987,7 +9007,7 @@
       "label": "failure()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L51",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_failure",
       "community": 72,
@@ -8997,7 +9017,7 @@
       "label": "computeMonthlySnapshot()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L55",
+      "source_location": "L56",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_computemonthlysnapshot",
       "community": 72,
@@ -9007,7 +9027,7 @@
       "label": "validateContact()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L82",
+      "source_location": "L83",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_validatecontact",
       "community": 72,
@@ -9017,7 +9037,7 @@
       "label": "childBillingPeriod()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L92",
+      "source_location": "L93",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_childbillingperiod",
       "community": 72,
@@ -9027,7 +9047,7 @@
       "label": "toChildValues()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L101",
+      "source_location": "L102",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_tochildvalues",
       "community": 72,
@@ -9037,7 +9057,7 @@
       "label": "existingBillingPeriod()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L127",
+      "source_location": "L128",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_existingbillingperiod",
       "community": 72,
@@ -9047,7 +9067,7 @@
       "label": "createChildAccount()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L147",
+      "source_location": "L135",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_createchildaccount",
       "community": 72,
@@ -9057,7 +9077,7 @@
       "label": "updateChildAccount()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L177",
+      "source_location": "L165",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_updatechildaccount",
       "community": 72,
@@ -9067,7 +9087,7 @@
       "label": "renewChildAccount()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L223",
+      "source_location": "L211",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_renewchildaccount",
       "community": 72,
@@ -9077,7 +9097,7 @@
       "label": "deleteChildAccount()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L251",
+      "source_location": "L239",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_deletechildaccount",
       "community": 72,
@@ -9087,7 +9107,7 @@
       "label": "updateMotherSeat()",
       "file_type": "code",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L263",
+      "source_location": "L251",
       "_origin": "ast",
       "id": "src_lib_mutations_child_accounts_updatemotherseat",
       "community": 72,
@@ -9100,7 +9120,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_test",
-      "community": 3,
+      "community": 1031,
       "norm_label": "spaces.test.ts"
     },
     {
@@ -9110,7 +9130,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces",
-      "community": 3,
+      "community": 72,
       "norm_label": "spaces.ts"
     },
     {
@@ -9120,7 +9140,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_db",
-      "community": 3,
+      "community": 72,
       "norm_label": "db"
     },
     {
@@ -9130,7 +9150,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_spacemutationcontext",
-      "community": 3,
+      "community": 72,
       "norm_label": "spacemutationcontext"
     },
     {
@@ -9140,7 +9160,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_spacemutationerror",
-      "community": 3,
+      "community": 72,
       "norm_label": "spacemutationerror"
     },
     {
@@ -9150,7 +9170,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_spacemutationresult",
-      "community": 3,
+      "community": 72,
       "norm_label": "spacemutationresult"
     },
     {
@@ -9160,7 +9180,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_failure",
-      "community": 3,
+      "community": 72,
       "norm_label": "failure()"
     },
     {
@@ -9170,7 +9190,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_validatepaymentchannel",
-      "community": 3,
+      "community": 72,
       "norm_label": "validatepaymentchannel()"
     },
     {
@@ -9180,7 +9200,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_spacesnapshot",
-      "community": 3,
+      "community": 72,
       "norm_label": "spacesnapshot"
     },
     {
@@ -9190,7 +9210,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_tospacevalues",
-      "community": 3,
+      "community": 72,
       "norm_label": "tospacevalues()"
     },
     {
@@ -9200,67 +9220,67 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_spaceperiod",
-      "community": 3,
+      "community": 72,
       "norm_label": "spaceperiod()"
     },
     {
       "label": "createSpace()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L95",
+      "source_location": "L86",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_createspace",
-      "community": 3,
+      "community": 72,
       "norm_label": "createspace()"
     },
     {
       "label": "updateSpace()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L124",
+      "source_location": "L115",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_updatespace",
-      "community": 3,
+      "community": 72,
       "norm_label": "updatespace()"
     },
     {
       "label": "renewSpace()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L169",
+      "source_location": "L160",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_renewspace",
-      "community": 3,
+      "community": 72,
       "norm_label": "renewspace()"
     },
     {
       "label": "prepareSpaceRenewal()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L181",
+      "source_location": "L172",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_preparespacerenewal",
-      "community": 3,
+      "community": 72,
       "norm_label": "preparespacerenewal()"
     },
     {
       "label": "applySpaceRenewal()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L215",
+      "source_location": "L206",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_applyspacerenewal",
-      "community": 3,
+      "community": 72,
       "norm_label": "applyspacerenewal()"
     },
     {
       "label": "deleteSpace()",
       "file_type": "code",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L220",
+      "source_location": "L211",
       "_origin": "ast",
       "id": "src_lib_mutations_spaces_deletespace",
-      "community": 3,
+      "community": 72,
       "norm_label": "deletespace()"
     },
     {
@@ -9270,7 +9290,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_payment_channel",
-      "community": 1061,
+      "community": 13,
       "norm_label": "payment-channel.ts"
     },
     {
@@ -9280,7 +9300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_payment_channel_formatpaymentchannellabel",
-      "community": 1062,
+      "community": 13,
       "norm_label": "formatpaymentchannellabel()"
     },
     {
@@ -9290,7 +9310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_reminders_child_account_payment_reminder_job_test",
-      "community": 1057,
+      "community": 1031,
       "norm_label": "child-account-payment-reminder-job.test.ts"
     },
     {
@@ -9300,7 +9320,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "src_lib_reminders_child_account_payment_reminder_job_test_makechildaccount",
-      "community": 1057,
+      "community": 1031,
       "norm_label": "makechildaccount()"
     },
     {
@@ -9500,7 +9520,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler_test",
-      "community": 14,
+      "community": 30,
       "norm_label": "space-expiry-reminder-scheduler.test.ts"
     },
     {
@@ -9510,7 +9530,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler_test_jobs",
-      "community": 14,
+      "community": 30,
       "norm_label": "jobs"
     },
     {
@@ -9520,7 +9540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler",
-      "community": 14,
+      "community": 30,
       "norm_label": "space-expiry-reminder-scheduler.ts"
     },
     {
@@ -9530,7 +9550,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler_globalforreminderscheduler",
-      "community": 14,
+      "community": 30,
       "norm_label": "globalforreminderscheduler"
     },
     {
@@ -9540,7 +9560,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler_shouldstartscheduler",
-      "community": 14,
+      "community": 30,
       "norm_label": "shouldstartscheduler()"
     },
     {
@@ -9550,7 +9570,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_lib_reminders_space_expiry_reminder_scheduler_startspaceexpiryreminderscheduler",
-      "community": 14,
+      "community": 30,
       "norm_label": "startspaceexpiryreminderscheduler()"
     },
     {
@@ -9590,7 +9610,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_renewals_confirmation_test",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "confirmation.test.ts"
     },
     {
@@ -9600,7 +9620,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "src_lib_renewals_confirmation_test_now",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "now"
     },
     {
@@ -9617,17 +9637,17 @@
       "label": "makeChild()",
       "file_type": "code",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L152",
+      "source_location": "L165",
       "_origin": "ast",
       "id": "src_lib_renewals_confirmation_test_makechild",
-      "community": 1057,
+      "community": 1055,
       "norm_label": "makechild()"
     },
     {
       "label": "childCredential()",
       "file_type": "code",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L161",
+      "source_location": "L174",
       "_origin": "ast",
       "id": "src_lib_renewals_confirmation_test_childcredential",
       "community": 72,
@@ -9814,20 +9834,10 @@
       "norm_label": "renewaltarget"
     },
     {
-      "label": "validPeriod()",
-      "file_type": "code",
-      "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L23",
-      "_origin": "ast",
-      "id": "src_lib_renewals_target_validperiod",
-      "community": 72,
-      "norm_label": "validperiod()"
-    },
-    {
       "label": "getRenewalTarget()",
       "file_type": "code",
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L28",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "src_lib_renewals_target_getrenewaltarget",
       "community": 72,
@@ -9837,7 +9847,7 @@
       "label": "renewalNewDate()",
       "file_type": "code",
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L52",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "src_lib_renewals_target_renewalnewdate",
       "community": 72,
@@ -9890,7 +9900,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "src_lib_space_date_time_spacedatetimetodate",
-      "community": 1062,
+      "community": 1052,
       "norm_label": "spacedatetimetodate()"
     },
     {
@@ -10000,7 +10010,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_usd_snapshot",
-      "community": 459,
+      "community": 72,
       "norm_label": "usd-snapshot.ts"
     },
     {
@@ -10010,7 +10020,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_lib_usd_snapshot_db",
-      "community": 459,
+      "community": 72,
       "norm_label": "db"
     },
     {
@@ -10020,7 +10030,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "src_lib_usd_snapshot_frozenusdsnapshot",
-      "community": 459,
+      "community": 72,
       "norm_label": "frozenusdsnapshot"
     },
     {
@@ -10030,7 +10040,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_lib_usd_snapshot_frozenusdsnapshotresult",
-      "community": 459,
+      "community": 72,
       "norm_label": "frozenusdsnapshotresult"
     },
     {
@@ -10040,7 +10050,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "src_lib_usd_snapshot_freezeusdsnapshot",
-      "community": 3,
+      "community": 72,
       "norm_label": "freezeusdsnapshot()"
     },
     {
@@ -10050,7 +10060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_utils",
-      "community": 22,
+      "community": 5,
       "norm_label": "utils.ts"
     },
     {
@@ -10160,7 +10170,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_lib_validation_childaccount_childaccountformschema",
-      "community": 462,
+      "community": 10,
       "norm_label": "childaccountformschema"
     },
     {
@@ -10180,7 +10190,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_lib_validation_childaccount_childaccountforminput",
-      "community": 462,
+      "community": 10,
       "norm_label": "childaccountforminput"
     },
     {
@@ -10520,7 +10530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_test_db_harness",
-      "community": 27,
+      "community": 1031,
       "norm_label": "db-harness.ts"
     },
     {
@@ -10530,7 +10540,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_test_db_harness_createtestdb",
-      "community": 27,
+      "community": 1031,
       "norm_label": "createtestdb()"
     },
     {
@@ -37609,7 +37619,7 @@
       "weight": 1.0,
       "context": "import",
       "source": "package_dependencies_sonner",
-      "target": "src_components_ui_sonner",
+      "target": "c9_theme_aware_toasts",
       "confidence_score": 1.0
     },
     {
@@ -45217,7 +45227,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L8",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_app_api_renewal_confirmation_route",
@@ -45228,7 +45238,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L8",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_app_api_renewal_confirmation_route_get",
@@ -45239,7 +45249,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L8",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_app_api_renewal_confirmation_route_post",
@@ -45249,7 +45259,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L5",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_app_api_renewal_confirmation_route_test_db",
@@ -45259,10 +45269,120 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.test.ts",
-      "source_location": "L4",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_app_api_renewal_confirmation_route_test_state",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_channels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_channels_insertchannel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_childaccounts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_childaccounts_insertchildaccount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_seed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_seed_seedcurrencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_settings_setrenewalbaseurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_spaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_db_spaces_insertspacewithmother",
       "confidence_score": 1.0
     },
     {
@@ -45285,6 +45405,28 @@
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_test",
       "target": "src_lib_auth_createsessiontoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_lib_renewals_confirmation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_lib_renewals_confirmation_issuerenewallink",
       "confidence_score": 1.0
     },
     {
@@ -45324,7 +45466,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_get",
@@ -45334,7 +45476,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_inputschema",
@@ -45344,7 +45486,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_post",
@@ -45354,7 +45496,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L9",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_privateheaders",
@@ -45364,7 +45506,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_respond",
@@ -45400,7 +45542,7 @@
       "source_location": "L4",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
-      "target": "src_lib_admin_session",
+      "target": "src_db_settings",
       "confidence_score": 1.0
     },
     {
@@ -45409,6 +45551,28 @@
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
       "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route",
+      "target": "src_db_settings_getrenewalbaseurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route",
+      "target": "src_lib_admin_session",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_lib_admin_session_isadminsession",
@@ -45422,7 +45586,7 @@
       "source_location": "L5",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
-      "target": "src_lib_renewals_confirmation",
+      "target": "src_lib_renewal_links",
       "confidence_score": 1.0
     },
     {
@@ -45431,6 +45595,28 @@
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
       "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route",
+      "target": "src_lib_renewal_links_normalizerenewalbaseurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route",
+      "target": "src_lib_renewals_confirmation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_lib_renewals_confirmation_confirmrenewal",
@@ -45441,7 +45627,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L5",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_lib_renewals_confirmation_previewrenewal",
@@ -45452,7 +45638,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L15",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_get",
       "target": "src_app_api_renewal_confirmation_route_respond",
@@ -45463,7 +45649,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L21",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_app_api_renewal_confirmation_route_respond",
@@ -45475,7 +45661,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L15",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_get",
       "target": "src_lib_admin_session_isadminsession"
@@ -45486,7 +45672,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_get",
       "target": "src_lib_renewals_confirmation_previewrenewal"
@@ -45497,7 +45683,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L21",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_post",
+      "target": "src_db_settings_getrenewalbaseurl"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_lib_admin_session_isadminsession"
@@ -45508,7 +45705,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L33",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_post",
+      "target": "src_lib_renewal_links_normalizerenewalbaseurl"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/api/renewal-confirmation/route.ts",
+      "source_location": "L37",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_lib_renewals_confirmation_confirmrenewal"
@@ -59310,7 +59518,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L102",
+      "source_location": "L101",
       "weight": 1.0,
       "source": "src_db_childaccounts",
       "target": "src_db_childaccounts_deletechildaccount",
@@ -59370,6 +59578,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/db/childAccounts.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "src_db_childaccounts",
+      "target": "src_db_childaccounts_normalizechildupdate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/db/childAccounts.ts",
       "source_location": "L74",
       "weight": 1.0,
       "source": "src_db_childaccounts",
@@ -59380,7 +59598,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L106",
+      "source_location": "L105",
       "weight": 1.0,
       "source": "src_db_childaccounts",
       "target": "src_db_childaccounts_updatechildifcurrent",
@@ -59390,7 +59608,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L111",
+      "source_location": "L110",
       "weight": 1.0,
       "source": "src_db_childaccounts",
       "target": "src_db_childaccounts_updatemotherseat",
@@ -59555,9 +59773,9 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/db/childAccounts.ts",
-      "source_location": "L90",
+      "source_location": "L95",
       "weight": 1.0,
-      "source": "src_db_childaccounts_updatechildaccount",
+      "source": "src_db_childaccounts_normalizechildupdate",
       "target": "src_db_childaccounts_isseattypelocked",
       "confidence_score": 1.0
     },
@@ -59600,7 +59818,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L255",
+      "source_location": "L243",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_deletechildaccount",
       "target": "src_db_childaccounts_getchildaccount"
@@ -59611,7 +59829,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L228",
+      "source_location": "L216",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_db_childaccounts_getchildaccount"
@@ -59633,7 +59851,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L182",
+      "source_location": "L170",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_db_childaccounts_getchildaccount"
@@ -59666,7 +59884,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L30",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "src_lib_renewals_target_getrenewaltarget",
       "target": "src_db_childaccounts_getchildaccount"
@@ -59721,7 +59939,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L160",
+      "source_location": "L148",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_db_childaccounts_insertchildaccount"
@@ -59775,10 +59993,21 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L153",
+      "source_location": "L166",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_test_makechild",
       "target": "src_db_childaccounts_insertchildaccount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/db/childAccounts.ts",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "src_db_childaccounts_updatechildaccount",
+      "target": "src_db_childaccounts_normalizechildupdate",
       "confidence_score": 1.0
     },
     {
@@ -59790,6 +60019,17 @@
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_test",
       "target": "src_db_childaccounts_updatechildaccount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/db/childAccounts.ts",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "src_db_childaccounts_updatechildifcurrent",
+      "target": "src_db_childaccounts_normalizechildupdate",
       "confidence_score": 1.0
     },
     {
@@ -59831,7 +60071,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L238",
+      "source_location": "L226",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_db_childaccounts_updatechildifcurrent"
@@ -59842,7 +60082,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L212",
+      "source_location": "L200",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_db_childaccounts_updatechildifcurrent"
@@ -60193,7 +60433,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L33",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "src_lib_renewals_target_getrenewaltarget",
       "target": "src_db_currencies_getcurrencyminorunit"
@@ -64833,7 +65073,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L115",
+      "source_location": "L106",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_db_spaces_insertspacewithmother"
@@ -64921,7 +65161,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L152",
+      "source_location": "L140",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_db_spaces_getspacedetail"
@@ -64932,7 +65172,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L268",
+      "source_location": "L256",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatemotherseat",
       "target": "src_db_spaces_getspacedetail"
@@ -64954,7 +65194,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L182",
+      "source_location": "L173",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_preparespacerenewal",
       "target": "src_db_spaces_getspacedetail"
@@ -64965,7 +65205,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L129",
+      "source_location": "L120",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_db_spaces_getspacedetail"
@@ -64998,7 +65238,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L32",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "src_lib_renewals_target_getrenewaltarget",
       "target": "src_db_spaces_getspacedetail"
@@ -65053,7 +65293,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L216",
+      "source_location": "L207",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_applyspacerenewal",
       "target": "src_db_spaces_updatespaceifcurrent"
@@ -65064,7 +65304,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L160",
+      "source_location": "L151",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_db_spaces_updatespaceifcurrent"
@@ -65086,7 +65326,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L161",
+      "source_location": "L152",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_db_spaces_updatemotheraccountemail"
@@ -65108,7 +65348,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L225",
+      "source_location": "L216",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_deletespace",
       "target": "src_db_spaces_deletespacecascade"
@@ -67081,7 +67321,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L31",
+      "source_location": "L37",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_addperiod",
@@ -67091,7 +67331,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L96",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_addperiodtodate",
@@ -67101,7 +67341,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L61",
+      "source_location": "L67",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_expirystatus",
@@ -67111,7 +67351,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L29",
+      "source_location": "L35",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_expirystatuswithdue",
@@ -67121,7 +67361,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L82",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_monthlypaymentduedate",
@@ -67131,7 +67371,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L89",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_nextmonthlypaymentduedate",
@@ -67141,7 +67381,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L110",
+      "source_location": "L116",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_nextpaymentduedate",
@@ -67151,7 +67391,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L104",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "src_lib_expiry",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/expiry.ts",
+      "source_location": "L110",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_paymentdateinmonth",
@@ -67181,7 +67431,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L125",
+      "source_location": "L131",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_renewmonthlypaymentduedate",
@@ -67191,7 +67441,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L138",
+      "source_location": "L144",
       "weight": 1.0,
       "source": "src_lib_expiry",
       "target": "src_lib_expiry_renewpaymentduedate",
@@ -67297,12 +67547,78 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/mutations/child-accounts.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_lib_mutations_child_accounts",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/mutations/child-accounts.ts",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "src_lib_mutations_child_accounts_existingbillingperiod",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/mutations/spaces.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_lib_mutations_spaces",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/mutations/spaces.ts",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "src_lib_mutations_spaces_spaceperiod",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/renewals/target.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_lib_renewals_target",
+      "target": "src_lib_expiry_parseperiod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/renewals/target.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "src_lib_renewals_target_getrenewaltarget",
+      "target": "src_lib_expiry_parseperiod"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L67",
+      "source_location": "L73",
       "weight": 1.0,
       "source": "src_lib_expiry_expirystatus",
       "target": "src_lib_space_date_time_spacedatetimetodate"
@@ -67313,7 +67629,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L32",
+      "source_location": "L38",
       "weight": 1.0,
       "source": "src_lib_expiry_addperiod",
       "target": "src_lib_space_date_time_spacedatetimetodate"
@@ -67335,7 +67651,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L110",
+      "source_location": "L101",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_expiry_addperiod"
@@ -67346,7 +67662,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L207",
+      "source_location": "L198",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_preparespacerenewal",
       "target": "src_lib_expiry_addperiod"
@@ -67357,7 +67673,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L138",
+      "source_location": "L129",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_expiry_addperiod"
@@ -67379,7 +67695,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L53",
+      "source_location": "L48",
       "weight": 1.0,
       "source": "src_lib_renewals_target_renewalnewdate",
       "target": "src_lib_expiry_addperiod"
@@ -67400,7 +67716,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L86",
+      "source_location": "L92",
       "weight": 1.0,
       "source": "src_lib_expiry_monthlypaymentduedate",
       "target": "src_lib_expiry_paymentdateinmonth",
@@ -67411,7 +67727,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L93",
+      "source_location": "L99",
       "weight": 1.0,
       "source": "src_lib_expiry_nextmonthlypaymentduedate",
       "target": "src_lib_expiry_nextpaymentduedate",
@@ -67422,7 +67738,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L119",
+      "source_location": "L125",
       "weight": 1.0,
       "source": "src_lib_expiry_nextpaymentduedate",
       "target": "src_lib_expiry_addperiodtodate",
@@ -67433,7 +67749,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L116",
+      "source_location": "L122",
       "weight": 1.0,
       "source": "src_lib_expiry_nextpaymentduedate",
       "target": "src_lib_expiry_paymentdateinmonth",
@@ -67445,7 +67761,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L115",
+      "source_location": "L121",
       "weight": 1.0,
       "source": "src_lib_expiry_nextpaymentduedate",
       "target": "src_lib_space_date_time_spacedatetimetodate"
@@ -67455,7 +67771,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L146",
+      "source_location": "L152",
       "weight": 1.0,
       "source": "src_lib_expiry_renewpaymentduedate",
       "target": "src_lib_expiry_nextpaymentduedate",
@@ -67478,7 +67794,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L166",
+      "source_location": "L154",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_expiry_nextpaymentduedate"
@@ -67489,7 +67805,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L193",
+      "source_location": "L181",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_expiry_nextpaymentduedate"
@@ -67499,7 +67815,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/expiry.ts",
-      "source_location": "L130",
+      "source_location": "L136",
       "weight": 1.0,
       "source": "src_lib_expiry_renewmonthlypaymentduedate",
       "target": "src_lib_expiry_renewpaymentduedate",
@@ -67522,7 +67838,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L239",
+      "source_location": "L227",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_lib_expiry_renewpaymentduedate"
@@ -67544,7 +67860,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L54",
+      "source_location": "L49",
       "weight": 1.0,
       "source": "src_lib_renewals_target_renewalnewdate",
       "target": "src_lib_expiry_renewpaymentduedate"
@@ -68685,7 +69001,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_childaccountmutationcontext",
@@ -68695,7 +69011,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_childaccountmutationerror",
@@ -68705,7 +69021,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_childaccountmutationfailure",
@@ -68715,7 +69031,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_childaccountmutationresult",
@@ -68725,7 +69041,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L92",
+      "source_location": "L93",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_childbillingperiod",
@@ -68735,7 +69051,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L55",
+      "source_location": "L56",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_computemonthlysnapshot",
@@ -68745,7 +69061,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L147",
+      "source_location": "L135",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_createchildaccount",
@@ -68755,7 +69071,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_db",
@@ -68765,7 +69081,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L251",
+      "source_location": "L239",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_deletechildaccount",
@@ -68775,7 +69091,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L127",
+      "source_location": "L128",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_existingbillingperiod",
@@ -68785,7 +69101,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L51",
+      "source_location": "L52",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -68795,7 +69111,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L44",
+      "source_location": "L45",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_monthlysnapshot",
@@ -68805,7 +69121,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L223",
+      "source_location": "L211",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_renewchildaccount",
@@ -68815,7 +69131,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L101",
+      "source_location": "L102",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_tochildvalues",
@@ -68825,7 +69141,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L177",
+      "source_location": "L165",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_updatechildaccount",
@@ -68835,7 +69151,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L263",
+      "source_location": "L251",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_updatemotherseat",
@@ -68845,7 +69161,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L82",
+      "source_location": "L83",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_mutations_child_accounts_validatecontact",
@@ -68856,7 +69172,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_usd_snapshot",
@@ -68867,7 +69183,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_usd_snapshot_freezeusdsnapshot",
@@ -68878,7 +69194,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_validation_childaccount",
@@ -68889,7 +69205,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_validation_childaccount_childaccountforminput",
@@ -68900,7 +69216,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_validation_motheraccount",
@@ -68911,7 +69227,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts",
       "target": "src_lib_validation_motheraccount_motherseatforminput",
@@ -68934,20 +69250,9 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L173",
+      "source_location": "L161",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
-      "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
-    },
-    {
-      "relation": "references",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L259",
-      "weight": 1.0,
-      "source": "src_lib_mutations_child_accounts_deletechildaccount",
       "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
     },
     {
@@ -68958,6 +69263,17 @@
       "source_file": "src/lib/mutations/child-accounts.ts",
       "source_location": "L247",
       "weight": 1.0,
+      "source": "src_lib_mutations_child_accounts_deletechildaccount",
+      "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/mutations/child-accounts.ts",
+      "source_location": "L235",
+      "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
     },
@@ -68967,7 +69283,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L219",
+      "source_location": "L207",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
@@ -68978,7 +69294,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L272",
+      "source_location": "L260",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatemotherseat",
       "target": "src_lib_mutations_child_accounts_childaccountmutationcontext"
@@ -68988,7 +69304,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_computemonthlysnapshot",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -68999,7 +69315,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L153",
+      "source_location": "L141",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69010,7 +69326,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L256",
+      "source_location": "L244",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_deletechildaccount",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69021,7 +69337,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L138",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_existingbillingperiod",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69032,7 +69348,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L229",
+      "source_location": "L217",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69043,7 +69359,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L183",
+      "source_location": "L171",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69054,7 +69370,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L269",
+      "source_location": "L257",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatemotherseat",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69065,7 +69381,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L87",
+      "source_location": "L88",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_validatecontact",
       "target": "src_lib_mutations_child_accounts_failure",
@@ -69076,7 +69392,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L62",
+      "source_location": "L63",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_computemonthlysnapshot",
       "target": "src_lib_usd_snapshot_freezeusdsnapshot",
@@ -69087,7 +69403,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L155",
+      "source_location": "L143",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_mutations_child_accounts_computemonthlysnapshot",
@@ -69098,7 +69414,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L201",
+      "source_location": "L189",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_computemonthlysnapshot",
@@ -69109,7 +69425,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L157",
+      "source_location": "L145",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_mutations_child_accounts_validatecontact",
@@ -69120,7 +69436,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L209",
+      "source_location": "L197",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_validatecontact",
@@ -69131,7 +69447,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L168",
+      "source_location": "L156",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_mutations_child_accounts_childbillingperiod",
@@ -69142,7 +69458,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L195",
+      "source_location": "L183",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_childbillingperiod",
@@ -69153,7 +69469,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L162",
+      "source_location": "L150",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_createchildaccount",
       "target": "src_lib_mutations_child_accounts_tochildvalues",
@@ -69164,7 +69480,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L216",
+      "source_location": "L204",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_updatechildaccount",
       "target": "src_lib_mutations_child_accounts_tochildvalues",
@@ -69175,7 +69491,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/child-accounts.ts",
-      "source_location": "L232",
+      "source_location": "L220",
       "weight": 1.0,
       "source": "src_lib_mutations_child_accounts_renewchildaccount",
       "target": "src_lib_mutations_child_accounts_existingbillingperiod",
@@ -69273,7 +69589,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L215",
+      "source_location": "L206",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_applyspacerenewal",
@@ -69283,7 +69599,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L95",
+      "source_location": "L86",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_createspace",
@@ -69303,7 +69619,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L220",
+      "source_location": "L211",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_deletespace",
@@ -69323,7 +69639,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L181",
+      "source_location": "L172",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_preparespacerenewal",
@@ -69333,7 +69649,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L169",
+      "source_location": "L160",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_renewspace",
@@ -69403,7 +69719,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L124",
+      "source_location": "L115",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces",
       "target": "src_lib_mutations_spaces_updatespace",
@@ -69491,7 +69807,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L120",
+      "source_location": "L111",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_mutations_spaces_spacemutationcontext"
@@ -69502,7 +69818,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L235",
+      "source_location": "L226",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_deletespace",
       "target": "src_lib_mutations_spaces_spacemutationcontext"
@@ -69513,7 +69829,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L177",
+      "source_location": "L168",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_renewspace",
       "target": "src_lib_mutations_spaces_spacemutationcontext"
@@ -69524,7 +69840,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L165",
+      "source_location": "L156",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_mutations_spaces_spacemutationcontext"
@@ -69534,7 +69850,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L217",
+      "source_location": "L208",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_applyspacerenewal",
       "target": "src_lib_mutations_spaces_failure",
@@ -69545,7 +69861,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L107",
+      "source_location": "L98",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_mutations_spaces_failure",
@@ -69556,7 +69872,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L227",
+      "source_location": "L218",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_deletespace",
       "target": "src_lib_mutations_spaces_failure",
@@ -69567,7 +69883,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L183",
+      "source_location": "L174",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_preparespacerenewal",
       "target": "src_lib_mutations_spaces_failure",
@@ -69578,7 +69894,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L89",
+      "source_location": "L83",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_spaceperiod",
       "target": "src_lib_mutations_spaces_failure",
@@ -69589,7 +69905,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L130",
+      "source_location": "L121",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_mutations_spaces_failure",
@@ -69611,7 +69927,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L99",
+      "source_location": "L90",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_mutations_spaces_validatepaymentchannel",
@@ -69622,7 +69938,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L132",
+      "source_location": "L123",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_mutations_spaces_validatepaymentchannel",
@@ -69633,7 +69949,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L117",
+      "source_location": "L108",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_mutations_spaces_tospacevalues",
@@ -69644,7 +69960,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L160",
+      "source_location": "L151",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_mutations_spaces_tospacevalues",
@@ -69655,7 +69971,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L186",
+      "source_location": "L177",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_preparespacerenewal",
       "target": "src_lib_mutations_spaces_spaceperiod",
@@ -69667,7 +69983,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L105",
+      "source_location": "L96",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_createspace",
       "target": "src_lib_usd_snapshot_freezeusdsnapshot"
@@ -69678,7 +69994,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L147",
+      "source_location": "L138",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_updatespace",
       "target": "src_lib_usd_snapshot_freezeusdsnapshot"
@@ -69688,7 +70004,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L176",
+      "source_location": "L167",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_renewspace",
       "target": "src_lib_mutations_spaces_applyspacerenewal",
@@ -69699,7 +70015,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L174",
+      "source_location": "L165",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_renewspace",
       "target": "src_lib_mutations_spaces_preparespacerenewal",
@@ -69722,7 +70038,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/mutations/spaces.ts",
-      "source_location": "L197",
+      "source_location": "L188",
       "weight": 1.0,
       "source": "src_lib_mutations_spaces_preparespacerenewal",
       "target": "src_lib_usd_snapshot_freezeusdsnapshot"
@@ -70478,7 +70794,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L161",
+      "source_location": "L174",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_test",
       "target": "src_lib_renewals_confirmation_test_childcredential",
@@ -70488,7 +70804,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L152",
+      "source_location": "L165",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_test",
       "target": "src_lib_renewals_confirmation_test_makechild",
@@ -70541,7 +70857,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.test.ts",
-      "source_location": "L162",
+      "source_location": "L175",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_test_childcredential",
       "target": "src_lib_renewals_confirmation_issuerenewallink",
@@ -70892,7 +71208,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L70",
+      "source_location": "L68",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_target_getrenewaltarget"
@@ -70934,7 +71250,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L28",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_lib_renewals_target",
       "target": "src_lib_renewals_target_getrenewaltarget",
@@ -70964,7 +71280,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L52",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "src_lib_renewals_target",
       "target": "src_lib_renewals_target_renewalnewdate",
@@ -70978,27 +71294,6 @@
       "weight": 1.0,
       "source": "src_lib_renewals_target",
       "target": "src_lib_renewals_target_renewaltarget",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L23",
-      "weight": 1.0,
-      "source": "src_lib_renewals_target",
-      "target": "src_lib_renewals_target_validperiod",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/lib/renewals/target.ts",
-      "source_location": "L34",
-      "weight": 1.0,
-      "source": "src_lib_renewals_target_getrenewaltarget",
-      "target": "src_lib_renewals_target_validperiod",
       "confidence_score": 1.0
     },
     {
@@ -85600,5 +85895,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "23debaa4858592571cdd5cf5883912469ba4466b"
+  "built_at_commit": "d083b9231314b92b635678a4bb9f7485ab67e789"
 }

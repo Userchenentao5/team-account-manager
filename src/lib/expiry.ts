@@ -25,6 +25,12 @@ export type Period = {
   count: number;
 };
 
+export function parsePeriod(unit: unknown, count: unknown): Period | null {
+  if ((unit !== "month" && unit !== "quarter" && unit !== "year") ||
+      typeof count !== "number" || !Number.isInteger(count) || count <= 0) return null;
+  return { unit, count };
+}
+
 export type ExpiryStatus = "expired" | "soon" | "normal";
 export type ExpiryStatusWithDue = ExpiryStatus | "due";
 
