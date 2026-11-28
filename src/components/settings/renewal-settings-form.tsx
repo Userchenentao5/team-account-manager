@@ -30,7 +30,7 @@ export function RenewalSettingsForm({ baseUrl }: { baseUrl: string }) {
         <div className="space-y-2">
           <Label htmlFor="renewal-base-url">系统访问地址</Label>
           <Input id="renewal-base-url" type="url" value={value} onChange={e => setValue(e.target.value)} placeholder="https://accounts.example.com" aria-describedby="renewal-url-help" disabled={pending} className="text-base" />
-          <p id="renewal-url-help" className="text-sm text-muted-foreground">留空时继续发送普通提醒；填写后正式邮件可进入确认页。模板预览和测试邮件不可办理。</p>
+          <p id="renewal-url-help" className="text-sm text-muted-foreground">支持 HTTP 或 HTTPS，可填写当前访问系统的 IP 与端口。留空时继续发送普通提醒；模板预览和测试邮件不可办理。</p>
         </div>
         {message && <p role="status" className="text-sm">{message}</p>}
         <Button type="submit" disabled={pending} className="min-h-11">{pending ? "保存中…" : "保存确认入口"}</Button>

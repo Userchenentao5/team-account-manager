@@ -1730,18 +1730,18 @@
     "semantic_hash": ""
   },
   "src/actions/renewal-settings.test.ts": {
-    "mtime": 1795834312.303043,
-    "ast_hash": "ef8e767a516e884225cee35fbb50852e",
+    "mtime": 1795839980.5166497,
+    "ast_hash": "68d286f943fa78faf2f2ce690af3e7cd",
     "semantic_hash": ""
   },
   "src/actions/renewal-settings.ts": {
-    "mtime": 1795833558.2613332,
-    "ast_hash": "d300a994d6e8917f82bd4b43e371d278",
+    "mtime": 1795840011.734787,
+    "ast_hash": "32006e82d136f5f53182fb9cb99ea7eb",
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.test.ts": {
-    "mtime": 1795834932.9540093,
-    "ast_hash": "ef4de849194a21aa64f25b8d539ce629",
+    "mtime": 1795839980.5166497,
+    "ast_hash": "89dcdbeccf77a5356a69018c6cbe6c25",
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.ts": {
@@ -1760,8 +1760,8 @@
     "semantic_hash": ""
   },
   "src/components/settings/renewal-settings-form.tsx": {
-    "mtime": 1795833558.2628095,
-    "ast_hash": "733c0d635114c87b750429bb282e6583",
+    "mtime": 1795840011.7366722,
+    "ast_hash": "65655ba21d03ea5b0b73327569a4d568",
     "semantic_hash": ""
   },
   "src/lib/admin-session.ts": {
@@ -1770,8 +1770,8 @@
     "semantic_hash": ""
   },
   "src/lib/renewal-links.ts": {
-    "mtime": 1795833558.25813,
-    "ast_hash": "e53f414e6e294951ba7949821a0a72f2",
+    "mtime": 1795840011.734787,
+    "ast_hash": "269213165c1ba3471d77321a85bb2855",
     "semantic_hash": ""
   },
   "src/lib/renewals/confirmation.test.ts": {
@@ -1790,13 +1790,13 @@
     "semantic_hash": ""
   },
   "docs/operations/email-renewal-confirmation.md": {
-    "mtime": 1795834684.334773,
-    "ast_hash": "09c226ffce136a9b6c093506416044f9",
+    "mtime": 1795840011.7376747,
+    "ast_hash": "44a59a5f64b776137f5417d90e6b19b6",
     "semantic_hash": ""
   },
   "docs/specs/email-renewal-confirmation.md": {
-    "mtime": 1795833011.1650138,
-    "ast_hash": "0cca60d4e457af9012134d0dedf4984f",
+    "mtime": 1795840011.7366722,
+    "ast_hash": "12a89942c1f4f4e147e238420e84b5d5",
     "semantic_hash": ""
   },
   "graphify-out/memory/query_20261108_131434_\u5f53\u524d\u5b50\u8d26\u53f7\u5230\u671f\u63d0\u9192\u662f\u5426\u652f\u6301\u5bf9\u5e94\u7528\u6237\u7684\u4e2a\u4eba\u5fae\u4fe1.md": {

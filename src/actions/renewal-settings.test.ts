@@ -22,7 +22,7 @@ it("saves and clears the shared address, rejects unsafe URLs and unauthorized wr
   expect(getRenewalBaseUrl(ctx.db)).toBe("");
   expect(await updateRenewalSettings("https://billing.example.com/")).toEqual({ ok: true });
   expect(getRenewalBaseUrl(ctx.db)).toBe("https://billing.example.com");
-  for (const address of ["http://billing.example.com", "javascript:alert(1)", "https://user:pass@example.com", "https://example.com/?token=x", "https://example.com/#x"]) {
+  for (const address of ["ftp://billing.example.com", "javascript:alert(1)", "https://user:pass@example.com", "http://user:pass@example.com", "https://example.com/?token=x", "http://example.com/#x"]) {
     expect(await updateRenewalSettings(address)).toMatchObject({ ok: false });
     expect(getRenewalBaseUrl(ctx.db)).toBe("https://billing.example.com");
   }
@@ -32,4 +32,10 @@ it("saves and clears the shared address, rejects unsafe URLs and unauthorized wr
   state.token = await createSessionToken();
   expect(await updateRenewalSettings("")).toEqual({ ok: true });
   expect(getRenewalBaseUrl(ctx.db)).toBe("");
+});
+
+it.each(["http://198.51.100.42:3000", "http://intranet.example:3000", "https://billing.example.com"])("saves the explicitly configured address in production: %s", async address => {
+  vi.stubEnv("NODE_ENV", "production");
+  expect(await updateRenewalSettings(address + "/")).toEqual({ ok: true });
+  expect(getRenewalBaseUrl(ctx.db)).toBe(address);
 });

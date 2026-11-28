@@ -5,8 +5,7 @@ export function normalizeRenewalBaseUrl(input: unknown): string | null {
   if (!value) return "";
   try {
     const url = new URL(value);
-    const local = process.env.NODE_ENV !== "production" && url.hostname === "localhost";
-    if ((url.protocol !== "https:" && !(local && url.protocol === "http:")) ||
+    if ((url.protocol !== "https:" && url.protocol !== "http:") ||
         url.username || url.password || url.search || url.hash || url.pathname !== "/") return null;
     return url.origin;
   } catch { return null; }

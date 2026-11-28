@@ -42,7 +42,8 @@ it("accepts the trusted external HTTPS origin behind an internal HTTP reverse pr
   expect(await response.json()).toEqual({ status: "invalid" });
 });
 
-it("reads and confirms a real child through authenticated HTTP, then returns the same receipt", async () => {
+it.each(["https://billing.example.com", "http://198.51.100.42:3000"])("confirms a real child from the configured origin %s and returns the same receipt", async publicOrigin => {
+  setRenewalBaseUrl(ctx.db, publicOrigin);
   vi.useFakeTimers(); vi.setSystemTime(new Date(2026, 6, 13, 10));
   state.token = await createSessionToken();
   seedCurrencies(ctx.db);
@@ -57,7 +58,7 @@ it("reads and confirms a real child through authenticated HTTP, then returns the
   const preview = await read.json();
   expect(preview).toMatchObject({ status: "ready", newDate: "2026-08-13" });
   const request = () => new Request("http://localhost:3000/api/renewal-confirmation", { method: "POST",
-    headers: { origin: "https://billing.example.com", "content-type": "application/json" },
+    headers: { origin: publicOrigin, "content-type": "application/json" },
     body: JSON.stringify({ token, proof: preview.proof, receivedAmount: "12.00" }) });
   const completed = await (await POST(request())).json();
   expect(completed).toMatchObject({ status: "completed", newDate: "2026-08-13" });
