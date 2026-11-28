@@ -1,16 +1,16 @@
 # Graph Report - team-account-manager  (2026-11-28)
 
 ## Corpus Check
-- 354 files · ~226,503 words
+- 356 files · ~228,775 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 3412 nodes · 4662 edges · 1064 communities (207 shown, 857 thin omitted)
+- 3412 nodes · 4664 edges · 1066 communities (209 shown, 857 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4fff1178`
+- Built from commit: `f58df1ff`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1071,8 +1071,10 @@
 - [[_COMMUNITY_package.json|package.json]]
 - [[_COMMUNITY_status-threshold-form.test.tsx|status-threshold-form.test.tsx]]
 - [[_COMMUNITY_expiry.ts|expiry.ts]]
+- [[_COMMUNITY_channel-table.tsx|channel-table.tsx]]
 - [[_COMMUNITY_邮件续费确认的配置与运行|邮件续费确认的配置与运行]]
 - [[_COMMUNITY_Q 当前子账号到期提醒是否支持对应用户的个人微信|Q: 当前子账号到期提醒是否支持对应用户的个人微信]]
+- [[_COMMUNITY_Toaster|Toaster]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 105 edges
@@ -1101,7 +1103,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (1064 total, 857 thin omitted)
+## Communities (1066 total, 857 thin omitted)
 
 ### Community 0 - "UI Layout Utilities"
 Cohesion: 0.08
@@ -1112,12 +1114,12 @@ Cohesion: 0.24
 Nodes (10): formatAsOf(), formatRate(), RateTable(), RateTableProps, toPositiveNumber(), Alert(), AlertAction(), AlertDescription() (+2 more)
 
 ### Community 4 - "Money Formatting and Pages"
-Cohesion: 0.08
-Nodes (43): ArchiveDialog(), ChannelDialog(), ChannelStatusFilter, ChannelTableProps, DialogState, CurrencyDeleteDialog(), CurrencyDialog(), CurrencyTableProps (+35 more)
+Cohesion: 0.11
+Nodes (30): CurrencyDeleteDialog(), CurrencyDialog(), CurrencyTableProps, DialogState, ExpiringChildAccountTable(), ExpiringChildAccountTableProps, formatDays(), ExpiringSpaceTable() (+22 more)
 
 ### Community 5 - "Form and Dialog System"
-Cohesion: 0.09
-Nodes (47): errorText, MfaCodeInput(), ChannelDialogProps, CurrencyDialogProps, Enrollment, BILLING_PERIOD_OPTIONS, ChildAccountForm(), ChildAccountFormProps (+39 more)
+Cohesion: 0.10
+Nodes (42): ChannelDialogProps, CurrencyDialogProps, BILLING_PERIOD_OPTIONS, ChildAccountForm(), ChildAccountFormProps, ChildAccountFormValue, defaultValues(), localIsoDate() (+34 more)
 
 ### Community 6 - "Authentication and Rate Limits"
 Cohesion: 0.06
@@ -1132,8 +1134,8 @@ Cohesion: 0.11
 Nodes (24): RenewalRisksPage(), addBucket(), BucketSeed, childBillingPeriod(), ChildDashboardRow, ChildExpiryStatus, childNextPaymentDate(), DashboardCountSummary (+16 more)
 
 ### Community 10 - "Button and Delete Dialogs"
-Cohesion: 0.11
-Nodes (35): ArchiveDialogProps, CurrencyDeleteDialogProps, ChildAccountDeleteDialog(), ChildAccountDeleteDialogProps, BILLING_PERIOD_OPTIONS, billingPeriodLabel(), BillingPeriodValue, ChildAccountFormValue (+27 more)
+Cohesion: 0.19
+Nodes (18): ArchiveDialogProps, CurrencyDeleteDialogProps, ChildAccountDeleteDialogProps, SpaceDeleteDialog(), SpaceDeleteDialogProps, SpaceDetailActionsProps, AlertDialog(), AlertDialogAction() (+10 more)
 
 ### Community 11 - "Test Database and FX"
 Cohesion: 0.11
@@ -1217,7 +1219,7 @@ Nodes (6): Accepted Risks Log, Phase 05 - Security, Security Audit Trail, Sign-O
 
 ### Community 72 - "auth.ts"
 Cohesion: 0.05
-Nodes (86): updateRenewalSettings(), GET(), inputSchema, POST(), privateHeaders, respond(), metadata, RenewalConfirmationPage() (+78 more)
+Nodes (87): updateRenewalSettings(), GET(), inputSchema, POST(), privateHeaders, respond(), metadata, RenewalConfirmationPage() (+79 more)
 
 ### Community 73 - "sheet.tsx"
 Cohesion: 0.40
@@ -1839,6 +1841,10 @@ Nodes (6): Conventions, Issue tracker: GitHub, Pull requests as a triage surface
 Cohesion: 0.33
 Nodes (5): Before exploring, read these, Domain Docs, File structure, Flag ADR conflicts, Use the glossary's vocabulary
 
+### Community 1045 - "rate-table.tsx"
+Cohesion: 0.11
+Nodes (23): ChildAccountDeleteDialog(), BILLING_PERIOD_OPTIONS, billingPeriodLabel(), BillingPeriodValue, ChildAccountFormValue, ChildAccountTable(), ChildAccountTableProps, childBillingPeriod() (+15 more)
+
 ### Community 1046 - "index.ts"
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 帮我优化我的dashboard页面, Source Nodes
@@ -1899,6 +1905,10 @@ Nodes (5): engines, node, name, private, version
 Cohesion: 0.40
 Nodes (4): HOURS, MINUTES, TimePicker(), TimePickerProps
 
+### Community 1062 - "channel-table.tsx"
+Cohesion: 0.21
+Nodes (11): errorText, MfaCodeInput(), ArchiveDialog(), ChannelDialog(), ChannelStatusFilter, ChannelTableProps, DialogState, Enrollment (+3 more)
+
 ### Community 1063 - "邮件续费确认的配置与运行"
 Cohesion: 0.33
 Nodes (5): 凭证与日志, 启用, 操作与结果, 邮件续费确认的配置与运行, 验证
@@ -1927,17 +1937,17 @@ Nodes (4): Answer, Outcome, Q: 当前子账号到期提醒是否支持对应用�
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `UI Layout Utilities` to `FX Rate Runtime`, `Money Formatting and Pages`, `Form and Dialog System`, `Button and Delete Dialogs`, `space.ts`, `Data Tables and Tooltips`, `Child Reminder Rich Text`, `space-date-time.ts`?**
+- **Why does `cn()` connect `UI Layout Utilities` to `FX Rate Runtime`, `Money Formatting and Pages`, `Form and Dialog System`, `channel-table.tsx`, `Button and Delete Dialogs`, `space.ts`, `Data Tables and Tooltips`, `rate-table.tsx`, `Child Reminder Rich Text`, `space-date-time.ts`?**
   _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `Test Database and FX` to `UI Layout Utilities`, `Card Based Settings UI`, `package.json`?**
   _High betweenness centrality (0.005) - this node is a cross-community bridge._
-- **Why does `Button()` connect `Button and Delete Dialogs` to `UI Layout Utilities`, `FX Rate Runtime`, `Money Formatting and Pages`, `Form and Dialog System`, `space.ts`, `Data Tables and Tooltips`, `Child Reminder Rich Text`?**
+- **Why does `Button()` connect `Button and Delete Dialogs` to `UI Layout Utilities`, `FX Rate Runtime`, `Money Formatting and Pages`, `Form and Dialog System`, `channel-table.tsx`, `space.ts`, `Data Tables and Tooltips`, `rate-table.tsx`, `Child Reminder Rich Text`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **What connects `$schema`, `style`, `rsc` to the rest of the system?**
   _2285 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `UI Layout Utilities` be split into smaller, more focused modules?**
   _Cohesion score 0.07656341320864991 - nodes in this community are weakly interconnected._
 - **Should `Money Formatting and Pages` be split into smaller, more focused modules?**
-  _Cohesion score 0.07948568088836938 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11282051282051282 - nodes in this community are weakly interconnected._
 - **Should `Form and Dialog System` be split into smaller, more focused modules?**
-  _Cohesion score 0.09086538461538461 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09993011879804332 - nodes in this community are weakly interconnected._

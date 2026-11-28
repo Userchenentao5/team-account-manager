@@ -4,7 +4,8 @@ import { renewalReturnPath } from "@/lib/renewal-links";
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  if (pathname === "/api/renewal-confirmation") return NextResponse.next(); // The API performs its own session check and returns JSON 401.
+  // Only these two endpoints accept a scoped one-time email capability.
+  if (pathname === "/api/renewal-confirmation" || pathname === "/renewal-confirmation") return NextResponse.next();
 
   let authenticated = false;
   try {

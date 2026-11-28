@@ -12,10 +12,10 @@ export type CompletedRenewal = {
   status: "completed"; name: string; oldDate: string; newDate: string; spaceId: number;
 };
 export type ReadyRenewal = {
-  status: "ready"; target: RenewalTarget; newDate: string; proof: string;
+  status: "ready"; target: RenewalTarget; newDate: string; proof: string; authorization: "admin" | "bearer";
 };
 export type RenewalResult = ReadyRenewal | CompletedRenewal | {
-  status: "invalid" | "expired" | "changed" | "unavailable" | "error" | "amount-required" | "difference-required";
+  status: "invalid" | "expired" | "changed" | "unavailable" | "error" | "amount-required" | "difference-required" | "unauthorized" | "used";
 };
 export type ConfirmationInput = { token: string; proof: string; receivedAmount?: string; acceptDifference?: boolean };
 const tokenHash = (token: string) => createHash("sha256").update(token).digest("hex");
@@ -38,14 +38,14 @@ function findToken(db: RenewalDb, token: string) {
   return db.select().from(renewalToken).where(eq(renewalToken.tokenHash, tokenHash(token))).get();
 }
 
-export function issueRenewalLink(db: RenewalDb, kind: RenewalKind, targetId: number, recipientEmail: string, date: string, now = new Date()): string | undefined {
+export function issueRenewalLink(db: RenewalDb, kind: RenewalKind, targetId: number, recipientEmail: string, date: string, now = new Date(), authorization: "admin" | "bearer" = "bearer"): string | undefined {
   const base = normalizeRenewalBaseUrl(getRenewalBaseUrl(db));
   if (!base) return undefined;
   return db.transaction(tx => {
     const target = getRenewalTarget(tx, kind, targetId);
     if (!target || target.date !== date) return undefined;
     const token = randomBytes(32).toString("hex");
-    tx.insert(renewalToken).values({ tokenHash: tokenHash(token), kind, targetId, recipientEmail,
+    tx.insert(renewalToken).values({ tokenHash: tokenHash(token), authorization, kind, targetId, recipientEmail,
       billingRevision: target.revision, billingSnapshot: billingSnapshot(target), oldDate: date,
       createdAt: now.getTime(), expiresAt: now.getTime() + 7 * 24 * 60 * 60 * 1000 }).run();
     return `${base}/renewal-confirmation?token=${token}`;
@@ -56,11 +56,13 @@ export function listRenewalConfirmations(db: RenewalDb) {
   return db.select().from(renewalConfirmation).all();
 }
 
-export function previewRenewal(db: RenewalDb, token: string, now = new Date()): RenewalResult {
+export function previewRenewal(db: RenewalDb, token: string, now = new Date(), access: "admin" | "link" = "admin"): RenewalResult {
   const row = findToken(db, token);
   if (!row) return { status: "invalid" };
-  // A used credential remains an immutable receipt, even after expiry or deletion.
+  if (row.authorization === "admin" && access !== "admin") return { status: "unauthorized" };
+  // A bearer credential is spent after success; replay reveals no receipt details.
   if (row.state === "used") {
+    if (row.authorization === "bearer") return { status: "used" };
     const audit = db.select().from(renewalConfirmation).where(eq(renewalConfirmation.tokenId, row.id)).get();
     return audit ? { status: "completed", name: audit.targetName, oldDate: audit.oldDate,
       newDate: audit.newDate, spaceId: audit.spaceId } : { status: "error" };
@@ -71,13 +73,13 @@ export function previewRenewal(db: RenewalDb, token: string, now = new Date()): 
   if (row.expiresAt <= now.getTime()) return { status: "expired" };
   if (target.revision !== row.billingRevision || target.date !== row.oldDate || billingSnapshot(target) !== row.billingSnapshot) return { status: "changed" };
   const newDate = renewalNewDate(target, now);
-  return { status: "ready", target, newDate, proof: previewProof(row.tokenHash, target, newDate) };
+  return { status: "ready", target, newDate, proof: previewProof(row.tokenHash, target, newDate), authorization: row.authorization };
 }
 
-export async function confirmRenewal(db: RenewalDb, input: ConfirmationInput, now?: Date): Promise<RenewalResult> {
+export async function confirmRenewal(db: RenewalDb, input: ConfirmationInput, now?: Date, access: "admin" | "link" = "admin"): Promise<RenewalResult> {
   const clock = () => now ?? new Date();
   try {
-    const preview = previewRenewal(db, input.token, clock());
+    const preview = previewRenewal(db, input.token, clock(), access);
     if (preview.status !== "ready") return preview;
     if (!validProof(input.proof, preview.proof)) return preview;
     let receivedAmountMinor: number | undefined;
@@ -92,12 +94,12 @@ export async function confirmRenewal(db: RenewalDb, input: ConfirmationInput, no
     const plan = preview.target.kind === "space"
       ? await prepareSpaceRenewal(db, preview.target.id, preview.target.revision) : null;
     if (plan && !plan.ok) {
-      const latest = previewRenewal(db, input.token, clock());
+      const latest = previewRenewal(db, input.token, clock(), access);
       return latest.status === "ready" ? { status: "error" } : latest;
     }
     return db.transaction(tx => {
       const at = clock();
-      const current = previewRenewal(tx, input.token, at);
+      const current = previewRenewal(tx, input.token, at, access);
       if (current.status !== "ready") return current;
       if (!validProof(input.proof, current.proof)) return current;
       const row = findToken(tx, input.token)!;
@@ -112,7 +114,8 @@ export async function confirmRenewal(db: RenewalDb, input: ConfirmationInput, no
         newDate: current.newDate, expectedAmountMinor: current.target.amountMinor,
         receivedAmountMinor,
         currencyCode: current.target.currencyCode, minorUnit: current.target.minorUnit,
-        amountUsd: plan?.ok ? plan.values.amountUsd : null, actor: "admin", confirmedAt: at.toISOString() }).run();
+        amountUsd: plan?.ok ? plan.values.amountUsd : null,
+        actor: access === "admin" ? "admin" : `email-token:${row.id}`, confirmedAt: at.toISOString() }).run();
       return { status: "completed" as const, name: current.target.name, oldDate: current.target.date,
         newDate: current.newDate, spaceId: current.target.spaceId };
     }, { behavior: "immediate" });

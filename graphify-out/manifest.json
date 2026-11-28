@@ -90,8 +90,8 @@
     "semantic_hash": "ac399a93b6042cccb963318aff16720b"
   },
   "drizzle/meta/_journal.json": {
-    "mtime": 1795834514.4172142,
-    "ast_hash": "7db98e923a0d16172d40ffe63595085a",
+    "mtime": 1795859010.9433992,
+    "ast_hash": "feada32f03f6116a21b930191cb674f8",
     "semantic_hash": ""
   },
   "eslint.config.mjs": {
@@ -100,8 +100,8 @@
     "semantic_hash": "6c4307ffa009658f5c97f5629094c0c2"
   },
   "next.config.ts": {
-    "mtime": 1795834876.3773816,
-    "ast_hash": "5d42643f38f6bcec725afa69957de6b0",
+    "mtime": 1795859044.2354915,
+    "ast_hash": "9138543af68ff9fc1e75090c33a6f1a4",
     "semantic_hash": ""
   },
   "package.json": {
@@ -410,8 +410,8 @@
     "semantic_hash": "9174349ce0b2e9a58d6819ca0be40244"
   },
   "src/db/schema.ts": {
-    "mtime": 1795834511.0369453,
-    "ast_hash": "b0c8c4282a0099b89d1535134e646a1e",
+    "mtime": 1795859007.4761777,
+    "ast_hash": "01729834796dac01e632605afc7da3da",
     "semantic_hash": ""
   },
   "src/db/seed.test.ts": {
@@ -1190,8 +1190,8 @@
     "semantic_hash": "3b80ceb228271f62c9b9ba43a4515a6b"
   },
   "middleware.ts": {
-    "mtime": 1795834013.5832887,
-    "ast_hash": "04279cc3d6d5dfda981fd27e87365891",
+    "mtime": 1795859007.47942,
+    "ast_hash": "7e700030982f96a6972e35799705625f",
     "semantic_hash": ""
   },
   "src/actions/auth.ts": {
@@ -1740,28 +1740,28 @@
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.test.ts": {
-    "mtime": 1795839980.5166497,
-    "ast_hash": "89dcdbeccf77a5356a69018c6cbe6c25",
+    "mtime": 1795859283.631128,
+    "ast_hash": "8d6ff3c5250b7ab86145ec8af8969c67",
     "semantic_hash": ""
   },
   "src/app/api/renewal-confirmation/route.ts": {
-    "mtime": 1795834841.5729268,
-    "ast_hash": "13b9516d88b8d151a2522ab57dd4164a",
+    "mtime": 1795859007.4783785,
+    "ast_hash": "3e85b93cb895a523140c61864e9d707a",
     "semantic_hash": ""
   },
   "src/app/renewal-confirmation/page.tsx": {
-    "mtime": 1795834013.586608,
-    "ast_hash": "1b9aee935a7499fb15b5b9f479a4b1e3",
+    "mtime": 1795859007.4804611,
+    "ast_hash": "653d089b01544745bbf1417acb6d1cc0",
     "semantic_hash": ""
   },
   "src/components/renewals/confirmation-form.tsx": {
-    "mtime": 1795834013.5876117,
-    "ast_hash": "05e95b091231efb5c078215033f577dc",
+    "mtime": 1795859007.4809792,
+    "ast_hash": "6f8e01595ebf394d80aa01a25f6c8615",
     "semantic_hash": ""
   },
   "src/components/settings/renewal-settings-form.tsx": {
-    "mtime": 1795840011.7366722,
-    "ast_hash": "65655ba21d03ea5b0b73327569a4d568",
+    "mtime": 1795859007.4820416,
+    "ast_hash": "edd979343257f98d8c9f95eca8a6bfcf",
     "semantic_hash": ""
   },
   "src/lib/admin-session.ts": {
@@ -1775,13 +1775,13 @@
     "semantic_hash": ""
   },
   "src/lib/renewals/confirmation.test.ts": {
-    "mtime": 1795834932.9551811,
-    "ast_hash": "d9cab1a3ee9526fe11257e73690c7d37",
+    "mtime": 1795859078.4408076,
+    "ast_hash": "a4003ee0ab1f7af09f827c36c5c26bbe",
     "semantic_hash": ""
   },
   "src/lib/renewals/confirmation.ts": {
-    "mtime": 1795834841.5739274,
-    "ast_hash": "718fcbd75ec4709fa222c38505543a15",
+    "mtime": 1795859007.477317,
+    "ast_hash": "b92c16275847b7a47f5a6bccd81b4c99",
     "semantic_hash": ""
   },
   "src/lib/renewals/target.ts": {
@@ -1790,18 +1790,28 @@
     "semantic_hash": ""
   },
   "docs/operations/email-renewal-confirmation.md": {
-    "mtime": 1795840011.7376747,
-    "ast_hash": "44a59a5f64b776137f5417d90e6b19b6",
+    "mtime": 1795859168.9316378,
+    "ast_hash": "a3889f855510597a37e3a94e1cbaa58c",
     "semantic_hash": ""
   },
   "docs/specs/email-renewal-confirmation.md": {
-    "mtime": 1795840011.7366722,
-    "ast_hash": "12a89942c1f4f4e147e238420e84b5d5",
+    "mtime": 1795859168.9304373,
+    "ast_hash": "42063052df85d1fd2655f77a11b93170",
     "semantic_hash": ""
   },
   "graphify-out/memory/query_20261108_131434_\u5f53\u524d\u5b50\u8d26\u53f7\u5230\u671f\u63d0\u9192\u662f\u5426\u652f\u6301\u5bf9\u5e94\u7528\u6237\u7684\u4e2a\u4eba\u5fae\u4fe1.md": {
     "mtime": 1794143674.222598,
     "ast_hash": "0c676b85a28cf007cf93489ad623d748",
+    "semantic_hash": ""
+  },
+  "drizzle/0020_bearer_email_confirmation.sql": {
+    "mtime": 1795859010.9459386,
+    "ast_hash": "66db5edcad42af572736d9bd2a64f1ec",
+    "semantic_hash": ""
+  },
+  "drizzle/meta/0020_snapshot.json": {
+    "mtime": 1795859010.9319322,
+    "ast_hash": "be66cf4dc391446cdb25eaf95c639e87",
     "semantic_hash": ""
   }
 }

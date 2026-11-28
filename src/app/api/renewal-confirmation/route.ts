@@ -14,13 +14,16 @@ const inputSchema = z.object({ token: z.string().regex(/^[a-f0-9]{64}$/), proof:
   receivedAmount: z.string().max(100).optional(), acceptDifference: z.boolean().optional() }).strict();
 
 export async function GET(request: Request) {
-  if (!(await isAdminSession())) return respond({ status: "unauthorized" }, 401);
-  try { return respond(previewRenewal(db, new URL(request.url).searchParams.get("token") ?? "")); }
+  const access = await isAdminSession() ? "admin" : "link";
+  try {
+    const result = previewRenewal(db, new URL(request.url).searchParams.get("token") ?? "", undefined, access);
+    return respond(result, result.status === "unauthorized" ? 401 : 200);
+  }
   catch { return respond({ status: "error" }, 503); }
 }
 
 export async function POST(request: Request) {
-  if (!(await isAdminSession())) return respond({ status: "unauthorized" }, 401);
+  const access = await isAdminSession() ? "admin" : "link";
   // request.url may carry the container origin behind a TLS reverse proxy.
   const trustedOrigin = normalizeRenewalBaseUrl(getRenewalBaseUrl(db));
   if (!trustedOrigin || request.headers.get("origin") !== trustedOrigin || request.headers.get("sec-fetch-site") === "cross-site") {
@@ -34,12 +37,12 @@ export async function POST(request: Request) {
     input = inputSchema.safeParse(JSON.parse(body));
   } catch { return respond({ status: "invalid" }, 400); }
   if (!input.success) return respond({ status: "invalid" }, 400);
-  const result = await confirmRenewal(db, input.data);
+  const result = await confirmRenewal(db, input.data, undefined, access);
   if (result.status === "completed") {
     // The database receipt is already committed; a cache failure must not disguise success.
     try {
       for (const path of ["/", "/spaces", `/spaces/${result.spaceId}`, "/renewal-risks"]) revalidatePath(path);
     } catch { console.error("Renewal confirmation committed; cache invalidation failed."); }
   }
-  return respond(result, result.status === "error" ? 503 : 200);
+  return respond(result, result.status === "unauthorized" ? 401 : result.status === "error" ? 503 : 200);
 }

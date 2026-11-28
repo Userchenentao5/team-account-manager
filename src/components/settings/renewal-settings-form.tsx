@@ -23,7 +23,7 @@ export function RenewalSettingsForm({ baseUrl }: { baseUrl: string }) {
   return <Card>
     <CardHeader>
       <CardTitle>邮件续费确认入口</CardTitle>
-      <CardDescription>空间和子账号提醒共用此地址。收件设备需要能够访问该站点，确认操作仍需管理员登录。</CardDescription>
+      <CardDescription>空间和子账号提醒共用此地址。正式邮件提供一次性免登录确认链接，收件设备需要能够访问该站点。</CardDescription>
     </CardHeader>
     <CardContent>
       <form onSubmit={submit} className="space-y-4">

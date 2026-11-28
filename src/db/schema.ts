@@ -217,6 +217,8 @@ export type SpaceExpiryReminderLogRow =
 export const renewalToken = sqliteTable("renewal_token", {
   id: integer("id").primaryKey({ autoIncrement: true }),
   tokenHash: text("token_hash").notNull().unique(),
+  // Existing admin-only links must not silently become bearer authorizations.
+  authorization: text("authorization", { enum: ["admin", "bearer"] }).notNull().default("admin"),
   kind: text("kind", { enum: ["space", "child"] }).notNull(),
   targetId: integer("target_id").notNull(),
   recipientEmail: text("recipient_email").notNull(),

@@ -10,6 +10,8 @@ import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 const messages = {
+  used: "此一次性链接已使用，不能再次办理。需要查看记录请登录后台。",
+  unauthorized: "此旧版链接需要管理员登录。请使用最新的免登录确认邮件。",
   invalid: "链接无效，请从正式提醒邮件进入或到后台处理。",
   expired: "链接已过期，请到后台核实并续费。",
   changed: "本期已处理或计费信息已变更，请到后台查看。",
@@ -64,6 +66,7 @@ export function RenewalConfirmationForm({ token, initial }: { token: string; ini
         <p className="text-sm text-muted-foreground">这是本次确认的结果。刷新或重复点击不会再次续期。</p>
       </div>}
       {ready && target && <form onSubmit={submit} className="space-y-5">
+        {ready.authorization === "bearer" && <p className="text-sm text-muted-foreground">一次性邮件授权，无需登录。提交成功后链接立即失效。</p>}
         <div className="space-y-3 rounded-lg border p-4">
           <h2 className="break-words text-lg font-semibold">{target.name}</h2>
           <p className="break-words text-sm text-muted-foreground">{target.details}</p>
@@ -84,7 +87,7 @@ export function RenewalConfirmationForm({ token, initial }: { token: string; ini
         <Button type="submit" disabled={pending} className="min-h-11 w-full">{pending ? "正在确认…" : target.kind === "space" ? "确认已续费并更新日期" : "确认已收款并续期"}</Button>
       </form>}
       {!ready && !completed && <p role="alert">{messages[result.status as keyof typeof messages]}</p>}
-      <Link href={back ? `/spaces/${back.spaceId}` : "/spaces"} prefetch={false} className="inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-4">{back ? "返回对应空间" : "返回空间管理"}</Link>
+      <Link href={back ? `/spaces/${back.spaceId}` : "/spaces"} prefetch={false} className="inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-4">{back ? "查看对应空间（需登录）" : "进入空间管理（需登录）"}</Link>
     </CardContent>
   </Card>;
 }

@@ -277,7 +277,7 @@
       "label": "config",
       "file_type": "code",
       "source_file": "middleware.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "middleware_config",
       "community": 6,
@@ -2267,7 +2267,7 @@
       "label": "POST()",
       "file_type": "code",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L22",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "src_app_api_renewal_confirmation_route_post",
       "community": 72,
@@ -2400,7 +2400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_auth_login_form",
-      "community": 5,
+      "community": 1062,
       "norm_label": "login-form.tsx"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "src_components_auth_login_form_errortext",
-      "community": 5,
+      "community": 1062,
       "norm_label": "errortext"
     },
     {
@@ -2430,7 +2430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_auth_mfa_code_input",
-      "community": 5,
+      "community": 1062,
       "norm_label": "mfa-code-input.tsx"
     },
     {
@@ -2440,7 +2440,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_components_auth_mfa_code_input_mfacodeinput",
-      "community": 5,
+      "community": 1062,
       "norm_label": "mfacodeinput()"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_components_channels_archive_dialog_archivedialog",
-      "community": 4,
+      "community": 1062,
       "norm_label": "archivedialog()"
     },
     {
@@ -2500,7 +2500,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "src_components_channels_channel_dialog_channeldialog",
-      "community": 4,
+      "community": 1062,
       "norm_label": "channeldialog()"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_channels_channel_table",
-      "community": 4,
+      "community": 1062,
       "norm_label": "channel-table.tsx"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "src_components_channels_channel_table_dialogstate",
-      "community": 4,
+      "community": 1062,
       "norm_label": "dialogstate"
     },
     {
@@ -2530,7 +2530,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "src_components_channels_channel_table_channeltableprops",
-      "community": 4,
+      "community": 1062,
       "norm_label": "channeltableprops"
     },
     {
@@ -2540,7 +2540,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "src_components_channels_channel_table_channelstatusfilter",
-      "community": 4,
+      "community": 1062,
       "norm_label": "channelstatusfilter"
     },
     {
@@ -3127,7 +3127,7 @@
       "label": "RenewalConfirmationForm()",
       "file_type": "code",
       "source_file": "src/components/renewals/confirmation-form.tsx",
-      "source_location": "L22",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "src_components_renewals_confirmation_form_renewalconfirmationform",
       "community": 459,
@@ -3200,7 +3200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_settings_mfa_settings",
-      "community": 5,
+      "community": 1062,
       "norm_label": "mfa-settings.tsx"
     },
     {
@@ -3210,7 +3210,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "src_components_settings_mfa_settings_enrollment",
-      "community": 5,
+      "community": 1062,
       "norm_label": "enrollment"
     },
     {
@@ -3390,7 +3390,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_delete_dialog_childaccountdeletedialog",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccountdeletedialog()"
     },
     {
@@ -3480,7 +3480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table",
-      "community": 10,
+      "community": 1045,
       "norm_label": "child-account-table.tsx"
     },
     {
@@ -3490,7 +3490,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccounttableprops",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccounttableprops"
     },
     {
@@ -3500,7 +3500,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billing_period_options",
-      "community": 10,
+      "community": 1045,
       "norm_label": "billing_period_options"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccountformvalue",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccountformvalue"
     },
     {
@@ -3520,7 +3520,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billingperiodvalue",
-      "community": 10,
+      "community": 1045,
       "norm_label": "billingperiodvalue"
     },
     {
@@ -3530,7 +3530,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_inlinechildaccountrowprops",
-      "community": 10,
+      "community": 1045,
       "norm_label": "inlinechildaccountrowprops"
     },
     {
@@ -3540,7 +3540,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_defaultformvalue",
-      "community": 10,
+      "community": 1045,
       "norm_label": "defaultformvalue()"
     },
     {
@@ -3550,7 +3550,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_localisodate",
-      "community": 10,
+      "community": 1045,
       "norm_label": "localisodate()"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_toformvalue",
-      "community": 10,
+      "community": 1045,
       "norm_label": "toformvalue()"
     },
     {
@@ -3570,7 +3570,7 @@
       "source_location": "L139",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childexpirydate",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childexpirydate()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childdisplaystatus",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childdisplaystatus()"
     },
     {
@@ -3590,7 +3590,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_draftexpirydate",
-      "community": 10,
+      "community": 1045,
       "norm_label": "draftexpirydate()"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_location": "L164",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childbillingperiod",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childbillingperiod()"
     },
     {
@@ -3610,7 +3610,7 @@
       "source_location": "L175",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_billingperiodlabel",
-      "community": 10,
+      "community": 1045,
       "norm_label": "billingperiodlabel()"
     },
     {
@@ -3640,7 +3640,7 @@
       "source_location": "L531",
       "_origin": "ast",
       "id": "src_components_spaces_child_account_table_childaccounttable",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccounttable()"
     },
     {
@@ -3650,7 +3650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_expiry_badge",
-      "community": 4,
+      "community": 1045,
       "norm_label": "expiry-badge.tsx"
     },
     {
@@ -3660,7 +3660,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_components_spaces_expiry_badge_expirybadgeprops",
-      "community": 4,
+      "community": 1045,
       "norm_label": "expirybadgeprops"
     },
     {
@@ -3670,7 +3670,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "src_components_spaces_expiry_badge_status_badge",
-      "community": 4,
+      "community": 1045,
       "norm_label": "status_badge"
     },
     {
@@ -3690,7 +3690,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_frozen_amount_help",
-      "community": 4,
+      "community": 5,
       "norm_label": "frozen-amount-help.tsx"
     },
     {
@@ -3700,7 +3700,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "src_components_spaces_frozen_amount_help_frozenamounthelpprops",
-      "community": 4,
+      "community": 5,
       "norm_label": "frozenamounthelpprops"
     },
     {
@@ -3770,7 +3770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage",
-      "community": 4,
+      "community": 1045,
       "norm_label": "seat-usage.tsx"
     },
     {
@@ -3780,7 +3780,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage_seatusagestatus",
-      "community": 4,
+      "community": 1045,
       "norm_label": "seatusagestatus()"
     },
     {
@@ -3790,7 +3790,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "src_components_spaces_seat_usage_seatusage",
-      "community": 4,
+      "community": 1045,
       "norm_label": "seatusage()"
     },
     {
@@ -3980,7 +3980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_spaces_space_table_test",
-      "community": 4,
+      "community": 1045,
       "norm_label": "space-table.test.ts"
     },
     {
@@ -4310,7 +4310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_badge",
-      "community": 4,
+      "community": 1045,
       "norm_label": "badge.tsx"
     },
     {
@@ -4320,7 +4320,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_components_ui_badge_badgevariants",
-      "community": 4,
+      "community": 1045,
       "norm_label": "badgevariants"
     },
     {
@@ -4330,7 +4330,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "src_components_ui_badge_badge",
-      "community": 4,
+      "community": 1045,
       "norm_label": "badge()"
     },
     {
@@ -4470,7 +4470,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "src_components_ui_dialog_dialogtrigger",
-      "community": 4,
+      "community": 5,
       "norm_label": "dialogtrigger()"
     },
     {
@@ -4680,7 +4680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_input",
-      "community": 5,
+      "community": 1062,
       "norm_label": "input.tsx"
     },
     {
@@ -4690,7 +4690,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "src_components_ui_input_input",
-      "community": 5,
+      "community": 1062,
       "norm_label": "input()"
     },
     {
@@ -4700,7 +4700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_label",
-      "community": 5,
+      "community": 1062,
       "norm_label": "label.tsx"
     },
     {
@@ -4710,7 +4710,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_components_ui_label_label",
-      "community": 5,
+      "community": 1062,
       "norm_label": "label()"
     },
     {
@@ -5280,7 +5280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_components_ui_switch",
-      "community": 5,
+      "community": 1062,
       "norm_label": "switch.tsx"
     },
     {
@@ -5290,7 +5290,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "src_components_ui_switch_switch",
-      "community": 5,
+      "community": 1062,
       "norm_label": "switch()"
     },
     {
@@ -6837,7 +6837,7 @@
       "label": "renewalConfirmation",
       "file_type": "code",
       "source_file": "src/db/schema.ts",
-      "source_location": "L231",
+      "source_location": "L233",
       "_origin": "ast",
       "id": "src_db_schema_renewalconfirmation",
       "community": 72,
@@ -8890,7 +8890,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "src_lib_money_parsetominor",
-      "community": 5,
+      "community": 72,
       "norm_label": "parsetominor()"
     },
     {
@@ -9787,7 +9787,7 @@
       "label": "confirmRenewal()",
       "file_type": "code",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L77",
+      "source_location": "L79",
       "_origin": "ast",
       "id": "src_lib_renewals_confirmation_confirmrenewal",
       "community": 72,
@@ -10060,7 +10060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_lib_utils",
-      "community": 5,
+      "community": 1062,
       "norm_label": "utils.ts"
     },
     {
@@ -10170,7 +10170,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "src_lib_validation_childaccount_childaccountformschema",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccountformschema"
     },
     {
@@ -10190,7 +10190,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "src_lib_validation_childaccount_childaccountforminput",
-      "community": 10,
+      "community": 1045,
       "norm_label": "childaccountforminput"
     },
     {
@@ -33406,7 +33406,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 1065,
       "norm_label": "toaster",
       "id": "c9_toaster"
     },
@@ -33419,7 +33419,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 1045,
+      "community": 9,
       "norm_label": "theme-aware semantic toast icons",
       "id": "c9_theme_aware_toasts"
     },
@@ -37082,7 +37082,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "middleware.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "middleware",
       "target": "middleware_config",
@@ -37148,7 +37148,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "middleware.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "middleware_middleware",
       "target": "src_lib_auth_verifysessiontoken"
@@ -37159,7 +37159,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "middleware.ts",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "middleware_middleware",
       "target": "src_lib_renewal_links_renewalreturnpath"
@@ -37619,7 +37619,7 @@
       "weight": 1.0,
       "context": "import",
       "source": "package_dependencies_sonner",
-      "target": "c9_toaster",
+      "target": "c9_theme_aware_toasts",
       "confidence_score": 1.0
     },
     {
@@ -45430,6 +45430,28 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_lib_renewals_confirmation_listrenewalconfirmations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/api/renewal-confirmation/route.test.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_api_renewal_confirmation_route_test",
+      "target": "src_lib_renewals_confirmation_previewrenewal",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -45486,7 +45508,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L22",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route",
       "target": "src_app_api_renewal_confirmation_route_post",
@@ -45638,7 +45660,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_get",
       "target": "src_app_api_renewal_confirmation_route_respond",
@@ -45649,7 +45671,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L23",
+      "source_location": "L30",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_app_api_renewal_confirmation_route_respond",
@@ -45672,7 +45694,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_get",
       "target": "src_lib_renewals_confirmation_previewrenewal"
@@ -45683,7 +45705,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L25",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_db_settings_getrenewalbaseurl"
@@ -45694,7 +45716,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L23",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_lib_admin_session_isadminsession"
@@ -45705,7 +45727,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L25",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_lib_renewal_links_normalizerenewalbaseurl"
@@ -45716,7 +45738,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/api/renewal-confirmation/route.ts",
-      "source_location": "L37",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "src_app_api_renewal_confirmation_route_post",
       "target": "src_lib_renewals_confirmation_confirmrenewal"
@@ -46126,7 +46148,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/renewal-confirmation/page.tsx",
-      "source_location": "L20",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "src_app_renewal_confirmation_page_renewalconfirmationpage",
       "target": "src_lib_renewals_confirmation_previewrenewal"
@@ -49964,7 +49986,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/renewals/confirmation-form.tsx",
-      "source_location": "L22",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "src_components_renewals_confirmation_form",
       "target": "src_components_renewals_confirmation_form_renewalconfirmationform",
@@ -50152,7 +50174,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/renewals/confirmation-form.tsx",
-      "source_location": "L72",
+      "source_location": "L75",
       "weight": 1.0,
       "source": "src_components_renewals_confirmation_form_renewalconfirmationform",
       "target": "src_lib_money_formatminor"
@@ -62654,7 +62676,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/db/schema.ts",
-      "source_location": "L231",
+      "source_location": "L233",
       "weight": 1.0,
       "source": "src_db_schema",
       "target": "src_db_schema_renewalconfirmation",
@@ -68883,7 +68905,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L87",
+      "source_location": "L89",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_money_parsetominor"
@@ -69514,7 +69536,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L108",
+      "source_location": "L110",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_mutations_child_accounts_renewchildaccount"
@@ -70060,7 +70082,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L93",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_mutations_spaces_preparespacerenewal"
@@ -70082,7 +70104,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L107",
+      "source_location": "L109",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_mutations_spaces_applyspacerenewal"
@@ -70897,7 +70919,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L77",
+      "source_location": "L79",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation",
       "target": "src_lib_renewals_confirmation_confirmrenewal",
@@ -71097,7 +71119,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L72",
+      "source_location": "L74",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_confirmation_billingsnapshot",
@@ -71108,7 +71130,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L74",
+      "source_location": "L76",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_confirmation_previewproof",
@@ -71119,7 +71141,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L82",
+      "source_location": "L84",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_renewals_confirmation_validproof",
@@ -71130,7 +71152,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L103",
+      "source_location": "L105",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_renewals_confirmation_findtoken",
@@ -71196,7 +71218,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L80",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_renewals_confirmation_previewrenewal",
@@ -71208,7 +71230,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L68",
+      "source_location": "L70",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_target_getrenewaltarget"
@@ -71219,7 +71241,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L64",
+      "source_location": "L66",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_target_renewaldb"
@@ -71230,7 +71252,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L73",
+      "source_location": "L75",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_previewrenewal",
       "target": "src_lib_renewals_target_renewalnewdate"
@@ -71241,7 +71263,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/renewals/confirmation.ts",
-      "source_location": "L98",
+      "source_location": "L100",
       "weight": 1.0,
       "source": "src_lib_renewals_confirmation_confirmrenewal",
       "target": "src_lib_renewals_target_renewaldb"
@@ -85895,5 +85917,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "4fff1178598af0640cf8172bc1c750e532591f0b"
+  "built_at_commit": "f58df1ff7bb0eead981548e03362194e72197718"
 }

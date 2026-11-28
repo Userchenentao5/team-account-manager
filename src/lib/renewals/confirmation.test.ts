@@ -48,7 +48,7 @@ async function spaceMail(at = now) {
   return new URL(url).searchParams.get("token")!;
 }
 
-it("confirms a space from its real reminder once, retaining the original result on retry", async () => {
+it("confirms a space from its real reminder once and rejects credential reuse", async () => {
   const token = await spaceMail();
   const preview = previewRenewal(ctx.db, token, now);
   expect(preview.status).toBe("ready");
@@ -59,7 +59,7 @@ it("confirms a space from its real reminder once, retaining the original result 
   const input = { token, proof: preview.proof };
   const result = await confirmRenewal(ctx.db, input, now);
   expect(result).toMatchObject({ status: "completed", newDate: "2026-08-14T10:00:00" });
-  expect(await confirmRenewal(ctx.db, input, now)).toEqual(result);
+  expect(await confirmRenewal(ctx.db, input, now)).toEqual({ status: "used" });
   expect(listRenewalConfirmations(ctx.db)).toHaveLength(1);
   expect(getSpaceDetail(ctx.db, spaceId)?.space.currentPeriodStartDate).toBe("2026-07-14T10:00:00");
   const send = vi.fn();
@@ -121,7 +121,7 @@ it("rolls back date, token consumption and audit together when the audit cannot 
   ctx.sqlite.exec("DROP TRIGGER fail_audit");
   expect((await confirmRenewal(ctx.db, { token, proof: preview.proof }, now)).status).toBe("completed");
   expect(deleteSpaceCascade(ctx.db, spaceId, "Test Team").ok).toBe(true);
-  expect(previewRenewal(ctx.db, token, now)).toMatchObject({ status: "completed", newDate: "2026-08-14T10:00:00" });
+  expect(previewRenewal(ctx.db, token, now)).toEqual({ status: "used" });
   expect(listRenewalConfirmations(ctx.db)).toHaveLength(1);
 });
 
@@ -217,7 +217,7 @@ it("uses zero-decimal currency precision and preserves a child's receipt after d
   const result = await confirmRenewal(ctx.db, { token, proof: preview.proof, receivedAmount: "1200" }, now);
   expect(result).toMatchObject({ status: "completed", newDate: "2026-08-13" });
   deleteChildAccount(ctx.db, child.id);
-  expect(previewRenewal(ctx.db, token, new Date(now.getTime() + 8 * 86400000))).toEqual(result);
+  expect(previewRenewal(ctx.db, token, new Date(now.getTime() + 8 * 86400000))).toEqual({ status: "used" });
   expect(listRenewalConfirmations(ctx.db)[0]).toMatchObject({ receivedAmountMinor: 1200, currencyCode: "JPY", minorUnit: 0 });
 });
 
@@ -256,9 +256,9 @@ it("serializes confirmations from two database connections without advancing twi
   const second = new Database(file);
   try {
     const input = { token, proof: preview.proof };
-    const results = await Promise.all([confirmRenewal(drizzle(first), input, now), confirmRenewal(drizzle(second), input, now)]);
-    expect(results[0]).toEqual(results[1]);
-    expect(results[0].status).toBe("completed");
+    const results = await Promise.all([confirmRenewal(drizzle(first), input, now, "link"), confirmRenewal(drizzle(second), input, now, "link")]);
+    expect(results.map(result => result.status).sort()).toEqual(["completed", "used"]);
+    expect(listRenewalConfirmations(drizzle(first))[0].actor).toMatch(/^email-token:\d+$/);
     expect(listRenewalConfirmations(drizzle(first))).toHaveLength(1);
     expect(getSpaceDetail(drizzle(second), spaceId)?.space.expiryDate).toBe("2026-08-14T10:00:00");
   } finally {
