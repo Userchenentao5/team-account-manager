@@ -3,6 +3,7 @@ import {
   renderTemplateText,
 } from "@/lib/email/rich-text";
 import { renderReminderLayout } from "@/lib/email/reminder-layout";
+import type { ReminderAction } from "@/lib/email/reminder-layout";
 
 export type ChildAccountReminderValues = {
   amount: string;
@@ -21,6 +22,7 @@ export type ChildAccountReminderValues = {
 export function renderChildAccountReminderContent(
   template: { subject: string; body: string },
   values: ChildAccountReminderValues,
+  action: ReminderAction | null = "preview",
 ): { subject: string; text: string; html: string } {
   const subject = renderTemplateText(template.subject, values);
   const body = renderRichTextTemplateBody(template.body, values);
@@ -37,6 +39,7 @@ export function renderChildAccountReminderContent(
     ...(values.childAccountLabel ? [["账号备注", values.childAccountLabel] satisfies [string, string]] : []),
   ];
   return renderReminderLayout({
+    action,
     subject,
     category: "子账号付款提醒",
     preheader: `${values.spaceName} · ${status} · 应收 ${values.amount} ${values.currencyCode} · ${values.nextPaymentDate}`,

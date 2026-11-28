@@ -1,5 +1,6 @@
 import { KeyRound, Layers3 } from "lucide-react";
 import { LoginForm } from "@/components/auth/login-form";
+import { renewalReturnPath } from "@/lib/renewal-links";
 import {
   Card,
   CardContent,
@@ -8,7 +9,8 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 
-export default function LoginPage() {
+export default async function LoginPage({ searchParams }: { searchParams: Promise<{ returnTo?: string }> }) {
+  const returnTo = renewalReturnPath((await searchParams).returnTo);
   return (
     <main className="grid min-h-dvh lg:grid-cols-[minmax(0,1fr)_30rem]">
       <section className="hidden flex-col justify-between bg-primary p-10 text-primary-foreground lg:flex xl:p-14">
@@ -50,7 +52,7 @@ export default function LoginPage() {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <LoginForm />
+              <LoginForm returnTo={returnTo} />
             </CardContent>
           </Card>
         </div>

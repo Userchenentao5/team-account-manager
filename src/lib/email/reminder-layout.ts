@@ -1,5 +1,7 @@
 import { escapeHtml } from "@/lib/email/rich-text";
 
+export type ReminderAction = "preview" | { label: string; url: string };
+
 type ReminderLayout = {
   subject: string;
   category: string;
@@ -10,6 +12,7 @@ type ReminderLayout = {
   secondary: { label: string; value: string };
   details: { title: string; rows: readonly (readonly [string, string])[] };
   footer: string;
+  action?: ReminderAction | null;
 };
 
 // The body must come from renderRichTextTemplateBody. All other dynamic values
@@ -17,6 +20,11 @@ type ReminderLayout = {
 export function renderReminderLayout(input: ReminderLayout) {
   const { subject, category, status, body, primary, secondary, details, footer } = input;
   const primaryValue = [primary.value, primary.suffix].filter(Boolean).join(" ");
+  const action = input.action;
+  const actionText = action === "preview" ? "预览／测试不可办理" : action ? `${action.label}：${action.url}` : "";
+  const actionHtml = action === "preview"
+    ? '<p style="padding:12px;background:#f1f5f9;color:#475569;">续费确认入口 · 预览／测试不可办理</p>'
+    : action ? `<p style="padding-top:12px;"><a href="${escapeHtml(action.url)}" style="display:inline-block;padding:12px 20px;background:#0f766e;color:#ffffff;text-decoration:none;border-radius:6px;">${escapeHtml(action.label)}</a></p>` : "";
   const detailRows = details.rows.map(([label, value]) => `
     <tr>
       <th scope="row" width="88" align="left" valign="top" style="width:88px;padding:12px 12px 12px 0;border-bottom:1px solid #e5e7eb;color:#475569;font-size:14px;font-weight:400;">${escapeHtml(label)}</th>
@@ -35,6 +43,7 @@ export function renderReminderLayout(input: ReminderLayout) {
       ...details.rows.map(([label, value]) => `${label}：${value}`),
       "",
       body.text,
+      actionText,
       "",
       footer,
     ].join("\n"),
@@ -61,7 +70,7 @@ export function renderReminderLayout(input: ReminderLayout) {
         <tr><td style="padding:16px 24px 24px;">
           <table aria-label="${escapeHtml(details.title)}" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;table-layout:fixed;border-collapse:collapse;">${detailRows}
           </table>
-          <div style="padding-top:20px;color:#334155;font-size:16px;line-height:1.75;overflow-wrap:anywhere;word-break:break-word;">${messageHtml}</div>
+          <div style="padding-top:20px;color:#334155;font-size:16px;line-height:1.75;overflow-wrap:anywhere;word-break:break-word;">${messageHtml}${actionHtml}</div>
         </td></tr>
         <tr><td style="padding:16px 24px;border-top:1px solid #e2e8f0;background-color:#f8fafc;border-radius:0 0 12px 12px;">
           <p style="margin:0;color:#475569;font-size:12px;line-height:1.7;">${escapeHtml(footer)}</p>

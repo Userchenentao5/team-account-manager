@@ -5,8 +5,9 @@ import {
   insertSpaceWithMother,
   updateMotherAccountEmail,
   updateSpaceRow,
+  updateSpaceIfCurrent,
 } from "@/db/spaces";
-import { addPeriod, type Period } from "@/lib/expiry";
+import { addPeriod, parsePeriod, type Period } from "@/lib/expiry";
 import { freezeUsdSnapshot } from "@/lib/usd-snapshot";
 import type { SpaceFormInput } from "@/lib/validation/space";
 
@@ -23,13 +24,14 @@ export type SpaceMutationError =
   | { code: "invalid-period" }
   | { code: "missing-period-date" }
   | { code: "delete-name-mismatch" }
+  | { code: "conflict" }
   | { code: "snapshot"; message: string };
 
 export type SpaceMutationResult =
   | { ok: true }
   | { ok: false; error: SpaceMutationError };
 
-function failure(error: SpaceMutationError): SpaceMutationResult {
+function failure(error: SpaceMutationError): Extract<SpaceMutationResult, { ok: false }> {
   return { ok: false, error };
 }
 
@@ -76,18 +78,9 @@ function toSpaceValues(
 
 function spacePeriod(existing: NonNullable<ReturnType<typeof getSpaceDetail>>):
   | Period
-  | SpaceMutationResult {
-  const unit = existing.space.periodUnit ?? "month";
-  const count = existing.space.periodCount ?? 1;
-  if (
-    (unit !== "month" && unit !== "quarter" && unit !== "year") ||
-    !Number.isInteger(count) ||
-    count <= 0
-  ) {
-    return failure({ code: "invalid-period" });
-  }
-
-  return { unit, count };
+  | Extract<SpaceMutationResult, { ok: false }> {
+  return parsePeriod(existing.space.periodUnit ?? "month", existing.space.periodCount ?? 1)
+    ?? failure({ code: "invalid-period" });
 }
 
 export async function createSpace(
@@ -154,8 +147,12 @@ export async function updateSpace(
     return failure({ code: "snapshot", message: snapshot.error });
   }
 
-  updateSpaceRow(context.db, id, toSpaceValues(data, snapshot, expiryDate));
-  updateMotherAccountEmail(context.db, id, data.motherEmail);
+  const updated = context.db.transaction(tx => {
+    if (!updateSpaceIfCurrent(tx, id, existing.space.billingRevision, toSpaceValues(data, snapshot, expiryDate))) return false;
+    updateMotherAccountEmail(tx, id, data.motherEmail);
+    return true;
+  });
+  if (!updated) return failure({ code: "conflict" });
   context.revalidate(id);
   return { ok: true };
 }
@@ -163,9 +160,19 @@ export async function updateSpace(
 export async function renewSpace(
   context: SpaceMutationContext,
   id: number,
+  expectedRevision?: number,
 ): Promise<SpaceMutationResult> {
-  const existing = getSpaceDetail(context.db, id);
+  const plan = await prepareSpaceRenewal(context.db, id, expectedRevision);
+  if (!plan.ok) return plan;
+  const result = applySpaceRenewal(context.db, id, plan);
+  if (result.ok) context.revalidate(id);
+  return result;
+}
+
+export async function prepareSpaceRenewal(db: Db, id: number, expectedRevision?: number) {
+  const existing = getSpaceDetail(db, id);
   if (!existing) return failure({ code: "space-not-found" });
+  if (expectedRevision !== undefined && existing.space.billingRevision !== expectedRevision) return failure({ code: "conflict" });
 
   const period = spacePeriod(existing);
   if (!("unit" in period)) return period;
@@ -178,7 +185,7 @@ export async function renewSpace(
     return failure({ code: "missing-period-date" });
   }
 
-  const snapshot = await freezeUsdSnapshot(context.db, {
+  const snapshot = await freezeUsdSnapshot(db, {
     amountMinor: existing.space.amountMinor,
     currencyCode: existing.space.currencyCode,
   });
@@ -186,16 +193,19 @@ export async function renewSpace(
     return failure({ code: "snapshot", message: snapshot.error });
   }
 
-  updateSpaceRow(context.db, id, {
+  return { ok: true as const, revision: existing.space.billingRevision, values: {
     currentPeriodStartDate,
     expiryDate: addPeriod(currentPeriodStartDate, period),
     rateUsed: snapshot.rateUsed,
     rateAsOf: snapshot.rateAsOf,
     rateSource: snapshot.rateSource,
     amountUsd: snapshot.amountUsd,
-  });
-  context.revalidate(id);
-  return { ok: true };
+  } };
+}
+
+export function applySpaceRenewal(db: Db, id: number, plan: { revision: number; values: Parameters<typeof updateSpaceRow>[2] }): SpaceMutationResult {
+  return updateSpaceIfCurrent(db, id, plan.revision, plan.values)
+    ? { ok: true } : failure({ code: "conflict" });
 }
 
 export function deleteSpace(

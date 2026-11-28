@@ -20,6 +20,7 @@ import {
   recordLoginFailure,
   recordLoginSuccess,
 } from "@/lib/login-rate-limit";
+import { renewalReturnPath } from "@/lib/renewal-links";
 
 export type LoginResult =
   | { ok: true; mfaRequired: true }
@@ -50,10 +51,10 @@ export async function login(formData: FormData): Promise<LoginResult> {
     return loginError("config");
   }
 
-  return finishLogin(clientId);
+  return finishLogin(clientId, formData.get("returnTo"));
 }
 
-export async function loginWithMfa(code: string): Promise<LoginResult> {
+export async function loginWithMfa(code: string, returnTo?: string): Promise<LoginResult> {
   const clientId = clientIdentifier(await headers());
   if (!getLoginRateLimitStatus(clientId).ok) return loginError("locked");
 
@@ -72,7 +73,7 @@ export async function loginWithMfa(code: string): Promise<LoginResult> {
   }
 
   cookieStore.delete(MFA_CHALLENGE_COOKIE_NAME);
-  return finishLogin(clientId);
+  return finishLogin(clientId, returnTo);
 }
 
 export async function logout(): Promise<void> {
@@ -104,7 +105,7 @@ function loginError(
   return { ok: false, error };
 }
 
-async function finishLogin(clientId: string): Promise<never> {
+async function finishLogin(clientId: string, returnTo?: unknown): Promise<never> {
   recordLoginSuccess(clientId);
   const cookieStore = await cookies();
   cookieStore.set(
@@ -112,7 +113,7 @@ async function finishLogin(clientId: string): Promise<never> {
     await createSessionToken(),
     cookieOptions(SESSION_MAX_AGE_SECONDS),
   );
-  redirect("/");
+  redirect(renewalReturnPath(returnTo));
 }
 
 function cookieOptions(maxAge: number) {

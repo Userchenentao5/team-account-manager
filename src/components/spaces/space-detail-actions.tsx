@@ -26,6 +26,7 @@ import type { SpaceFormValue } from "./space-form";
 
 type SpaceDetailActionsProps = {
   space: SpaceFormValue;
+  billingRevision: number;
   childCount: number;
   isEditing?: boolean;
   editFormId?: string;
@@ -35,6 +36,7 @@ type SpaceDetailActionsProps = {
 
 export function SpaceDetailActions({
   space,
+  billingRevision,
   childCount,
   isEditing = false,
   editFormId,
@@ -51,7 +53,7 @@ export function SpaceDetailActions({
 
     startRenewTransition(async () => {
       try {
-        const res = await renewSpace(space.id!);
+        const res = await renewSpace(space.id!, billingRevision);
         if (res.ok) {
           toast.success("已续费并更新到期时间");
           setRenewOpen(false);

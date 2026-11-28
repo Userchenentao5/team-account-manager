@@ -8,6 +8,7 @@ import {
   type SpaceExpiryReminderValues,
 } from "@/lib/email/space-expiry-reminder-content";
 import { formatMinor } from "@/lib/money";
+import type { ReminderAction } from "@/lib/email/reminder-layout";
 import { formatSpaceDateTime } from "@/lib/space-date-time";
 
 export type SpaceExpiryReminderEmail = {
@@ -34,8 +35,9 @@ function templateValues(row: SpaceExpiryReminderRow): SpaceExpiryReminderValues 
 export function renderSpaceExpiryReminderTemplate(
   template: SpaceExpiryReminderTemplate,
   row: SpaceExpiryReminderRow,
+  action: ReminderAction | null = "preview",
 ): SpaceExpiryReminderEmail {
-  return renderSpaceExpiryReminderContent(template, templateValues(row));
+  return renderSpaceExpiryReminderContent(template, templateValues(row), action);
 }
 
 export function composeSpaceExpiryReminderEmail(
@@ -44,6 +46,7 @@ export function composeSpaceExpiryReminderEmail(
     subject: DEFAULT_SPACE_EMAIL_TEMPLATE_SUBJECT,
     body: DEFAULT_SPACE_EMAIL_TEMPLATE_BODY,
   },
+  action: ReminderAction | null = null,
 ): SpaceExpiryReminderEmail {
-  return renderSpaceExpiryReminderTemplate(template, row);
+  return renderSpaceExpiryReminderTemplate(template, row, action);
 }

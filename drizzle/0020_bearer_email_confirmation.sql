@@ -1,0 +1,1 @@
+ALTER TABLE `renewal_token` ADD `authorization` text DEFAULT 'admin' NOT NULL;

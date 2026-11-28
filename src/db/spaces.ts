@@ -176,6 +176,12 @@ export function updateSpaceRow(
   return db.update(space).set(values).where(eq(space.id, id)).returning().get();
 }
 
+/** Revision is advanced by the billing-change trigger, also invalidating old emails. */
+export function updateSpaceIfCurrent(db: Db, id: number, revision: number, values: SpaceUpdate): boolean {
+  return db.update(space).set(values)
+    .where(and(eq(space.id, id), eq(space.billingRevision, revision))).run().changes === 1;
+}
+
 export function updateMotherAccountEmail(
   db: Db,
   spaceId: number,

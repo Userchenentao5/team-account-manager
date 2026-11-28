@@ -95,7 +95,7 @@ describe("space expiry reminder email", () => {
 
   it("uses exactly the same renderer as the settings preview", () => {
     const template = { subject: "{spaceName}", body: "请检查 {paymentChannelName}\n到期 {expiryDate}" };
-    expect(composeSpaceExpiryReminderEmail(row, template)).toEqual(
+    expect(composeSpaceExpiryReminderEmail(row, template, "preview")).toEqual(
       renderSpaceExpiryReminderContent(template, {
         spaceName: row.name,
         paymentChannelName: row.paymentChannelName,

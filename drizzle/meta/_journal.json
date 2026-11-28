@@ -127,6 +127,27 @@
       "when": 1790092025265,
       "tag": "0017_precise_space_datetimes",
       "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1795833650022,
+      "tag": "0018_email_renewal_confirmation",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1795834514415,
+      "tag": "0019_index_pending_renewals",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1795859010931,
+      "tag": "0020_bearer_email_confirmation",
+      "breakpoints": true
     }
   ]
 }
