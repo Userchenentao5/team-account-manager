@@ -1,4 +1,5 @@
 import { renderReminderLayout } from "@/lib/email/reminder-layout";
+import type { ReminderAction } from "@/lib/email/reminder-layout";
 import { renderRichTextTemplateBody, renderTemplateText } from "@/lib/email/rich-text";
 
 export type SpaceExpiryReminderValues = {
@@ -13,6 +14,7 @@ export type SpaceExpiryReminderValues = {
 export function renderSpaceExpiryReminderContent(
   template: { subject: string; body: string },
   values: SpaceExpiryReminderValues,
+  action: ReminderAction | null = "preview",
 ) {
   const days = Number(values.daysUntilExpiry);
   const status = days === 0
@@ -22,6 +24,7 @@ export function renderSpaceExpiryReminderContent(
       : `已到期 ${Math.abs(days)} 天`;
 
   return renderReminderLayout({
+    action,
     subject: renderTemplateText(template.subject, values),
     category: "空间到期提醒",
     preheader: `${values.spaceName} · ${status} · 到期 ${values.expiryDate} · ${values.amountUsd} USD`,

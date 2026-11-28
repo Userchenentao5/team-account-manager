@@ -2,8 +2,8 @@ import {
   deleteChildAccount as deleteChildAccountRow,
   getChildAccount,
   insertChildAccount,
-  updateChildAccount as updateChildAccountRow,
   updateMotherSeat as updateMotherSeatRow,
+  updateChildIfCurrent,
 } from "@/db/childAccounts";
 import { getSpaceDetail } from "@/db/spaces";
 import {
@@ -29,6 +29,7 @@ export type ChildAccountMutationError =
   | { code: "child-not-found" }
   | { code: "contact-required" }
   | { code: "invalid-period" }
+  | { code: "conflict" }
   | { code: "snapshot"; message: string };
 
 export type ChildAccountMutationResult =
@@ -208,11 +209,13 @@ export async function updateChildAccount(
   const contactError = validateContact(data.contact, snapshot.monthlyRateSource);
   if (contactError) return contactError;
 
-  updateChildAccountRow(
+  const updated = updateChildIfCurrent(
     context.db,
     id,
+    existing.billingRevision,
     toChildValues(existing.spaceId, data, snapshot, nextPaymentDate),
   );
+  if (!updated) return failure({ code: "conflict" });
   context.revalidate(existing.spaceId);
   return { ok: true };
 }
@@ -220,9 +223,11 @@ export async function updateChildAccount(
 export function renewChildAccount(
   context: ChildAccountMutationContext,
   id: number,
+  options: { expectedRevision?: number; now?: Date } = {},
 ): ChildAccountMutationResult {
   const existing = getChildAccount(context.db, id);
   if (!existing) return failure({ code: "child-not-found" });
+  if (options.expectedRevision !== undefined && options.expectedRevision !== existing.billingRevision) return failure({ code: "conflict" });
 
   const period = existingBillingPeriod(
     existing.billingPeriodUnit,
@@ -230,13 +235,15 @@ export function renewChildAccount(
   );
   if (!("unit" in period)) return period;
 
-  updateChildAccountRow(context.db, id, {
+  const updated = updateChildIfCurrent(context.db, id, existing.billingRevision, {
     nextPaymentDate: renewPaymentDueDate(
       existing.monthlyPaymentDay,
       period,
       existing.nextPaymentDate,
+      options.now,
     ),
   });
+  if (!updated) return failure({ code: "conflict" });
   context.revalidate(existing.spaceId);
   return { ok: true };
 }

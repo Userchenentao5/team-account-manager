@@ -22,7 +22,7 @@ const errorText: Record<Extract<LoginResult, { ok: false }>["error"], string> = 
   expired: "登录验证已过期，请重新输入访问密钥。",
 };
 
-export function LoginForm() {
+export function LoginForm({ returnTo = "/" }: { returnTo?: string }) {
   const [showKey, setShowKey] = useState(false);
   const [mfaOpen, setMfaOpen] = useState(false);
   const [code, setCode] = useState<string[]>(() => Array(6).fill(""));
@@ -53,7 +53,7 @@ export function LoginForm() {
     if (nextCode.some((digit) => !digit) || isPending) return;
 
     startTransition(async () => {
-      const result = await loginWithMfa(nextCode.join(""));
+      const result = await loginWithMfa(nextCode.join(""), returnTo);
       if (!result.ok) {
         setMfaError(
           result.error === "invalid"
@@ -75,6 +75,7 @@ export function LoginForm() {
   return (
     <>
       <form onSubmit={submitKey} className="space-y-5">
+        <input type="hidden" name="returnTo" value={returnTo} />
         <div className="space-y-2">
           <Label htmlFor="key">访问密钥</Label>
           <div className="relative">

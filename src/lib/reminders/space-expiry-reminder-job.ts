@@ -10,6 +10,7 @@ import {
 import { composeSpaceExpiryReminderEmail } from "@/lib/email/space-expiry-reminder";
 import { sendEmail } from "@/lib/email/smtp";
 import { runReminderDispatch } from "@/lib/reminders/reminder-dispatch";
+import { issueRenewalLink } from "@/lib/renewals/confirmation";
 
 type Db = BetterSQLite3Database<Record<string, unknown>>;
 
@@ -32,11 +33,13 @@ export async function runSpaceExpiryReminderJob(
     emailSender,
     listCandidates: () =>
       listDueSpaceExpiryReminders(db, thresholds.spaceSoonDays, now),
-    composeMessage: (candidate) =>
-      composeSpaceExpiryReminderEmail(candidate, {
+    composeMessage: (candidate) => {
+      const url = issueRenewalLink(db, "space", candidate.id, emailSettings.recipientEmail, candidate.expiryDate, now);
+      return composeSpaceExpiryReminderEmail(candidate, {
         subject: emailSettings.templateSubject,
         body: emailSettings.templateBody,
-      }),
+      }, url ? { label: "确认空间已续费", url } : null);
+    },
     recordSent: (candidate, recipientEmail, sentAt) =>
       recordSpaceExpiryReminderSent(db, {
         spaceId: candidate.id,

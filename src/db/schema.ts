@@ -3,6 +3,7 @@ import {
   sqliteTable,
   text,
   uniqueIndex,
+  index,
 } from "drizzle-orm/sqlite-core";
 import { sql } from "drizzle-orm";
 
@@ -70,6 +71,7 @@ export type AppSettingRow = typeof appSetting.$inferSelect;
  */
 export const space = sqliteTable("space", {
   id: integer("id").primaryKey({ autoIncrement: true }),
+  billingRevision: integer("billing_revision").notNull().default(0),
   name: text("name").notNull(),
   country: text("country").notNull(), // ISO-3166 alpha-2 (D-11)
   paymentChannelId: integer("payment_channel_id")
@@ -110,6 +112,7 @@ export type MotherAccountRow = typeof motherAccount.$inferSelect;
 
 export const childAccount = sqliteTable("child_account", {
   id: integer("id").primaryKey({ autoIncrement: true }),
+  billingRevision: integer("billing_revision").notNull().default(0),
   spaceId: integer("space_id")
     .notNull()
     .references(() => space.id, { onDelete: "cascade" }),
@@ -209,3 +212,37 @@ export const spaceExpiryReminderLog = sqliteTable(
 );
 export type SpaceExpiryReminderLogRow =
   typeof spaceExpiryReminderLog.$inferSelect;
+
+// No FK to targets: successful confirmation snapshots survive target deletion.
+export const renewalToken = sqliteTable("renewal_token", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  tokenHash: text("token_hash").notNull().unique(),
+  kind: text("kind", { enum: ["space", "child"] }).notNull(),
+  targetId: integer("target_id").notNull(),
+  recipientEmail: text("recipient_email").notNull(),
+  billingRevision: integer("billing_revision").notNull(),
+  billingSnapshot: text("billing_snapshot").notNull(),
+  oldDate: text("old_date").notNull(),
+  createdAt: integer("created_at").notNull(),
+  expiresAt: integer("expires_at").notNull(),
+  state: text("state", { enum: ["pending", "used", "invalidated"] }).notNull().default("pending"),
+}, table => [index("renewal_token_target_idx").on(table.kind, table.targetId, table.state)]);
+
+export const renewalConfirmation = sqliteTable("renewal_confirmation", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  tokenId: integer("token_id").notNull().unique().references(() => renewalToken.id),
+  kind: text("kind", { enum: ["space", "child"] }).notNull(),
+  targetId: integer("target_id").notNull(),
+  spaceId: integer("space_id").notNull(),
+  targetName: text("target_name").notNull(),
+  oldDate: text("old_date").notNull(),
+  newDate: text("new_date").notNull(),
+  expectedAmountMinor: integer("expected_amount_minor").notNull(),
+  receivedAmountMinor: integer("received_amount_minor"),
+  currencyCode: text("currency_code").notNull(),
+  minorUnit: integer("minor_unit").notNull(),
+  amountUsd: integer("amount_usd"),
+  actor: text("actor").notNull(),
+  source: text("source").notNull().default("email-confirmation"),
+  confirmedAt: text("confirmed_at").notNull(),
+});

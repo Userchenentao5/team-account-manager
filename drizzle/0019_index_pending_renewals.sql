@@ -1,0 +1,1 @@
+CREATE INDEX `renewal_token_target_idx` ON `renewal_token` (`kind`,`target_id`,`state`);

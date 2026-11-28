@@ -30,6 +30,8 @@ function validationError(message = "子账号信息无效。"): ChildAccountActi
 }
 
 function revalidateSpace(spaceId: number): void {
+  revalidatePath("/");
+  revalidatePath("/renewal-risks");
   revalidatePath(SPACES_PATH);
   revalidatePath(`${SPACES_PATH}/${spaceId}`);
 }
@@ -54,6 +56,8 @@ function toActionResult(
       return { ok: false, error: "订阅周期无效。" };
     case "snapshot":
       return { ok: false, error: result.error.message };
+    case "conflict":
+      return { ok: false, error: "计费信息已变更，请刷新后重新确认。" };
   }
 }
 
@@ -105,7 +109,9 @@ export async function updateChildAccount(
 
 export async function renewChildAccount(
   id: number,
+  expectedRevision?: number,
 ): Promise<ChildAccountActionResult> {
+  if (expectedRevision !== undefined && (!Number.isSafeInteger(expectedRevision) || expectedRevision < 0)) return validationError();
   const parsedId = childAccountIdSchema.safeParse({ id });
   if (!parsedId.success) {
     return { ok: false, error: "无效的子账号。" };
@@ -115,6 +121,7 @@ export async function renewChildAccount(
     childAccountWorkflow.renewChildAccount(
       mutationContext(),
       parsedId.data.id,
+      { expectedRevision },
     ),
   );
 }

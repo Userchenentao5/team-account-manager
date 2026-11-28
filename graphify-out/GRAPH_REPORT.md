@@ -1,16 +1,16 @@
-# Graph Report - team-account-manager  (2026-11-02)
+# Graph Report - team-account-manager  (2026-11-28)
 
 ## Corpus Check
-- 335 files · ~216,311 words
+- 354 files · ~226,107 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 3323 nodes · 4349 edges · 1063 communities (206 shown, 857 thin omitted)
+- 3411 nodes · 4636 edges · 1066 communities (209 shown, 857 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a8ad9a62`
+- Built from commit: `23debaa4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1072,67 +1072,70 @@
 - [[_COMMUNITY_status-threshold-form.test.tsx|status-threshold-form.test.tsx]]
 - [[_COMMUNITY_expiry.ts|expiry.ts]]
 - [[_COMMUNITY_time-picker.tsx|time-picker.tsx]]
+- [[_COMMUNITY_邮件续费确认的配置与运行|邮件续费确认的配置与运行]]
+- [[_COMMUNITY_Q 当前子账号到期提醒是否支持对应用户的个人微信|Q: 当前子账号到期提醒是否支持对应用户的个人微信]]
+- [[_COMMUNITY_metric-card.tsx|metric-card.tsx]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 105 edges
-2. `Button()` - 33 edges
-3. `formatMinor()` - 29 edges
-4. `createTestDb()` - 26 edges
-5. `insertChannel()` - 24 edges
+2. `Button()` - 35 edges
+3. `formatMinor()` - 31 edges
+4. `createTestDb()` - 29 edges
+5. `insertChannel()` - 25 edges
 6. `Pattern Assignments` - 24 edges
-7. `seedCurrencies()` - 22 edges
-8. `Phase 05: Dashboard & Overview - Research` - 22 edges
-9. `insertSpaceWithMother()` - 21 edges
+7. `seedCurrencies()` - 23 edges
+8. `insertSpaceWithMother()` - 22 edges
+9. `Phase 05: Dashboard & Overview - Research` - 22 edges
 10. `getDashboardOverview()` - 20 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `beginMfaEnrollment()` --references--> `qrcode`  [EXTRACTED]
   src/actions/mfa.ts → package.json
-- `middleware()` --calls--> `verifySessionToken()`  [EXTRACTED]
-  middleware.ts → src/lib/auth.ts
 - `useFormField()` --references--> `react`  [EXTRACTED]
   src/components/ui/form.tsx → package.json
+- `middleware()` --calls--> `verifySessionToken()`  [EXTRACTED]
+  middleware.ts → src/lib/auth.ts
+- `middleware()` --calls--> `renewalReturnPath()`  [EXTRACTED]
+  middleware.ts → src/lib/renewal-links.ts
 - `Sidebar()` --references--> `react`  [EXTRACTED]
-  src/components/ui/sidebar.tsx → package.json
-- `SidebarMenuSkeleton()` --references--> `react`  [EXTRACTED]
   src/components/ui/sidebar.tsx → package.json
 
 ## Import Cycles
 - None detected.
 
-## Communities (1063 total, 857 thin omitted)
+## Communities (1066 total, 857 thin omitted)
 
 ### Community 0 - "UI Layout Utilities"
-Cohesion: 0.08
-Nodes (49): react, AppSidebar(), referenceChildren, topLevel, DialogOverlay(), useFormField(), SelectGroup(), SelectLabel() (+41 more)
+Cohesion: 0.09
+Nodes (45): react, AppSidebar(), referenceChildren, topLevel, DialogOverlay(), Separator(), Sheet(), SheetContent() (+37 more)
 
 ### Community 3 - "FX Rate Runtime"
-Cohesion: 0.25
-Nodes (18): deleteSpaceCascade(), updateMotherAccountEmail(), updateSpaceRow(), addPeriod(), createSpace(), Db, deleteSpace(), failure() (+10 more)
+Cohesion: 0.22
+Nodes (21): deleteSpaceCascade(), getSpaceDetail(), updateMotherAccountEmail(), updateSpaceIfCurrent(), addPeriod(), applySpaceRenewal(), createSpace(), Db (+13 more)
 
 ### Community 4 - "Money Formatting and Pages"
-Cohesion: 0.09
-Nodes (42): ChannelDialog(), ChannelStatusFilter, ChannelTable(), ChannelTableProps, DialogState, CurrencyDialog(), CurrencyTableProps, DialogState (+34 more)
+Cohesion: 0.08
+Nodes (51): ChannelDialog(), ChannelStatusFilter, ChannelTable(), ChannelTableProps, DialogState, CurrencyDialog(), CurrencyTableProps, DialogState (+43 more)
 
 ### Community 5 - "Form and Dialog System"
-Cohesion: 0.09
-Nodes (47): errorText, MfaCodeInput(), ChannelDialogProps, CurrencyDialogProps, Enrollment, BILLING_PERIOD_OPTIONS, ChildAccountForm(), ChildAccountFormProps (+39 more)
+Cohesion: 0.08
+Nodes (51): ChannelDialogProps, CurrencyDialogProps, BILLING_PERIOD_OPTIONS, ChildAccountForm(), ChildAccountFormProps, ChildAccountFormValue, defaultValues(), localIsoDate() (+43 more)
 
 ### Community 6 - "Authentication and Rate Limits"
 Cohesion: 0.06
-Nodes (70): config, middleware(), clientIdentifier(), cookieOptions(), failedLogin(), finishLogin(), login(), loginError() (+62 more)
+Nodes (72): config, middleware(), clientIdentifier(), cookieOptions(), failedLogin(), finishLogin(), login(), loginError() (+64 more)
 
 ### Community 7 - "cn"
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 风险页面列表列对齐问题修复，同时检查其他列表是否存在同样问题，该问题没有全部解决，一个产品中列对齐方式应全部统一, Source Nodes
 
 ### Community 8 - "Dashboard Expiry Calculations"
-Cohesion: 0.10
-Nodes (24): RenewalRisksPage(), addBucket(), BucketSeed, childBillingPeriod(), ChildDashboardRow, ChildExpiryStatus, childNextPaymentDate(), DashboardCountSummary (+16 more)
+Cohesion: 0.11
+Nodes (23): RenewalRisksPage(), addBucket(), BucketSeed, childBillingPeriod(), ChildDashboardRow, ChildExpiryStatus, childNextPaymentDate(), DashboardCountSummary (+15 more)
 
 ### Community 10 - "Button and Delete Dialogs"
-Cohesion: 0.16
-Nodes (21): ArchiveDialog(), ArchiveDialogProps, CurrencyDeleteDialog(), CurrencyDeleteDialogProps, ChildAccountDeleteDialogProps, SpaceDeleteDialog(), SpaceDeleteDialogProps, SpaceDetailActionsProps (+13 more)
+Cohesion: 0.18
+Nodes (19): ArchiveDialog(), ArchiveDialogProps, CurrencyDeleteDialog(), CurrencyDeleteDialogProps, ChildAccountDeleteDialog(), ChildAccountDeleteDialogProps, SpaceDeleteDialog(), SpaceDeleteDialogProps (+11 more)
 
 ### Community 11 - "Test Database and FX"
 Cohesion: 0.11
@@ -1143,20 +1146,20 @@ Cohesion: 0.05
 Nodes (38): Authentication, Destructive Confirmations, Dialog Forms, `drizzle/0004_*.sql` (migration, CRUD), Explicit-DB Data Helpers, File Classification, FX Snapshot, Metadata (+30 more)
 
 ### Community 13 - "Data Tables and Tooltips"
-Cohesion: 0.08
-Nodes (35): formatAsOf(), formatPeriodLabel(), SpaceDetailPage(), ExpiringSpaceTable(), formatDays(), FrozenAmountHelp(), MotherSeatCard(), RiskRecordArrival() (+27 more)
+Cohesion: 0.19
+Nodes (12): compareNullableText(), compareRows(), compareText(), matchesAccountSearch(), SpaceTable(), toFormValue(), SpaceListRow, Country (+4 more)
 
 ### Community 14 - "Space Server Actions"
-Cohesion: 0.11
-Nodes (24): sendChildAccountEmailReminderTest(), recordChildAccountReminderSent(), wasChildAccountReminderSent(), recordSpaceExpiryReminderSent(), sendEmail(), SendEmailInput, ChildAccountPaymentReminderJobResult, Db (+16 more)
+Cohesion: 0.12
+Nodes (20): sendSpaceEmailReminderTest(), recordSpaceExpiryReminderSent(), sendEmail(), SendEmailInput, composeSpaceExpiryReminderEmail(), ReminderDispatchInput, ReminderDispatchResult, ReminderEmailSettings (+12 more)
 
 ### Community 15 - "child-account-table.tsx"
-Cohesion: 0.15
-Nodes (13): dbHolder, CurrencyInsert, CurrencyUpdate, CurrencyUsage, Db, AppSettingRow, childAccount, ChildAccountReminderLogRow (+5 more)
+Cohesion: 0.20
+Nodes (9): appSetting, AppSettingRow, ChildAccountReminderLogRow, ChildAccountReminderSubscriptionRow, ChildAccountRow, FxRateRow, MotherAccountRow, SpaceExpiryReminderLogRow (+1 more)
 
 ### Community 16 - "countries.ts"
-Cohesion: 0.08
-Nodes (41): addCurrency(), CURRENCY_PATHS, CurrencyActionResult, deleteCurrency(), updateCurrency(), refreshRates(), RefreshRatesResult, CurrenciesPage() (+33 more)
+Cohesion: 0.05
+Nodes (58): addCurrency(), CURRENCY_PATHS, CurrencyActionResult, deleteCurrency(), updateCurrency(), refreshRates(), RefreshRatesResult, RatesPage() (+50 more)
 
 ### Community 17 - "childAccounts.ts"
 Cohesion: 0.40
@@ -1168,27 +1171,27 @@ Nodes (30): Anti-Pattern 1: Calling the FX API on every request / page load, Ant
 
 ### Community 19 - "Settings and SMTP Actions"
 Cohesion: 0.13
-Nodes (21): sendSpaceEmailReminderTest(), SettingsActionResult, updateChildAccountEmailReminderSettings(), updateSpaceEmailReminderSettings(), updateStatusThresholds(), setChildAccountEmailReminderSettings(), setSpaceEmailReminderSettings(), setStatusThresholds() (+13 more)
+Nodes (19): SettingsActionResult, updateChildAccountEmailReminderSettings(), updateStatusThresholds(), setChildAccountEmailReminderSettings(), CHILD_ACCOUNT_REMINDER_TEMPLATE_KEYS, ReminderTemplatePlaceholder, SPACE_REMINDER_TEMPLATE_KEYS, findUnknownTemplatePlaceholders() (+11 more)
 
 ### Community 20 - "Shadcn Component Configuration"
 Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 21 - "Space Expiry Email Reminders"
-Cohesion: 0.16
-Nodes (22): renderPreview(), renderChildAccountReminderContent(), ReminderLayout, renderReminderLayout(), ALLOWED_TAGS, decodeHtmlEntities(), escapeHtml(), htmlToText() (+14 more)
+Cohesion: 0.15
+Nodes (24): renderPreview(), renderPreview(), SpaceExpiryReminderRow, renderChildAccountReminderContent(), ReminderAction, ReminderLayout, renderReminderLayout(), ALLOWED_TAGS (+16 more)
 
 ### Community 22 - "Child Reminder Rich Text"
-Cohesion: 0.18
-Nodes (15): LoginForm(), DistributionListProps, SpacePerformanceList(), statusLabel, usd(), StatusThresholdFormProps, Card(), CardContent() (+7 more)
+Cohesion: 0.14
+Nodes (24): errorText, LoginForm(), MfaCodeInput(), DistributionListProps, statusLabel, messages, ChildAccountReminderFormProps, Enrollment (+16 more)
 
 ### Community 24 - "Child Account Server Actions"
 Cohesion: 0.07
 Nodes (28): Atomic multi-row transaction (synchronous), Client form: RHF + zodResolver + server-error mapping, Explicit-`db` parameterized data helpers, File Classification, `force-dynamic` Node-runtime RSC reading SQLite, Metadata, Money is integer minor units, FX is decimal string, No Analog Found (+20 more)
 
 ### Community 25 - "space-table.tsx"
-Cohesion: 0.21
-Nodes (15): SettingsPage(), SpacesPage(), MfaSettings(), db, globalForDb, appSetting, Db, DEFAULT_STATUS_THRESHOLDS (+7 more)
+Cohesion: 0.16
+Nodes (16): SettingsPage(), ChildAccountReminderForm(), actions, MfaSettings(), RenewalSettingsForm(), ChildAccountEmailReminderSettings, Db, DEFAULT_STATUS_THRESHOLDS (+8 more)
 
 ### Community 26 - "TypeScript Configuration"
 Cohesion: 0.10
@@ -1196,11 +1199,11 @@ Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 
 ### Community 27 - "layout.tsx"
 Cohesion: 0.10
-Nodes (18): dbHolder, FIXED_USD_RATES, seedCache(), USD_RATES, VALID_CNY_RESPONSE, VALID_RESPONSE, Db, FxRateInsert (+10 more)
+Nodes (23): dbHolder, dbHolder, FIXED_USD_RATES, seedCache(), USD_RATES, VALID_CNY_RESPONSE, VALID_RESPONSE, state (+15 more)
 
 ### Community 30 - "Settings Data and Page"
-Cohesion: 0.29
-Nodes (5): geistMono, geistSans, metadata, Toaster(), TooltipProvider()
+Cohesion: 0.25
+Nodes (6): sonner, geistMono, geistSans, metadata, Toaster(), TooltipProvider()
 
 ### Community 42 - "Phase One Reference Data"
 Cohesion: 0.14
@@ -1215,8 +1218,8 @@ Cohesion: 0.29
 Nodes (6): Accepted Risks Log, Phase 05 - Security, Security Audit Trail, Sign-Off, Threat Register, Trust Boundaries
 
 ### Community 72 - "auth.ts"
-Cohesion: 0.24
-Nodes (19): getChildAccount(), getSpaceDetail(), ChildAccountMutationContext, ChildAccountMutationError, ChildAccountMutationFailure, ChildAccountMutationResult, childBillingPeriod(), computeMonthlySnapshot() (+11 more)
+Cohesion: 0.06
+Nodes (68): updateRenewalSettings(), GET(), inputSchema, POST(), privateHeaders, respond(), CurrenciesPage(), metadata (+60 more)
 
 ### Community 73 - "sheet.tsx"
 Cohesion: 0.40
@@ -1780,15 +1783,15 @@ Nodes (4): Answer, Outcome, Q: dashboard中空间风险点，空间订阅和出�
 
 ### Community 459 - "space.ts"
 Cohesion: 0.14
-Nodes (17): CnyDisplayRate, cnyFromUsd(), DashboardPage(), usd(), DistributionList(), MetricCard(), MetricCardProps, toneClassNames (+9 more)
+Nodes (19): CnyDisplayRate, cnyFromUsd(), DashboardPage(), usd(), DistributionList(), SpacePerformanceList(), usd(), getCurrencyMinorUnit() (+11 more)
 
 ### Community 461 - "Toaster"
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 新增空间时，我希望可以选择埃及，当前没有，帮我增加, Source Nodes
 
 ### Community 462 - "countries.ts"
-Cohesion: 0.09
-Nodes (35): ChildAccountActionResult, createChildAccount(), deleteChildAccount(), mutationContext(), renewChildAccount(), revalidateSpace(), toActionResult(), updateChildAccount() (+27 more)
+Cohesion: 0.10
+Nodes (33): ChildAccountActionResult, createChildAccount(), deleteChildAccount(), mutationContext(), renewChildAccount(), revalidateSpace(), toActionResult(), updateChildAccount() (+25 more)
 
 ### Community 1028 - "Q: 优化该问题"
 Cohesion: 0.40
@@ -1803,8 +1806,8 @@ Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 优化设置中的时间选择器，点击展开后的风格与当前系统的UI风格明显不一致, Source Nodes
 
 ### Community 1031 - "childAccounts.ts"
-Cohesion: 0.23
-Nodes (13): seedChild(), insertChannel(), deleteChildAccount(), insertChildAccount(), makeChild(), makeSpace(), updateMotherSeat(), makeChild() (+5 more)
+Cohesion: 0.27
+Nodes (10): insertChannel(), makeSpace(), updateMotherSeat(), makeChild(), makeSpace(), makeSpace(), insertSpaceWithMother(), makeSpace() (+2 more)
 
 ### Community 1033 - "devDependencies"
 Cohesion: 0.12
@@ -1823,12 +1826,12 @@ Cohesion: 0.40
 Nodes (4): Completed, Deferred, ECS deployment hardening, Verification
 
 ### Community 1040 - "childAccounts.test.ts"
-Cohesion: 0.21
-Nodes (10): dbHolder, mailer, currency, main(), seedCurrencies(), setup(), dbHolder, fxMock (+2 more)
+Cohesion: 0.33
+Nodes (4): dbHolder, mailer, updateSpaceEmailReminderSettings(), setSpaceEmailReminderSettings()
 
 ### Community 1041 - "spaceReminders.ts"
-Cohesion: 0.11
-Nodes (17): ChildAccountPaymentReminderRow, ChildAccountReminderOption, ChildAccountReminderSubscription, Db, getRandomChildAccountPaymentReminderRow(), listDueChildAccountPaymentReminders(), localDateFromIsoDate(), upsertChildAccountReminderSubscription() (+9 more)
+Cohesion: 0.10
+Nodes (24): sendChildAccountEmailReminderTest(), ChildAccountPaymentReminderRow, ChildAccountReminderOption, ChildAccountReminderSubscription, Db, getRandomChildAccountPaymentReminderRow(), listDueChildAccountPaymentReminders(), localDateFromIsoDate() (+16 more)
 
 ### Community 1042 - "money.ts"
 Cohesion: 0.29
@@ -1855,16 +1858,16 @@ Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 继续调整为全部居中对齐, Source Nodes
 
 ### Community 1050 - "rate-table.tsx"
-Cohesion: 0.24
-Nodes (10): formatAsOf(), formatRate(), RateTable(), RateTableProps, toPositiveNumber(), Alert(), AlertAction(), AlertDescription() (+2 more)
+Cohesion: 0.13
+Nodes (14): Further Notes, Implementation Decisions, Out of Scope, Problem Statement, Solution, Spec：通过到期提醒邮件确认空间续费与出租子账号收款, Testing Decisions, User Stories (+6 more)
 
 ### Community 1051 - "space-overview.ts"
-Cohesion: 0.15
-Nodes (19): ChildAccountInsert, ChildAccountListRow, ChildAccountUpdate, Db, isSeatTypeLocked(), listChildAccounts(), MotherSeatUpdate, updateChildAccount() (+11 more)
+Cohesion: 0.18
+Nodes (15): formatAsOf(), formatPeriodLabel(), SpaceDetailPage(), SpacesPage(), ChildAccountListRow, listCurrencies(), getStatusThresholds(), normalizeDays() (+7 more)
 
 ### Community 1052 - "space-date-time.ts"
-Cohesion: 0.21
-Nodes (17): defaultValues(), SpaceEditorForm(), daysUntilExpiry(), spaceExpiryReminderLog, Db, listDueSpaceExpiryReminders(), listSpaceExpiryReminderCandidates(), SpaceExpiryReminderRow (+9 more)
+Cohesion: 0.38
+Nodes (10): defaultValues(), SpaceEditorForm(), currentSpaceDateTimeInput(), formatSpaceDateTime(), isValidSpaceDateTime(), localDateFromParts(), parseSpaceDateTime(), syncSpaceDateTimeTimeOfDay() (+2 more)
 
 ### Community 1053 - "Q: 风险页选择风险记录点击操作后，跳转后页面中可以加一个动画高亮一下对应记录背景"
 Cohesion: 0.40
@@ -1875,16 +1878,16 @@ Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: 币种还是没有埃及，导致数据不完整, Source Nodes
 
 ### Community 1055 - "scripts"
-Cohesion: 0.16
-Nodes (10): dbHolder, fxMock, motherAccount, Db, DeleteSpaceCascadeResult, listSpaces(), makeSpace(), SpaceInsert (+2 more)
+Cohesion: 0.20
+Nodes (10): listChildAccounts(), getSpaceOverview(), calculateSeatAvailability(), Db, DeleteSpaceCascadeResult, listSpaceDetails(), listSpaces(), SpaceInsert (+2 more)
 
 ### Community 1056 - "SpaceTable"
 Cohesion: 0.40
 Nodes (9): readReturnLocation(), RISK_SECTION_IDS, RiskDetailLink(), RiskListScrollRestoration(), RiskReturnLink(), RiskReturnLocation, riskSection(), RiskSectionId (+1 more)
 
 ### Community 1057 - "package.json"
-Cohesion: 0.33
-Nodes (3): dbHolder, fxMock, seedUsdRate()
+Cohesion: 0.11
+Nodes (22): dbHolder, fxMock, seedChild(), seedUsdRate(), dbHolder, fxMock, ChildAccountInsert, ChildAccountRow (+14 more)
 
 ### Community 1058 - "channel.ts"
 Cohesion: 0.22
@@ -1895,44 +1898,56 @@ Cohesion: 0.33
 Nodes (5): engines, node, name, private, version
 
 ### Community 1061 - "expiry.ts"
-Cohesion: 0.22
-Nodes (14): childBillingPeriod(), childExpiryDate(), draftExpiryDate(), addPeriodToDate(), expiryStatus, ExpiryStatusWithDue, monthlyPaymentDueDate(), nextMonthlyPaymentDueDate() (+6 more)
+Cohesion: 0.21
+Nodes (7): FrozenAmountHelp(), MotherSeatCard(), RiskRecordArrival(), SeatUsage(), seatUsageStatus(), SpaceDetailActions(), CardAction()
 
 ### Community 1062 - "time-picker.tsx"
-Cohesion: 0.13
-Nodes (14): ChildAccountReminderForm(), ChildAccountReminderFormProps, renderPreview(), actions, TemplatePlaceholderList(), TemplatePlaceholderListProps, HOURS, MINUTES (+6 more)
+Cohesion: 0.38
+Nodes (9): daysUntilExpiry(), spaceExpiryReminderLog, Db, getRandomSpaceExpiryReminderRow(), listDueSpaceExpiryReminders(), listSpaceExpiryReminderCandidates(), wasSpaceExpiryReminderSent(), formatPaymentChannelLabel() (+1 more)
+
+### Community 1063 - "邮件续费确认的配置与运行"
+Cohesion: 0.33
+Nodes (5): 凭证与日志, 启用, 操作与结果, 邮件续费确认的配置与运行, 验证
+
+### Community 1064 - "Q: 当前子账号到期提醒是否支持对应用户的个人微信"
+Cohesion: 0.40
+Nodes (4): Answer, Outcome, Q: 当前子账号到期提醒是否支持对应用户的个人微信, Source Nodes
+
+### Community 1065 - "metric-card.tsx"
+Cohesion: 0.40
+Nodes (4): MetricCard(), MetricCardProps, toneClassNames, valueClassNames
 
 ## Knowledge Gaps
-- **1938 isolated node(s):** `$schema`, `style`, `rsc`, `tsx`, `config` (+1933 more)
+- **1967 isolated node(s):** `$schema`, `style`, `rsc`, `tsx`, `config` (+1962 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **857 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Work-memory lessons
 
 **Preferred sources** — corroborated by past sessions; start here.
-- `getDashboardOverview()` (3× useful, score=1.669489893) _(code changed — re-verify)_
-- `Input()` (3× useful, score=0.893965737)
-- `Label()` (3× useful, score=0.893965737)
-- `space-form.tsx` (2× useful, score=1.667918713) _(code changed — re-verify)_
-- `mother-seat-card.tsx` (2× useful, score=0.840822121)
-- `CardTitle()` (2× useful, score=0.595617075)
-- `Dialog()` (2× useful, score=0.595617075)
-- `SidebarInset()` (2× useful, score=0.595617075) _(code changed — re-verify)_
+- `getDashboardOverview()` (3× useful, score=0.36710353)
+- `Input()` (3× useful, score=0.196573804)
+- `Label()` (3× useful, score=0.196573804)
+- `space-form.tsx` (2× useful, score=0.366758044)
+- `mother-seat-card.tsx` (2× useful, score=0.184888073)
+- `CardTitle()` (2× useful, score=0.130970024)
+- `Dialog()` (2× useful, score=0.130970024)
+- `SidebarInset()` (2× useful, score=0.130970024)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `UI Layout Utilities` to `Money Formatting and Pages`, `Form and Dialog System`, `Button and Delete Dialogs`, `space.ts`, `Data Tables and Tooltips`, `Child Reminder Rich Text`, `rate-table.tsx`, `space-date-time.ts`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `Test Database and FX` to `UI Layout Utilities`, `package.json`, `rate-table.tsx`?**
+- **Why does `cn()` connect `UI Layout Utilities` to `Money Formatting and Pages`, `Form and Dialog System`, `expiry.ts`, `metric-card.tsx`, `Button and Delete Dialogs`, `space.ts`, `countries.ts`, `Child Reminder Rich Text`, `space-date-time.ts`?**
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `Test Database and FX` to `UI Layout Utilities`, `package.json`, `Settings Data and Page`?**
   _High betweenness centrality (0.005) - this node is a cross-community bridge._
-- **Why does `react` connect `UI Layout Utilities` to `Test Database and FX`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `Button()` connect `Form and Dialog System` to `UI Layout Utilities`, `Money Formatting and Pages`, `expiry.ts`, `Button and Delete Dialogs`, `space.ts`, `countries.ts`, `Child Reminder Rich Text`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **What connects `$schema`, `style`, `rsc` to the rest of the system?**
-  _2256 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _2285 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `UI Layout Utilities` be split into smaller, more focused modules?**
-  _Cohesion score 0.07656341320864991 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08552188552188553 - nodes in this community are weakly interconnected._
 - **Should `Money Formatting and Pages` be split into smaller, more focused modules?**
-  _Cohesion score 0.09071117561683599 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07548076923076923 - nodes in this community are weakly interconnected._
 - **Should `Form and Dialog System` be split into smaller, more focused modules?**
-  _Cohesion score 0.09114183307731695 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07972027972027972 - nodes in this community are weakly interconnected._

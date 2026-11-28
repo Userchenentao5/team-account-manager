@@ -1,8 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { AUTH_COOKIE_NAME, verifySessionToken } from "@/lib/auth";
+import { renewalReturnPath } from "@/lib/renewal-links";
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  if (pathname === "/api/renewal-confirmation") return NextResponse.next(); // The API performs its own session check and returns JSON 401.
 
   let authenticated = false;
   try {
@@ -17,9 +19,7 @@ export async function middleware(request: NextRequest) {
     if (!authenticated) return NextResponse.next();
 
     const homeUrl = request.nextUrl.clone();
-    homeUrl.pathname = "/";
-    homeUrl.search = "";
-    return NextResponse.redirect(homeUrl);
+    return NextResponse.redirect(new URL(renewalReturnPath(request.nextUrl.searchParams.get("returnTo")), homeUrl));
   }
 
   if (authenticated) return NextResponse.next();
@@ -27,6 +27,8 @@ export async function middleware(request: NextRequest) {
   const loginUrl = request.nextUrl.clone();
   loginUrl.pathname = "/login";
   loginUrl.search = "";
+  const returnTo = renewalReturnPath(pathname + request.nextUrl.search);
+  if (returnTo !== "/") loginUrl.searchParams.set("returnTo", returnTo);
   return NextResponse.redirect(loginUrl);
 }
 

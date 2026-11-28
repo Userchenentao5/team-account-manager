@@ -90,8 +90,8 @@
     "semantic_hash": "ac399a93b6042cccb963318aff16720b"
   },
   "drizzle/meta/_journal.json": {
-    "mtime": 1792255196.7611725,
-    "ast_hash": "7e08b33fe31fc7ddc886aac5a49cb3e2",
+    "mtime": 1795834514.4172142,
+    "ast_hash": "7db98e923a0d16172d40ffe63595085a",
     "semantic_hash": ""
   },
   "eslint.config.mjs": {
@@ -100,8 +100,8 @@
     "semantic_hash": "6c4307ffa009658f5c97f5629094c0c2"
   },
   "next.config.ts": {
-    "mtime": 1792255196.7956886,
-    "ast_hash": "1f53e18684a267f342fc832efcaa3560",
+    "mtime": 1795834013.588901,
+    "ast_hash": "9223900e73d9b8273689e2625699c3a1",
     "semantic_hash": ""
   },
   "package.json": {
@@ -130,8 +130,8 @@
     "semantic_hash": ""
   },
   "src/actions/childAccounts.ts": {
-    "mtime": 1792255196.809397,
-    "ast_hash": "d305fbcc47911e1a04f3cf80f642aacd",
+    "mtime": 1795834185.2221985,
+    "ast_hash": "e0c798dab2e3f08fc583a3ab5c24d15b",
     "semantic_hash": ""
   },
   "src/actions/currencies.test.ts": {
@@ -160,8 +160,8 @@
     "semantic_hash": ""
   },
   "src/actions/spaces.ts": {
-    "mtime": 1792255196.8174756,
-    "ast_hash": "608473e65a411e7ae05fda81593838b1",
+    "mtime": 1795834185.2211554,
+    "ast_hash": "79c7342ad2a7467549741939cbda600b",
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
@@ -230,8 +230,8 @@
     "semantic_hash": ""
   },
   "src/components/spaces/child-account-table.tsx": {
-    "mtime": 1793634137.582556,
-    "ast_hash": "5f245652fff99633cf9ca26bd0baccd2",
+    "mtime": 1795834185.224564,
+    "ast_hash": "93b0a53a2c434ceac9117fef5f130a8a",
     "semantic_hash": ""
   },
   "src/components/spaces/expiry-badge.tsx": {
@@ -250,8 +250,8 @@
     "semantic_hash": "a11ddd58859ab51b132fd5fac69232fe"
   },
   "src/components/spaces/space-detail-actions.tsx": {
-    "mtime": 1793633777.3385437,
-    "ast_hash": "d193fcb7a737403c3516a2d0bff3a8b3",
+    "mtime": 1795834185.2232044,
+    "ast_hash": "48f66c446a15a3d448f9df51ae9fc560",
     "semantic_hash": ""
   },
   "src/components/spaces/space-form.tsx": {
@@ -345,7 +345,7 @@
     "semantic_hash": "09f5961b9ba49ec385801bf8779eeee5"
   },
   "src/components/ui/table.tsx": {
-    "mtime": 1793631999.5998363,
+    "mtime": 1795832121.7252197,
     "ast_hash": "1ceb08b225ff172384f0233f076fa5d1",
     "semantic_hash": ""
   },
@@ -370,8 +370,8 @@
     "semantic_hash": ""
   },
   "src/db/childAccounts.ts": {
-    "mtime": 1785760394.0828433,
-    "ast_hash": "39204ae2453b8b8b564cbc23459ce2bd",
+    "mtime": 1795834121.4831285,
+    "ast_hash": "a6ba465d6b9f2c11e6f18a2eddfb3bcd",
     "semantic_hash": ""
   },
   "src/db/currencies.ts": {
@@ -380,12 +380,12 @@
     "semantic_hash": "cbcbe4fcfbc869ab78e7ae8a19b63d59"
   },
   "src/db/dashboard.query.test.ts": {
-    "mtime": 1793631619.644095,
+    "mtime": 1795832121.7252197,
     "ast_hash": "c5238fd67ac1f5019b518c588b5f845b",
     "semantic_hash": ""
   },
   "src/db/dashboard.ts": {
-    "mtime": 1793631619.6402476,
+    "mtime": 1795832121.72857,
     "ast_hash": "8b739ca70a3364ef7c8c665b9cc804bc",
     "semantic_hash": ""
   },
@@ -410,8 +410,8 @@
     "semantic_hash": "9174349ce0b2e9a58d6819ca0be40244"
   },
   "src/db/schema.ts": {
-    "mtime": 1792255196.8665097,
-    "ast_hash": "12303f3128f12ccfc0e08493d2e8ca97",
+    "mtime": 1795834511.0369453,
+    "ast_hash": "b0c8c4282a0099b89d1535134e646a1e",
     "semantic_hash": ""
   },
   "src/db/seed.test.ts": {
@@ -430,8 +430,8 @@
     "semantic_hash": ""
   },
   "src/db/spaces.ts": {
-    "mtime": 1792255196.8769789,
-    "ast_hash": "b43faa6c492cb832bbc83e192c380836",
+    "mtime": 1795833711.1158109,
+    "ast_hash": "2adf87a35053f189dc07575e2b51579d",
     "semantic_hash": ""
   },
   "src/hooks/use-mobile.ts": {
@@ -1045,8 +1045,8 @@
     "semantic_hash": ""
   },
   "src/db/settings.ts": {
-    "mtime": 1793631274.3533876,
-    "ast_hash": "6a9c12956daed5dd169c2f38f10cdc4a",
+    "mtime": 1795833558.2613332,
+    "ast_hash": "c57cf007fa0094d714dd0c2a15bd0dcb",
     "semantic_hash": ""
   },
   "src/lib/validation/settings.ts": {
@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "src/lib/email/space-expiry-reminder.ts": {
-    "mtime": 1793631274.3616009,
-    "ast_hash": "6f54691dd6165716cf438a3ff5e28434",
+    "mtime": 1795833773.1625197,
+    "ast_hash": "2143aea8119d5feea4f28ccd2d7c5f89",
     "semantic_hash": ""
   },
   "drizzle/0011_groovy_doctor_octopus.sql": {
@@ -1125,8 +1125,8 @@
     "semantic_hash": ""
   },
   "src/lib/reminders/space-expiry-reminder-job.ts": {
-    "mtime": 1792255196.9020188,
-    "ast_hash": "e5978ada0178408e3c1977696df63176",
+    "mtime": 1795833773.165616,
+    "ast_hash": "234717a3e5b7d14d68f0940d9ff77a60",
     "semantic_hash": ""
   },
   "src/lib/reminders/space-expiry-reminder-scheduler.ts": {
@@ -1165,8 +1165,8 @@
     "semantic_hash": ""
   },
   "src/lib/email/child-account-reminder.ts": {
-    "mtime": 1793631274.356766,
-    "ast_hash": "6643a85f67c7377121457c34d1ddc006",
+    "mtime": 1795833773.164557,
+    "ast_hash": "31d71d64c7abcd5856d27f04114ed678",
     "semantic_hash": ""
   },
   "src/lib/reminders/child-account-payment-reminder-job.test.ts": {
@@ -1175,8 +1175,8 @@
     "semantic_hash": ""
   },
   "src/lib/reminders/child-account-payment-reminder-job.ts": {
-    "mtime": 1792255196.9001105,
-    "ast_hash": "bfa0601b23e4ef499d51aada9714669b",
+    "mtime": 1795834121.486645,
+    "ast_hash": "1de99a52b9929b40e8dcb8e878ca103d",
     "semantic_hash": ""
   },
   ".planning/quick/260708-x2b-child-account-email-reminders/PLAN.md": {
@@ -1190,18 +1190,18 @@
     "semantic_hash": "3b80ceb228271f62c9b9ba43a4515a6b"
   },
   "middleware.ts": {
-    "mtime": 1783750641.5479445,
-    "ast_hash": "0d11ad7159e126dfbc07392941951756",
+    "mtime": 1795834013.5832887,
+    "ast_hash": "04279cc3d6d5dfda981fd27e87365891",
     "semantic_hash": ""
   },
   "src/actions/auth.ts": {
-    "mtime": 1785153509.7014267,
-    "ast_hash": "ecc92ee4062ca2bea1d409173a50cf80",
+    "mtime": 1795834013.5799458,
+    "ast_hash": "30b97c756f6bdfd346afcd931d02260f",
     "semantic_hash": ""
   },
   "src/app/login/page.tsx": {
-    "mtime": 1785153509.711514,
-    "ast_hash": "ec5a0b0d730178b515197b05d39718de",
+    "mtime": 1795834013.582287,
+    "ast_hash": "1dafc1ccf505131971d90e601d8ccd26",
     "semantic_hash": ""
   },
   "src/lib/auth.test.ts": {
@@ -1245,13 +1245,13 @@
     "semantic_hash": "a29188b3d1cc3ee4b2a51e5b099823c8"
   },
   "src/app/(protected)/settings/page.tsx": {
-    "mtime": 1792255196.8240776,
-    "ast_hash": "b79c3ba8523a43619fcfe0c98fce9355",
+    "mtime": 1795833558.263816,
+    "ast_hash": "50d4e40f9ce98a5f47e3c9f38dbcafb6",
     "semantic_hash": ""
   },
   "src/app/(protected)/spaces/[id]/page.tsx": {
-    "mtime": 1793633777.3395462,
-    "ast_hash": "9af10c173bdf24b89f9cd92b02110951",
+    "mtime": 1795834185.224564,
+    "ast_hash": "ce9196f0e2197dd63ce520044525db0d",
     "semantic_hash": ""
   },
   "src/app/(protected)/spaces/page.tsx": {
@@ -1430,13 +1430,13 @@
     "semantic_hash": ""
   },
   "src/actions/auth.test.ts": {
-    "mtime": 1785153509.6995702,
-    "ast_hash": "ecbfd5b1a78b4f9cdac6bec221b3672b",
+    "mtime": 1795834312.3043318,
+    "ast_hash": "ee470d3b09812d308de71699279b4057",
     "semantic_hash": ""
   },
   "src/components/auth/login-form.tsx": {
-    "mtime": 1792255196.8303835,
-    "ast_hash": "b0ae9b4f634a8e800e0e43a635d6b4fe",
+    "mtime": 1795834013.5812838,
+    "ast_hash": "6a224ff28146059b126d507e7bbbdf39",
     "semantic_hash": ""
   },
   "src/components/auth/mfa-code-input.tsx": {
@@ -1490,17 +1490,17 @@
     "semantic_hash": ""
   },
   "src/app/(protected)/renewal-risks/page.tsx": {
-    "mtime": 1793633409.980004,
+    "mtime": 1795832121.7162943,
     "ast_hash": "eea0d31c39e553f1fd7c4cd27173217c",
     "semantic_hash": ""
   },
   "src/components/dashboard/expiring-child-account-table.tsx": {
-    "mtime": 1793633409.9882002,
+    "mtime": 1795832121.7201009,
     "ast_hash": "daedd8636fdb7a0aa6c72de26288b720",
     "semantic_hash": ""
   },
   "src/components/dashboard/expiring-space-table.tsx": {
-    "mtime": 1793633409.9861963,
+    "mtime": 1795832121.7211037,
     "ast_hash": "e5c8c0756aa1082fecfcb335c59564e7",
     "semantic_hash": ""
   },
@@ -1630,8 +1630,8 @@
     "semantic_hash": ""
   },
   "src/lib/mutations/child-accounts.ts": {
-    "mtime": 1792255196.8949192,
-    "ast_hash": "fb3c5b78b1cae32f6af733cb9c85bfdb",
+    "mtime": 1795834185.2258942,
+    "ast_hash": "9f5e41318432c79ca306b3fd988e15da",
     "semantic_hash": ""
   },
   "src/lib/mutations/spaces.test.ts": {
@@ -1640,8 +1640,8 @@
     "semantic_hash": ""
   },
   "src/lib/mutations/spaces.ts": {
-    "mtime": 1792255196.8969223,
-    "ast_hash": "fce381151b043392ad00d1a6ff140076",
+    "mtime": 1795834185.2200239,
+    "ast_hash": "beb61765c863dafd836ada30f05327ba",
     "semantic_hash": ""
   },
   "drizzle/0017_precise_space_datetimes.sql": {
@@ -1675,8 +1675,8 @@
     "semantic_hash": ""
   },
   "src/lib/email/child-account-reminder-content.ts": {
-    "mtime": 1793631274.3533876,
-    "ast_hash": "a2a7586f4fc8510fd1321cee4b6a8625",
+    "mtime": 1795833773.1625197,
+    "ast_hash": "ee756ba4421b204559ede3cf4e99345d",
     "semantic_hash": ""
   },
   "src/lib/email/child-account-reminder.test.ts": {
@@ -1690,23 +1690,118 @@
     "semantic_hash": ""
   },
   "src/lib/email/reminder-layout.ts": {
-    "mtime": 1793631274.356766,
-    "ast_hash": "604014274249ff6ce65fe9ec7bc268f1",
+    "mtime": 1795833773.16012,
+    "ast_hash": "944a00a7a41a9c861c411a4413a33929",
     "semantic_hash": ""
   },
   "src/lib/email/space-expiry-reminder-content.ts": {
-    "mtime": 1793631274.359124,
-    "ast_hash": "537b75f1d3b48eaf68c74bbf53242206",
+    "mtime": 1795833773.1616504,
+    "ast_hash": "481e8df43a1d93b5e594b00ffd6f9a68",
     "semantic_hash": ""
   },
   "src/components/dashboard/risk-navigation.tsx": {
-    "mtime": 1793634137.5799248,
-    "ast_hash": "0fd9a39deabdfbe64aad08e9dc9db6c2",
+    "mtime": 1795832121.722212,
+    "ast_hash": "ae0842bae1dc5a40d54f0ec449bd5317",
     "semantic_hash": ""
   },
   "src/components/spaces/risk-record-arrival.tsx": {
-    "mtime": 1793634011.7846527,
-    "ast_hash": "ba2c4c5f02ac8c95f925c30765fc65ba",
+    "mtime": 1795832121.723217,
+    "ast_hash": "51c3e6b9476200de32441b6ca508dd25",
+    "semantic_hash": ""
+  },
+  "drizzle/0018_email_renewal_confirmation.sql": {
+    "mtime": 1795833809.5313408,
+    "ast_hash": "07666915d092e69ce82c69c2c1557cc0",
+    "semantic_hash": ""
+  },
+  "drizzle/0019_index_pending_renewals.sql": {
+    "mtime": 1795834514.4172142,
+    "ast_hash": "c19652503ee2f0aa758cbd7c0cd26d9a",
+    "semantic_hash": ""
+  },
+  "drizzle/meta/0018_snapshot.json": {
+    "mtime": 1795833650.0216753,
+    "ast_hash": "b9edf2a859463a17d5f58e3fbd458ec2",
+    "semantic_hash": ""
+  },
+  "drizzle/meta/0019_snapshot.json": {
+    "mtime": 1795834514.4151306,
+    "ast_hash": "56f00ff7a23c9a02c4ec7442a99015c0",
+    "semantic_hash": ""
+  },
+  "src/actions/renewal-settings.test.ts": {
+    "mtime": 1795834312.303043,
+    "ast_hash": "ef8e767a516e884225cee35fbb50852e",
+    "semantic_hash": ""
+  },
+  "src/actions/renewal-settings.ts": {
+    "mtime": 1795833558.2613332,
+    "ast_hash": "d300a994d6e8917f82bd4b43e371d278",
+    "semantic_hash": ""
+  },
+  "src/app/api/renewal-confirmation/route.test.ts": {
+    "mtime": 1795833927.6273372,
+    "ast_hash": "b0058f2cc5dfc66ad344b905089ce4fc",
+    "semantic_hash": ""
+  },
+  "src/app/api/renewal-confirmation/route.ts": {
+    "mtime": 1795834312.30538,
+    "ast_hash": "dd67b93af5fb4e58f4a60f5aac1e29de",
+    "semantic_hash": ""
+  },
+  "src/app/renewal-confirmation/page.tsx": {
+    "mtime": 1795834013.586608,
+    "ast_hash": "1b9aee935a7499fb15b5b9f479a4b1e3",
+    "semantic_hash": ""
+  },
+  "src/components/renewals/confirmation-form.tsx": {
+    "mtime": 1795834013.5876117,
+    "ast_hash": "05e95b091231efb5c078215033f577dc",
+    "semantic_hash": ""
+  },
+  "src/components/settings/renewal-settings-form.tsx": {
+    "mtime": 1795833558.2628095,
+    "ast_hash": "733c0d635114c87b750429bb282e6583",
+    "semantic_hash": ""
+  },
+  "src/lib/admin-session.ts": {
+    "mtime": 1795833558.2593305,
+    "ast_hash": "a1e1a538fc53d3756c5b642a999d4b80",
+    "semantic_hash": ""
+  },
+  "src/lib/renewal-links.ts": {
+    "mtime": 1795833558.25813,
+    "ast_hash": "e53f414e6e294951ba7949821a0a72f2",
+    "semantic_hash": ""
+  },
+  "src/lib/renewals/confirmation.test.ts": {
+    "mtime": 1795834561.8786156,
+    "ast_hash": "2a290627e0b19f44eec26268198d38fe",
+    "semantic_hash": ""
+  },
+  "src/lib/renewals/confirmation.ts": {
+    "mtime": 1795834511.0354784,
+    "ast_hash": "f0ce8960b15c0536dd3f761f095f059d",
+    "semantic_hash": ""
+  },
+  "src/lib/renewals/target.ts": {
+    "mtime": 1795834121.4813676,
+    "ast_hash": "ad4beb67d5ed8db3cf483af7b73cd26f",
+    "semantic_hash": ""
+  },
+  "docs/operations/email-renewal-confirmation.md": {
+    "mtime": 1795834561.8816843,
+    "ast_hash": "68f68c36c575006f940c6c473633d7ec",
+    "semantic_hash": ""
+  },
+  "docs/specs/email-renewal-confirmation.md": {
+    "mtime": 1795833011.1650138,
+    "ast_hash": "0cca60d4e457af9012134d0dedf4984f",
+    "semantic_hash": ""
+  },
+  "graphify-out/memory/query_20261108_131434_\u5f53\u524d\u5b50\u8d26\u53f7\u5230\u671f\u63d0\u9192\u662f\u5426\u652f\u6301\u5bf9\u5e94\u7528\u6237\u7684\u4e2a\u4eba\u5fae\u4fe1.md": {
+    "mtime": 1794143674.222598,
+    "ast_hash": "0c676b85a28cf007cf93489ad623d748",
     "semantic_hash": ""
   }
 }

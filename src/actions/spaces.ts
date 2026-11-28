@@ -28,6 +28,8 @@ const deleteSpaceSchema = z.object({
 export type SpaceActionResult = { ok: true } | { ok: false; error: string };
 
 function revalidateSpace(id?: number): void {
+  revalidatePath("/");
+  revalidatePath("/renewal-risks");
   revalidatePath(SPACES_PATH);
   if (id) {
     revalidatePath(`${SPACES_PATH}/${id}`);
@@ -56,6 +58,8 @@ function toActionResult(
       return { ok: false, error: DELETE_MISMATCH_ERROR };
     case "snapshot":
       return { ok: false, error: result.error.message };
+    case "conflict":
+      return { ok: false, error: "计费信息已变更，请刷新后重新确认。" };
   }
 }
 
@@ -99,14 +103,15 @@ export async function updateSpace(
   );
 }
 
-export async function renewSpace(id: number): Promise<SpaceActionResult> {
+export async function renewSpace(id: number, expectedRevision?: number): Promise<SpaceActionResult> {
+  if (expectedRevision !== undefined && (!Number.isSafeInteger(expectedRevision) || expectedRevision < 0)) return validationError();
   const parsedId = spaceIdSchema.safeParse({ id });
   if (!parsedId.success) {
     return { ok: false, error: "无效的空间。" };
   }
 
   return toActionResult(
-    await spaceWorkflow.renewSpace(mutationContext(), parsedId.data.id),
+    await spaceWorkflow.renewSpace(mutationContext(), parsedId.data.id, expectedRevision),
   );
 }
 

@@ -1,4 +1,4 @@
-import { asc, eq } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import type { BetterSQLite3Database } from "drizzle-orm/better-sqlite3";
 import { childAccount, currency, motherAccount } from "./schema";
 
@@ -101,6 +101,11 @@ export function updateChildAccount(
 
 export function deleteChildAccount(db: Db, id: number): void {
   db.delete(childAccount).where(eq(childAccount.id, id)).run();
+}
+
+export function updateChildIfCurrent(db: Db, id: number, revision: number, values: ChildAccountUpdate): boolean {
+  return db.update(childAccount).set(values)
+    .where(and(eq(childAccount.id, id), eq(childAccount.billingRevision, revision))).run().changes === 1;
 }
 
 export function updateMotherSeat(

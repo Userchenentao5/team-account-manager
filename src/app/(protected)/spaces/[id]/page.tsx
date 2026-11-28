@@ -181,6 +181,7 @@ export default async function SpaceDetailPage({
         actions={
           <SpaceDetailActions
             space={formValue}
+            billingRevision={space.billingRevision}
             childCount={childAccounts.length}
             isEditing={isEditing}
             editFormId={editFormId}

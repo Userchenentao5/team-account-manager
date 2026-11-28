@@ -8,6 +8,7 @@ import { getChildAccountEmailReminderSettings } from "@/db/settings";
 import { composeChildAccountReminderEmail } from "@/lib/email/child-account-reminder";
 import { sendEmail } from "@/lib/email/smtp";
 import { runReminderDispatch } from "@/lib/reminders/reminder-dispatch";
+import { issueRenewalLink } from "@/lib/renewals/confirmation";
 
 type Db = BetterSQLite3Database<Record<string, unknown>>;
 
@@ -28,11 +29,13 @@ export async function runChildAccountPaymentReminderJob(
     now,
     emailSender,
     listCandidates: () => listDueChildAccountPaymentReminders(db, now),
-    composeMessage: (candidate) =>
-      composeChildAccountReminderEmail(candidate, {
+    composeMessage: (candidate) => {
+      const url = issueRenewalLink(db, "child", candidate.childAccountId, emailSettings.recipientEmail, candidate.nextPaymentDate, now);
+      return composeChildAccountReminderEmail(candidate, {
         subject: emailSettings.templateSubject,
         body: emailSettings.templateBody,
-      }),
+      }, url ? { label: "确认已收款并续期", url } : null);
+    },
     wasSent: (candidate, recipientEmail) =>
       wasChildAccountReminderSent(
         db,

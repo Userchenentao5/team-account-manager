@@ -3,12 +3,14 @@ import {
   getChildAccountEmailReminderSettings,
   getSpaceEmailReminderSettings,
   getStatusThresholds,
+  getRenewalBaseUrl,
 } from "@/db/settings";
 import { getMfaStatus } from "@/db/mfa";
 import { ChildAccountReminderForm } from "@/components/settings/child-account-reminder-form";
 import { MfaSettings } from "@/components/settings/mfa-settings";
 import { StatusThresholdForm } from "@/components/settings/status-threshold-form";
 import { PageHeader } from "@/components/layout/page-header";
+import { RenewalSettingsForm } from "@/components/settings/renewal-settings-form";
 
 // better-sqlite3 is a native module - keep this RSC on the Node runtime.
 export const dynamic = "force-dynamic";
@@ -26,6 +28,7 @@ export default function SettingsPage() {
         description="配置登录安全、空间和子账号状态规则。"
       />
 
+      <RenewalSettingsForm baseUrl={getRenewalBaseUrl(db)} />
       <StatusThresholdForm
         thresholds={thresholds}
         emailReminder={emailReminder}

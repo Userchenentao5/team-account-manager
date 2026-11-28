@@ -1,7 +1,17 @@
 import type { BetterSQLite3Database } from "drizzle-orm/better-sqlite3";
+import { eq } from "drizzle-orm";
 import { appSetting } from "./schema";
 
 type Db = BetterSQLite3Database<Record<string, unknown>>;
+
+const RENEWAL_BASE_URL_KEY = "reminder.renewalBaseUrl";
+export function getRenewalBaseUrl(db: Db): string {
+  return db.select().from(appSetting).where(eq(appSetting.key, RENEWAL_BASE_URL_KEY)).get()?.value ?? "";
+}
+export function setRenewalBaseUrl(db: Db, value: string): void {
+  db.insert(appSetting).values({ key: RENEWAL_BASE_URL_KEY, value })
+    .onConflictDoUpdate({ target: appSetting.key, set: { value } }).run();
+}
 
 export const DEFAULT_STATUS_THRESHOLDS = {
   spaceSoonDays: 7,

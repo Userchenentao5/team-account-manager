@@ -89,4 +89,15 @@ describe("login MFA flow", () => {
     expect(cookieHolder.has(MFA_CHALLENGE_COOKIE_NAME)).toBe(false);
     expect(cookieHolder.has(AUTH_COOKIE_NAME)).toBe(true);
   });
+
+  it.each([
+    [`/renewal-confirmation?token=${"a".repeat(64)}`, `/renewal-confirmation?token=${"a".repeat(64)}`],
+    ["https://evil.example.com", "/"],
+    ["//evil.example.com", "/"],
+    ["/renewal-confirmation?token=bad&next=https://evil.example.com", "/"],
+  ])("retains only the allowed confirmation return target through MFA: %s", async (returnTo, expected) => {
+    const data = new FormData(); data.set("key", "local-secret"); data.set("returnTo", returnTo);
+    expect(await login(data)).toEqual({ ok: true, mfaRequired: true });
+    await expect(loginWithMfa(loginCode, returnTo)).rejects.toThrow(`NEXT_REDIRECT:${expected}`);
+  });
 });

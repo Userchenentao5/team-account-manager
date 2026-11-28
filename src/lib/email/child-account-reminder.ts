@@ -8,6 +8,7 @@ import {
   type ChildAccountReminderValues,
 } from "@/lib/email/child-account-reminder-content";
 import { formatMinor } from "@/lib/money";
+import type { ReminderAction } from "@/lib/email/reminder-layout";
 
 export type ChildAccountReminderEmail = {
   subject: string;
@@ -40,8 +41,9 @@ function templateValues(
 export function renderChildAccountReminderTemplate(
   template: ChildAccountReminderTemplate,
   row: ChildAccountPaymentReminderRow,
+  action: ReminderAction | null = "preview",
 ): ChildAccountReminderEmail {
-  return renderChildAccountReminderContent(template, templateValues(row));
+  return renderChildAccountReminderContent(template, templateValues(row), action);
 }
 
 export function composeChildAccountReminderEmail(
@@ -50,6 +52,7 @@ export function composeChildAccountReminderEmail(
     subject: DEFAULT_CHILD_ACCOUNT_EMAIL_TEMPLATE_SUBJECT,
     body: DEFAULT_CHILD_ACCOUNT_EMAIL_TEMPLATE_BODY,
   },
+  action: ReminderAction | null = null,
 ): ChildAccountReminderEmail {
-  return renderChildAccountReminderTemplate(template, row);
+  return renderChildAccountReminderTemplate(template, row, action);
 }
